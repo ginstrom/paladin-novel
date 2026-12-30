@@ -2,138 +2,156 @@
 
 The ship's hull groaned like an old man's bones, each creak marking time in their floating prison. Gond's skull still felt like someone had used it for hammer practice, but the initial fog had lifted enough for him to think clearly. Around him, the symphony of misery played on—retching, whimpering, the constant rattle of chains.
 
-Days crawled by. Gond ate the slop they tossed down, drank the brackish water, and watched. Always watching. The guards grew lazier with each passing day, their routines as predictable as sunrise.
+By the second night Gond could have told which guard was coming by the sound of his boots. Rusk dragged his right heel. He took the third watch, and for some reason the only way he could enjoy his supper was by getting a good look at the men who weren't having any.
 
-Jord shifted beside him for the hundredth time, chains clanking. The man's shoulders bunched like a bull ready to charge, and his breathing came fast and shallow. Sweat beaded on his forehead despite the cold.
+"How far to shore?" Gond asked Pell.
 
-"You bolt too early, we're all feeding the fish," Gond murmured, not looking at him.
+"From here? Far enough. Wait till we round Widow's Cape."
 
-Jord's jaw worked silently, but he managed a jerky nod.
+"How do you know we're going round it?"
 
-Behind them, Pell watched everything with eyes like a hawk tracking prey. His head turned at every footstep above, every change in the guards' voices—the same predatory awareness that had kept him alive on the streets, reading the intentions of corrupt watchmen and brutal overseers. When he caught Gond's attention, he tilted his chin toward the hatch.
+"Used to fish out of Millhaven. One night we got caught the wrong side of the cape with a load of herring and a busted mast. Skipper put me up in the bow to sing out when I saw the rocks. I could've stepped ashore and walked home."
 
-"One of them keeps leaning too far over," Pell whispered. "The greasy one with the gap teeth. Likes to wave his food around, make us watch him eat."
+"Why didn't you?"
 
-Gond had noticed. The guard thought himself clever, dangling strips of dried meat just out of reach while prisoners strained against their chains.
+"Didn't want to leave the herring."
 
-"We wait for his shift," Gond said.
+Jord snorted.
 
-Pell's eyes glittered with something more than hunger. His weathered hands bore the calluses of rope work, and when he spoke of the sea, his voice carried the cadence of a man born to salt spray. "Know this stretch of coast like my own scars. Grew up working the fishing boats out of Millhaven before I found more profitable work." The bitter edge in his voice suggested that 'profitable work' had come with its own chains—different from iron, but chains nonetheless. "Ship's been angling northwest since yesterday. We're coming up on Widow's Cape—nasty bit of rocks that juts out like a broken finger. Captains always swing in close to avoid the deep currents beyond."
+"There's a passage between the cape and the reef. They take the big ships through on the turn of the tide. You hear 'em calling the depth, start paying attention."
 
-"How close?" Gond asked.
+"How soon?"
 
-"Close enough to swim, if a man's desperate enough." Pell's grin was sharp as a blade. "And if he times it right. Third watch is when they make the turn—that's when Greasy takes his shift."
+"Tomorrow night, third watch, if the captain knows his business."
 
-"Keep your god handy," Jord muttered to Sim. "We'll need more than pretty words."
+Gond shifted his weight to his left elbow. "Jord, let me see how far over you can get."
 
-Sim's mouth curved in the faintest smile. "She's always listening."
+Jord slid along the planks until the chain running through the rings pulled tight. Gond put his free hand up. He could just about reach the lip of the hatch.
 
-***
+"That'll do. Pell, when he comes down, get the keys."
 
-The planning began in earnest the next night, when the guards settled into their dice games and the hold fell into restless quiet. Gond shifted closer to his companions, chains scraping against wood.
+"Where do you think I'm going to be?"
 
-"Listen carefully," he breathed, his voice barely audible above the ship's creaking. "We get one chance at this."
+"Right there. Once you're loose, give Sim the keys and me the sword. Sim, get this lot off the wall."
 
-Jord's muscles coiled like springs. His fingers drummed against his thigh in rapid, nervous beats. "Just say when. I'll tear through 'em—"
+The priest ran a finger along the chain. "There's a lock at the far end. One key ought to do it."
 
-"You'll tear us all into fish bait, more like," Gond cut him off. "Greasy leans over the hatch every third watch. Always the same spot, always showing off his food."
+"Then come straight up."
 
-Pell's eyes glittered in the dim light filtering down from above. "Twelve steps from hatch to rail on the port side. I counted. But there's a coil of rope near the mainmast—could trip a man in the dark."
+"What about the others?"
 
-"Good." Gond's mind worked through the sequence like a chess master planning moves. "Sim, when we pass you the keys, free as many prisoners as you can."
+"You can do what you like with the keys on the way back. You hear the alarm, get up here. We can't hold the deck for you."
 
-"I will." The priest's voice carried quiet certainty.
+Jord leaned across Gond. "What about us?"
 
-"Take no more than 30 seconds to free the others, then follow us. We can't save them all," Gond said, the words tasting like ash. "Free as many as you can, but get to that rail within a minute or you're fish bait."
+"First thing Pell does is get you and me apart."
 
-Gond held Sim's gaze until the man nodded reluctantly.
+"Good. I've had about enough of looking at your ugly face." Jord turned to Sim. "Keep your god handy. We'll need more than pretty words."
 
-"I'll handle the crossbowman," Gond continued. "Pell, you get the keys and free Sim. Jord—"
-
-"I know what I'm doing," Jord growled, his fists clenching and unclenching in steady rhythm.
-
-"Do you?" Gond's stare could have cut glass. "Because the moment you go up those stairs bellowing like a stuck pig, every bloody guard on this ship knows we're loose."
-
-Sim placed a gentle hand on Jord's arm. The big man's breathing slowed slightly, though his muscles remained taut as bowstrings. "The river finds its way to the sea not through force, but through persistence," the priest murmured.
-
-"River water won't stop a crossbow bolt," Jord grumbled, but some of the tension left his shoulders.
-
-Gond turned to the big man chained to his wrist. "Jord, you follow my lead. No charging, no roaring. We move fast but quiet until we're committed."
-
-"And if it goes wrong?" Jord asked.
-
-Sim's smile was serene as dawn light. "Then we trust that Alanyi guides our path, whatever it may be."
+"She's always listening."
 
 "Trust the goddess, but swim like your life depends on it," Pell added with dark humor.
 
-Gond felt the weight of their lives settling on his shoulders. Four men, bound by nothing but shared desperation and the chains that held them. In a few days, they would either be free or dead.
-
 ***
 
-The moment came three nights later. Greasy leaned far into the hold, waving a strip of salted pork just beyond Gond's reach. "Hungry, are we? Maybe if you bark like a proper dog—"
+The next night Gond was halfway through his third count of the planks overhead when the ship rolled hard to port. A voice called out from the bow.
 
-Gond's hand shot up, fingers closing on the guard's rough tunic. One sharp yank, and Greasy pitched forward with a satisfying crack as his skull met oak planking.
+"Six fathoms!"
 
-"Now!"
+A few moments later the same voice called four. The ship swung round and the long swell that had been lifting Gond off the boards all night gave way to a short, nasty chop.
 
-Pell moved like water, flowing over Greasy's prone form to snatch keys and shortsword. Steel flashed as he freed himself, then tossed the keys to Sim, who caught them without looking up from his quiet prayers. Pell tossed the short sword to Gond as he climbed past, appropriating the guard's dagger for himself.
+Pell nudged him with his toe.
 
-"Jord, *wait*—!" Gond bit out, but the big man was already a blur of motion, roaring as he charged upward, chains whipping behind him like anchor rope. Shouts erupted from above.
+Rusk's heel scraped on the deck. He leaned far into the hold, waving a strip of salted pork just beyond Gond's reach. "Hungry, are we? Maybe if you bark like a proper dog—"
 
-"Gods-damned fool!" Gond snarled, forced to race after him or be dragged down.
+Jord shifted. Gond caught a fistful of the guard's tunic and hauled him in. Rusk's head struck the edge of the hatch on the way down. The pork landed in Gond's lap.
+
+Pell got a knee on the guard's neck and worked the dagger out of his belt. Then he had the keys. The first one he tried opened the link between him and Sim. He held out the ring to Gond.
+
+From the far end of the row came a low, steady rattling. Someone was trying to pull a staple out of the hull.
+
+"Go on," said Gond. "Give 'em to Sim."
+
+Pell looked at him. "You'll be stuck with the big bastard."
+
+"Give 'em to Sim."
+
+Pell passed the keys down and drew Rusk's short sword. Gond took it in his right hand. He could hear Sim trying one key after another. A click, then a scraping as the priest pulled the chain through the rings.
+
+"Here, pass it up. Pull, damn you!"
+
+The last link came through. Sim was bending over the woman with the farmer's hands when somebody up on deck called out for Rusk.
+
+Gond got his head through the hatch. A lantern swung round and he found himself looking up at a boy with his mouth wide open.
+
+"Prisoners loose!"
 
 The deck exploded into chaos. Guards stumbled from their dice games, fumbling for weapons. Gond's blade found the gap between one man's ribs before the guard could clear his scabbard. The man folded over, hands clutching his side as he toppled into the rail.
 
 "Over the side!" Gond shouted over the rising din.
 
-Pell appeared at his shoulder, his dagger work quick and merciless. Prisoners poured from below like water through a broken dam, some still trailing chains, all desperate. Gond saw Pell and Sim reach the rail and leap over.
+Pell came up behind him, dagger in hand. A crossbowman on the far side of the deck dropped to one knee. Gond started for him.
 
-Gond looked around and saw that the shouts had drawn attention. Four guards, armed and wary, were approaching from Jord's left. Jord, intent on bashing the skull of the guard he had grabbed, failed to see death approaching. Gond butted the big man with his shoulder, moving him just enough that the nearest guard's blow was fouled in the lines, but not before Gond received a sharp blow to his left shoulder.
+"Sim!" Jord bellowed.
 
-"Get overboard!" shouted Gond.
+Sim's head had just cleared the hatch. A guard stood over him with a club raised. Jord took him around the waist and carried him halfway across the deck. Gond went along for the ride. The bolt went through the sleeve of his shirt.
 
-Then Gond and Jord were up and over. Cold water hit him like a physical blow, driving the air from his lungs. Almost before they hit the water, a crossbow string sang. Jord jerked, the bolt sprouting from his chest like a deadly flower. His eyes went wide, then dim. Slowly he began to sink, still chained to Gond's wrist.
+Sim scrambled out of the hatch with the keys still in his hand. A guard swung a cutlass at him. Sim threw up his arm and the keys went spinning over the rail. Pell caught the guard under the ribs and shoved Sim ahead of him. Both men went over.
 
-Gond felt himself borne down by the bulk of the big man. He felt an agonizing yank on his injured shoulder, and lost half a lungful of air from the stifled groan. The salt water burned his eyes and nose as he fought against Jord's dead weight. Quickly, he brought his blade down on Jord's wrist. Sawing desperately through sinew and bone, the water around them turning dark with blood. At last the hand was severed. Lungs bursting, pressure causing his ears to ring, he struggled to reach the surface. His short sword tumbled away into the black depths as he clawed upward through the freezing water.
+Jord was still on top of his man, trying to get the club away from him.
 
-Gond's head broke the surface and he took a gasping breath of cold air that tasted of salt and freedom. Around him, other bodies splashed into the waves—some went under immediately, dragged down by iron weights, their final gasps lost beneath the surface. Others surfaced, gasping and flailing, arms thrashing desperately against the pull of the sea. Crossbow bolts hissed through the air and struck the water all around the fleeing slaves with sharp splashes. He saw the woman with farmer's hands struck in front of him, her eyes wide with shock before she sank immediately, the dark ocean swallowing her without a sound.
+"Leave him!"
 
-Twenty yards ahead, Pell and Sim swam with steady strokes, still wearing manacles but swimming strongly.
+Gond got a hand under Jord's arm and hauled. Something struck him hard on the left shoulder. He got his foot on the bottom rail, put his back into it and pulled Jord up beside him.
 
-The shore seemed impossibly distant, but Gond forced his aching arms to move. Shoulder feeling like it was on fire, Gond found a stroke he could manage with his injury. Stroke after stroke, breath after ragged breath, until his knees scraped sand and he could crawl onto the beach.
+They went over together. Gond heard the snap of a crossbow string and Jord's hand closed on his. He squeezed once, hard enough to hurt.
+
+Then they hit the water.
+
+Jord's fingers slipped out of his. Gond caught a glimpse of the bolt sticking out of the big man's chest. The chain jerked tight and dragged Gond down after him.
+
+He had one breath left. He got the edge of the short sword against the joint below Jord's cuff and cut. The blade caught on bone. He twisted it, cut again and kicked off the big man's chest.
+
+Gond's head broke the surface. The next wave caught him with his mouth open. By the time he'd coughed up half the bay he'd lost the sword.
+
+A head bobbed up beside him. The woman who'd held the dead man in her lap. She got one arm clear of the water and a bolt struck her just below the throat.
+
+He reached for her. His fingers closed on a handful of wet hair and slipped off.
+
+Twenty yards ahead, Pell and Sim swam with steady strokes, a cuff apiece. Gond kicked and pulled with his right arm. Every time he got the left one up the chain dragged it down again.
+
+His knees scraped sand. He crawled the rest of the way.
 
 He collapsed face-first into wet sand, lungs burning, every muscle screaming. Nearby, Pell rolled onto his back and actually laughed—a breathless, disbelieving sound.
 
-"Well," the rogue choked out, spitting seawater, "that went just... perfectly to plan, didn't it?"
+"Well," Pell managed, "that went just… perfectly to plan, didn't it?"
 
-Sim lay beside him on the beach, his lips moving in what looked like prayers of gratitude. His shoulders shook, though whether from cold or relief, Gond couldn't tell.
-
-Gond's stomach cramped violently, and he doubled over, retching seawater and bile onto the sand. The taste of salt and copper filled his mouth, remnants of the ship's foul water mixed with his own blood from where he'd bitten his tongue during the swim. Each heave sent spasms through his already aching ribs and shoulder.
-
-"Easy," Sim said quietly, moving closer despite his own chains. The priest's voice carried that same steady calm that seemed to ease Gond's discomfort. "The body needs time to expel what doesn't belong."
-
-When the retching finally stopped, Gond found Sim kneeling beside him with a strip of cloth he must have torn from his robe. The priest's gentle hands cleaned his raw, bleeding wounds. His touch was warm against Gond's ice-cold skin.
-
-Sim's face appeared to grow dim as Gond's awareness faded.
+He spat out a mouthful of seawater. Nobody said a word.
 
 ***
 
-Gond awoke some hours later to see that Pell had produced a rusty file from somewhere, and was applying it industriously to his manacles. 
+By the time the sky started to lighten they'd walked the length of the beach twice. Sim was still looking out to sea.
 
-"Any others make it?" asked Gond. Sim gave a sorrowful shake of his head.
+"Any others make it?" asked Gond.
 
-Once Pell was free, he passed the file to Gond. Gond's hands shook uncontrollably—not from effort, but from the bone-deep cold that had settled into his marrow. His lips had gone numb, and his breath came in short, visible puffs despite the mild spring air. Pell took the file back.
+Sim shook his head.
 
-"Hold still, damn you," Pell muttered, teeth chattering so hard he could barely speak. His own fingers fumbled with the rusty file. "Gods, at this rate, we'll grow old and die before these cursed things are off. Still better than drowning, I suppose."
+Pell sat down on a flat rock and pulled off his boot. He pried up a little flap of leather in the heel and worked out a short file.
 
-Sim waited patiently for Pell to hand him the file, but Gond could see the priest's shoulders were hunched against more than just the cold. The weight of the dead escapees pressed down on all of them, but Gond surmised that for Sim, it would be worse than for the mercenaries who had seen their share of death. The violence of their escape, necessary though it was, seemed to cut at him in ways that went beyond the physical.
+"Had a perfectly good dagger till I got into the surf," he said. "Now I've got to do everything with this."
 
-"Well," Pell said finally, forcing lightness into his voice, "at least we're not fish food. Though I'm starting to think the fish might have had the easier time of it."
+He worked the file back and forth across the exposed end of the hinge pin on his cuff. Gond held the iron steady with his right hand. By the time Pell got it open the sun had come up over the dunes.
 
-The joke fell flat in the grey morning air, but it served its purpose—a reminder that they were alive, that survival meant moving forward despite the weight of what they'd lost.
+"Yours next."
 
-***
+Gond put his left hand on the rock. Jord's hand lay beside it, the fingers curled up tight.
 
-With the last manacle removed, Gond stood and brushed sand from his clothes. His legs still shook, his shoulder was throbbing, and the world tilted slightly with each movement, but he forced himself upright. Inland, Gond spotted smoke from a chimney, promising warmth and shelter.
+"His first."
 
-He looked at his unlikely companions—the sharp-eyed mercenary thief and the gentle priest—and his chest tightened, then released, as if iron bands had suddenly snapped. Not quite trust, but maybe its distant cousin. They had bled together, suffered together, lost a friend together. That had to count for something.
+Pell glanced up at him, then went back to work. When the pin broke, Sim tore a strip off the bottom of his robe and wrapped the hand in it. He carried it up past the high water mark and dug a hole in the sand with a piece of driftwood.
+
+The tide was lapping at Pell's boots by the time he'd opened the last cuff. Sim tore off another strip and wound it around Gond's raw wrist.
+
+Gond stood up. Behind the dunes a thin wisp of smoke rose into the clear morning sky.
+
+He held out a hand to Pell. It was shaking badly.

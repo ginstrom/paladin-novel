@@ -6,45 +6,59 @@ When he finally cracked one eyelid, pale moonlight leaked through gaps in warped
 
 *Ship.* The realization jolted him from his stupor.
 
-Iron clinked against his wrist as he tried to sit up. Manacles. He succeeded in his second attempt to rise, punctuated with a soldier's curse. He had to lean heavily against splintered timber that felt damp under his palm.
+Gond tried to sit up. His left hand got about halfway to his knee before a very large man lying beside him said, "Leave off, will you?"
+
+He tried again, this time getting his right hand behind him. A short length of chain ran from the cuff on his left wrist to the one on the big man's right. A second chain passed through a ring in the middle of theirs, on through the next pair's, and so on down the row to a staple driven into the hull.
+
+The big man sat up with him, muttering something about Gond's parentage.
+
+"Much obliged."
 
 An itch flared across his forehead. His fingers rose instinctively. They found raised, tender flesh—still raw, still seeping. Heat radiated from the wound. The skin felt thick and ridged under his touch. Gond's breath caught.
 
 A bucket of murky water sat within reach, its surface barely catching the moonlight. Gond stared at it for a long moment, his throat working silently. When he finally leaned forward, his movements were deliberate, almost mechanical. Gradually a face came into focus on the dim surface of the water. Lantern jaw, unshaven. Hawkish nose, badly broken once. Ice-blue eyes under jutting brows. And above them, a brand. 
 
-Two interlocked manacles, each no larger than a copper coin, burned into his flesh with deliberate precision. The slaver's mark.
+Two interlocked manacles, each no larger than a copper coin. The bastard who'd put them there had even gotten the little hinges right. The slaver's brand.
 
 A muscle jumped in his jaw. His chest rose and fell—too shallow, too measured, nostrils flaring with each careful intake. Gond wrenched his gaze from the bucket and took a deliberate look around him.
 
 The hold stretched before him in the dim light. A collection of hunched shapes chained in pairs. The air hung thick with the smell of unwashed bodies, fear-sweat, and something else. Something that made him breathe through his mouth.
 
-The man beside him had shoulders like a dock worker and fists to match. Purple bruises mottled his face. His thick wrists were chafed where he'd fought his bonds. Air wheezed through his throat, each intake scraping like sandpaper. His eyes flicked open, pupils sharp as broken glass, glancing at Gond before resuming his brooding. The muscles in his jaw kept working, like he was chewing on words too dangerous to speak.
+The big man had the shoulders of a dock worker and fists to match. He was trying to work a finger under his cuff. Gond could have told him he was wasting his time.
 
-Across from Gond, two figures slumped forward. One sat perfectly still—too still. His head lolled at an angle that spoke of either a broken neck or final surrender. Flies had begun their grisly work around his vacant stare. Tattered silk clung to his frame—once fine clothing now stained with blood and worse.
-
-His companion coughed wetly, each breath a visible struggle. Waxy skin stretched over sharp cheekbones. His chest barely moved with each shallow intake. Ink stains marked his fingertips. A scribe or clerk by the look of him.
+Across from them a woman with a farmer's hands had a man's head in her lap. The man wore what had been a fine silk shirt. Flies crawled over his open eyes. Next to her a fellow with ink stains on his fingers kept trying to cough something up and swallowing it again.
 
 *Not much time left for that one.*
 
-Two more bodies lay motionless further into the hold. A woman with farmer's hands and sun-weathered skin. What might have been a young man, though the shadows made it hard to tell. Behind him, someone breathed like an angry bull, all snorts and barely contained fury. The occasional clink of metal suggested a soldier or guard, still wearing pieces of armor they hadn't bothered to strip.
-
 Gond flexed his fingers, testing the chain's give. Solid. Professional work. His captors knew their business.
 
-Memory crept back in fragments. Borin's flushed face raised in a toast at the Prancing Dragon, his voice booming over the tavern's din: "To Gond, luckiest sword on the coast!" A swimming head too drunk after just two pints of ale. Kael's answering smirk as the room turned sideways and his vision dimmed. Those cold eyes catching torchlight as he leaned close, and the last words he recalled before waking up on the ship: "Business, mate. Nothing personal." 
+Borin's flushed face came back to him. He'd had to raise his voice to be heard over the din at the Prancing Dragon.
 
-Then darkness.
+"To Gond, luckiest sword on the coast!"
 
-*Luckiest sword on the coast.* The bitter irony wasn't lost on him. He'd built that reputation by being selective about his contracts. Never worked for slavers—not out of any grand moral stance, just distaste for the business. 
+Borin had passed him his second pint. Gond could still see the foam running down the fellow's thumb. He'd been trying to tell Borin something about the job when the table came up and smacked him in the face.
 
-The Slaver's Guild paid well enough, but their work left a sour taste that no amount of coin could wash away. He'd seen their ships before, heard the stories from other mercenaries who took their silver. Always told himself it wasn't his fight.
+Kael had caught him under the arms. For a moment Gond had been damned grateful. Then Kael's mouth was up against his ear.
 
-The Guild was too powerful, too connected. Kings and nobles lined their pockets with slaver gold. Temples blessed their ventures. Who was one sword to stand against an empire built on human misery? Better to take honest work—caravan guards, debt collection, the occasional border skirmish. Clean jobs with clean coin.
+"Business, mate. Nothing personal."
 
-*Look how well that worked out.*
+*Luckiest sword on the coast.*
 
-Behind him, chained to the opposite bulkhead, sat a wiry man who had the same air of a mercenary that Gond did when he looked in a mirror. Beside the mercenary, close enough that their chains clinked together when either moved, was a slim, unassuming man whose aura of calm seemed out of place. The mercenary leaned forward, catching Gond's eye across the narrow space between them. "How long was I out?" Gond murmured.
+Gond had been pretty particular about who he worked for. He'd turned down good money from the Slavers' Guild. Even had a little speech he gave the bastards when they came around asking.
 
-"A couple of days. Weren't sure you were going to make it there, mate." The wiry man gestured with his manacled hands. "Name's Pell by the way. And my companion here is Sim." Sim sketched a nod with a wry smile, his chains rattling softly.
+Last time he'd given it he'd been coming down the steps of the temple of Kemiss. They were auctioning off a load of people from up north. A priest was dipping his fingers in a chipped blue bowl and flicking holy water over the chains.
+
+One of the women had caught Gond by the sleeve.
+
+"You're going down to the docks, aren't you? Will you give my name to the men on the north pier?"
+
+She'd told him her name twice. He'd had a ship to catch. He'd gotten his sleeve loose and kept going.
+
+The ship had been tied up at the north pier.
+
+Down the row a wiry fellow with the look of a mercenary was chained to a slim, unassuming man in a filthy robe. The mercenary leaned forward, catching Gond's eye across the narrow space between them. "How long was I out?" Gond murmured.
+
+"A couple of days. Weren't sure you were going to make it there, mate." The wiry man lifted his cuffed wrist. "Name's Pell, by the way. And my companion here is Sim." Sim sketched a nod with a wry smile, his chains rattling softly.
 
 Pell jerked his head toward the dock worker beside Gond. "And that lunk chained up to you is Jord." Jord gave a grunt and turned away.
 
@@ -52,29 +66,37 @@ Gond's fingers wandered again to the brand.
 
 "Yeah, you've got one just like the rest of us," murmured Pell sympathetically.
 
-For the first time, Gond looked around and saw the same manacle tattoo on every forehead in the hold. 
+For the first time, Gond looked around and saw the same brand on every forehead in the hold. 
 
-Gond's free hand clenched against his thigh. The chain between his wrists clinked softly as a tremor ran through his shoulders—brief, quickly suppressed, but there nonetheless.
+Gond's free hand clenched against his thigh. The chain between him and Jord rattled.
 
-The ship creaked around him in steady rhythm. Above, boots scuffed across deck planks, punctuated by coarse laughter and the occasional crack of a whip. When food came—moldy bread and brackish water in filthy buckets—guards tossed it down like they were feeding animals. The dock worker beside Gond lunged for his portion with desperate efficiency. He tore into the moldy crust like a man who'd known hunger before. The dying scribe could only manage a few sips of water before his head lolled back, exhausted by the effort.
+The ship creaked around him in steady rhythm. Above, boots scuffed across deck planks, punctuated by coarse laughter and the occasional crack of a whip. When food came—moldy bread and brackish water in filthy buckets—guards tossed it down like they were feeding animals. The dock worker beside Gond lunged for his portion with desperate efficiency. He tore into the moldy crust like a man who'd known hunger before. Gond broke his bit of bread in two to see if it was any better on the inside.
+
+Once, up on the border, their pay had been six days late. Borin had cut the last heel of bread into three pieces. Kael had taken one look at the job Borin had done and pushed the biggest piece across to Gond.
+
+"You're on watch next, mate."
+
+Gond had eaten it. Never even thanked the man.
 
 In the far corner, a woman's voice whispered what sounded like a lullaby—broken, barely audible, but persistent. Someone else muttered prayers in a dialect Gond didn't recognize. The words were punctuated by the soft clink of what might have been prayer beads. The soldier behind him said nothing, but his breathing had the rhythm of a man counting—perhaps tracking time, perhaps just staying sane.
 
-Those too weak to crawl for their share simply went without.
+The clerk couldn't get to the water. Jord nudged his cup along the planks with his foot until Sim could reach it. The priest steadied the cup in both hands while the clerk drank.
 
-One guard leaned over the hatch opening, grinning down at them. "Comfortable down there, are we? Don't worry—journey's nearly over. Then the real fun begins."
+Gond looked up. A ring of keys hung from the belt of the guard squatting over the low hatch.
 
-A second voice drifted down from the deck. "How many you reckon will last past the first month in the mines, Garrett?"
+The guard leaned in a little further. "Comfortable down there, are we? Don't worry—journey's nearly over. Then the real fun begins."
 
-"This lot?" Garrett spat into the hold. The glob landed near the dead merchant's feet. "Maybe one in ten. Look at 'em—half dead already. Salt mines'll finish what we started."
+A second voice drifted down from the deck. "How many you reckon will last past the first month in the mines, Rusk?"
 
-"That scribe there won't see a week," the other guard observed with casual interest. "Betting pool says three days."
+"This lot?" Rusk spat into the hold. The glob landed near the dead man's feet. "Maybe one in ten. Look at 'em—half dead already. Salt mines'll finish what we started."
 
-"You're generous. I give him till tomorrow's shift change." Garrett's boot scraped against the deck planks. "Course, the strong ones sometimes last longer. Had one bastard make it half a year before the salt ate through his lungs. Kept working right up till he drowned in his own blood."
+"That clerk there won't see a week," the other guard observed with casual interest. "Betting pool says three days."
+
+"You're generous. I give him till tomorrow's shift change."
 
 Both guards laughed.
 
-The dying scribe's breathing hitched. His eyes had opened during the conversation, staring at nothing. A thin line of drool escaped the corner of his mouth.
+The clerk's breathing hitched. His eyes had opened during the conversation, staring at nothing. A thin line of drool escaped the corner of his mouth.
 
 Pell shifted beside Gond, his chains clinking softly. "Cheerful bunch," he whispered.
 
@@ -86,50 +108,38 @@ Pell shifted beside Gond, his chains clinking softly. "Cheerful bunch," he whisp
 
 "Alanyi is the goddess of peace and mercy," clarified Sim. "And I can't think of many places needing mercy more than this one," he continued with a lopsided grin. "Though I must admit, I'd much rather she'd sent me to a nice monastery than a slaver's ship."
 
-Above them, Garrett's voice carried clearly. "Captain says we're making good time. Should reach Blackwater Bay by tomorrow evening. We'll pick up more cargo there and then head to the mines."
+Above them, Rusk's voice carried clearly. "Three more nights to Blackwater Bay if this wind holds. We'll pick up the rest of the cargo there."
 
-"Good. This cargo's starting to stink. Lost two more since yesterday—that woman in the corner finally stopped breathing, and the old man by the bulkhead. Want me to toss 'em overboard?"
+The woman in the corner had stopped singing. The woman with the farmer's hands lifted the dead man's head off her lap and eased it down onto the boards. She reached across him and tugged at the other woman's skirt. After a while she let go.
 
-"Nah, leave 'em. Reminds the others what happens when they stop being useful. Besides, the smell keeps 'em docile."
-
-A boot kicked something metallic across the deck. "You know what I love about this job? No matter how tough they think they are down there, the mines break 'em all. Rich, poor, soldier, merchant—salt don't care. It eats through everything."
-
-The conversation drifted away as the guards moved to other parts of the ship.
-
-In the hold, silence stretched like a held breath. The woman in the corner had indeed stopped her lullaby. Her chest no longer rose and fell. The old man Garrett mentioned sat propped against the far bulkhead, his head drooping.
-
-The dock worker beside Gond stared at his manacled hands. His thick fingers traced the iron links over and over, wearing a groove in the metal. "Ten months," he whispered. "They say that's the record."
+"Ten months," Jord whispered. "They say that's the record."
 
 "Don't," Pell said quietly.
 
-But the dock worker continued, his voice hollow. "My brother worked the quarries up north. Said the salt mines were worse. Said the air itself burns your throat, makes you cough blood after the first week. Said the tunnels go so deep you never see sunlight again."
+"My brother worked the quarries up above the mines. Used to take the carts down. He'd see the same faces for a month or two. Then there'd be a fresh lot."
 
-Jord's chains rattled as he turned away.
+A young voice came from the deck. "Sir, should we check on the cargo? Some of them haven't moved in hours."
 
-"The overseers carry whips soaked in brine," the dock worker went on. "Cut you open and pour salt in the wounds. Keep you working even when you're bleeding out."
+"What for?"
 
-"Stop." Sim's voice carried quiet authority.
+"Well, sir, if too many die before we arrive—"
 
-The dock worker's mouth snapped shut, but his eyes remained fixed on his hands.
+"First trip, is it? The mine bosses buy by the shipload. We bring in a hundred breathing and we get paid the same as if we brought in two hundred."
 
-Gond studied the hatch above. The guards had grown careless in their confidence. They saw cargo, not people. Merchandise that would be used up and replaced within months. The casual way they discussed death, the betting pools on survival times, the complete absence of any recognition that the people in this hold had once been human beings with names, families, lives—it painted a picture clearer than any threat.
+"And if we bring in ninety-nine?"
 
-A new voice joined the guards above—younger, uncertain. "Sir, should we check on the cargo? Some of them haven't moved in hours."
+"Then the captain takes it out of our hides. Go on down and count 'em if you're worried."
 
-"What for?" Garrett's voice carried amusement. "They're not going anywhere. Dead or alive, they're worth the same to the mine bosses. Actually, the dead ones are easier to handle."
+The boy took a step toward the hatch. Rusk laughed and caught him by the back of his collar.
 
-"But sir, if too many die before we arrive—"
+"Here, I'll show you how to tell if they're alive."
 
-"Boy, this is your first time on this run, isn't it?" asked the older guard. "See, the mine bosses, they order by the shipload, not by the head. They know half'll be dead by the time we dock, another quarter'll die in the first week. That's why they pack 'em so tight. It's all figured into the price."
+He leaned down and waved a strip of dried meat under Gond's nose. Gond made a grab for it. Rusk pulled it back, grinning.
 
-Something heavy thudded against the deck above. "Speaking of which, time to check the other holds. Got two more shipments below deck. Want to make sure we don't lose too many before we dock."
+"Come on, you can do better than that."
 
-Their footsteps moved away, but their voices carried back.
+Gond let his arm drop. He'd been a hand's breadth short of the man's tunic. He glanced at the ring between the two cuffs. If Jord moved over with him, they'd have the whole length of chain to play with.
 
-In the hold, the silence that followed felt heavier than before. The dock worker had stopped tracing his chains. His hands lay motionless in his lap. The soldier behind Gond had stopped his rhythmic breathing. Even the prayers in the corner had ceased.
+Rusk leaned down again.
 
-Gond's gaze drifted to the hatch. He studied the lazy way the guards moved, how they clustered together instead of watching properly. Sloppy. Overconfident.
-
-He settled back against the hull, closing his eyes. Let them grow careless.
-
-His lips curved in the barest suggestion of a smile.
+Gond closed his eyes. For the first time since he'd woken up he had a fair idea how he was going to get off the ship.

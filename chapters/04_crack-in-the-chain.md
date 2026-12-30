@@ -1,167 +1,153 @@
 # Chapter 4 – Crack in the Chain
 
-The salt wind had teeth that morning, sharpening every sound that drifted across the northern bluffs. 
+"That wagon up ahead," said Pell. "We're catching up to it. Two hours behind at the lightning-struck oak. An hour now, if that."
 
-"The party up the trail," said Pell. We're catching up to them. "When we first found their tracks at the shattered pine back there, we were two hours behind. Judging by this dung, now we're no more than an hour back."
+"Let them get clear of the flats. We can wait."
 
-"This track is too narrow to skirt around them," said Gond. "We'll hold back until we reach the flats, then overtake and circle around in the night."
+Pell stooped and picked a scrap of violet ribbon off a thorn bush.
 
-Gulls shrieked overhead, but the familiar clamor seemed to fade as Gond saw something that made the hair on his neck stand.
+Gond rubbed the coarse weave between finger and thumb and tucked the ribbon away. Between the wheel ruts he found two sets of small footprints. One dragged a little on the left.
 
-Pell saw it too. Crouching at the edge of the trail where a thorn bush bowed toward the sea, he picked up a bit of cloth. "Ribbon," he muttered, holding up a strip of frayed violet cloth. It fluttered like a wounded sparrow in the breeze.
+"You can see where they stopped for water," Pell said. "Look how deep the wheels sank in there."
 
-Gond took it, rubbed the coarse weave between forefinger and thumb. *Children's colors.*  The thought knotted his stomach tighter than the sea‑spray chill. He scanned the ground: two sets of small footprints, one dragging slightly on the left.
+Every fourth or fifth step the left foot dragged a little further. Then there was a long smear in the dirt between the wheel ruts and a man's boot print square in the middle of it.
 
-Sim joined them, loose‑limbed and quiet as ever. "Carts?" he asked.
+"How do we get ahead of them?" Gond asked.
 
-"Wagon," Pell confirmed, pointing to deep twin ruts heading south toward the dunes. "Iron‑shod. Heavy."
+"Thought we were waiting."
 
-Gond's brand felt hot on his head like fresh coals. Slave‑catchers were near, and children walked in chains. Six months ago he might have calculated the odds and walked on. Today he reached for the boathook slung across his back and felt only resolve.
+"So did I."
 
-"Pick up the pace," he said grimly. "We'll catch them right before they reach the flats."
+Pell pointed up the bank. "Goat path. Cuts across the bend. Hope you're feeling spry."
 
-"Are you changing the plan?" hissed Pell. "We'll be outnumbered, and they'll be well armed while we've got a boathook and glorified kitchen knife between us."
+They beat the wagon to the gap in the limestone by a good ten minutes. Pell found himself a spot on the bank just above the road. Gond squatted beside Sim and traced a quick map in the sand.
 
-Pell stared at Gond's set jaw, then blew out a breath. "Fine. Your funeral. Getting a bit dull 'round here anyway."
+"If it goes sour, Sim, get the children up this gully. We'll meet you at the grotto."
 
-***
+"And what do I do with the horses?"
 
-## Laying the Trap
+"Try to stop them running me over."
 
-The track narrowed where two limestone outcrops funneled travelers into a rocky choke point. Gond traced a quick map in the sand.
+Gond planted the iron end of the boathook in the sand and leaned on it. He didn't have to work very hard at looking worn out. Presently a stout coastal dray came round the bend, drawn by two bay horses. Two men rode the bench. A third walked alongside, a whip at his belt and a crossbow slung across his back.
 
-"Pell, you slip upslope, circle wide, and cut the horses' halters when I give the sign. Sim, keep the horses from bolting—quiet hands, calm words. I'll talk our way close, then crack skulls."
-
-Pell's grin flashed like a knife in sun. "Missed this."
-
-They took positions. Gond stood alone in the center of the trail, feigning fatigue, head bowed so his ragged cloak made the boathook look like a simple walking staff. Moments later the wagon appeared: a stout coastal dray drawn by two bay horses, crates of salted fish stacked behind camping supplies. Two slavers rode the bench, bored and confident. A third trudged alongside the cart, whip looped at his belt like a sleeping viper, a crossbow slung across his back.
-
-Behind the cart Gond saw them—*a girl, fourteen at most, dark curls matted with grime; a boy, perhaps sixteen, limping badly.*  The girl glanced up, eyes blazing defiance even as she held her brother upright. Both bore the familiar slavers' brand.
+Two children stumbled along behind it, chained to the tailboard. The smaller one had her shoulder wedged under the other's armpit.
 
 Gond raised a weary hand, slumping a bit. "Oi, friends! Wheel's busted on my cart, 'bout a mile back," he called out, voice rough. "Any chance of a ride toward Blackwater?"
 
-The lead driver leaned down, suspicion dawning too late. Gond's boathook snapped up, catching the man under the jaw with a crack that echoed between the cliffs. The scene broke into chaos.
+"Where's your team?" the driver asked.
 
-Pell burst from the grass, severing reins and slashing at the second driver. The horses bolted, but after a few dozen yards bent their necks to crop grass, oblivious of the bloodshed.
+"Gone lame. Come have a look at this, will you?"
 
-Steel rang. Gond ducked a clumsy saber slash, drove the boathook butt into a ribcage, pivoted, and swept the bench‑guard onto the road. Pell had a blade in him almost before he struck the ground. Gond turned to the third guard, who was fumbling at his crossbow. Gond charged, causing the guard to shoot wildly. The bolt flew wide, and then Gond was in reach. He swept the guard's feet from under him, then two swift blows finished the job.
+He held out his closed fist. The driver leaned down. When his mate leaned over to see what he was being offered, Gond swung the hook up, caught the first man behind the neck with the hook and hauled. The driver grabbed his mate for support and the two of them came off the seat together.
 
-Silence descended on the clearing. The entire "battle," if it could be called that, had lasted no more than 30 seconds by Gond's reckoning.
+Sim had the bays by the bridles before they'd gone three paces. Pell landed on the second driver with both feet. The first rolled over, spitting teeth, and Gond hit him with the butt of the hook.
 
-"We'll take the horses but leave the cart," said Gond. "We'll load the horses with whatever they can carry. And looks like the boy will have to ride."
+He damn near lost his head in the process. The third man had come round the wheel with his sword out. Gond got the shaft up in time to catch the blow and was left holding two pieces of a perfectly serviceable boathook.
 
-The children huddled together, ducking their heads and shivering.
+Fortunately for him, Pell knew what to do with a knife.
 
-Sim approached them with calming words. As he passed Pell, this one passed him a set of keys with a grin. Sim soon had the children free and was examining them for injuries, speaking in gentle tones to draw out their story. The boy was sixteen, he learned—Dax, the older brother. The girl, Alia, was only twelve. Brother and sister, captured together from their village three days past.
+"Keys!" Sim called.
 
-Meanwhile Pell and Gond lined up the weapons they had recovered.
+Pell felt around under the dead man's belt and tossed them over. The boy sat down hard the minute Sim got the iron off his ankle. His sister picked up the open lock and started working it back and forth.
 
-One slaver had been armed with whip, crossbow and dagger, while two carried standard mercenary blades, well-maintained but cheap—the kind of cheap weapon men carried when they couldn't afford better. One of the swords was nearly black, more iron than steel by the look of it.
+Gond tried the driver's sword. A decent enough weapon. He laid it aside and drew the other one from a battered leather sheath. The blade was black clear down to the edge.
 
 Gond's fingers closed around the leather-wrapped hilt. The balance felt wrong, the weight distributed poorly, yet something about it called to him. He lifted it, testing the edge against his thumb. Sharp enough, despite its rough appearance.
 
-"That one's garbage," Pell observed, hefting the other sword. "Take this one, it's got better balance. I'll keep the crossbow and dagger."
+"You're welcome to it," said Pell, who'd been watching him. "I'll take the good one."
 
-Gond shook his head, sliding the dark blade through his belt. "This one will do."
+Gond was buckling on the sheath when something plucked at his sleeve. A bolt buried itself in the wagon bed.
 
-Pell shrugged, slinging the crossbow on his shoulder. "Suit yourself."
+"There's another one!" the boy yelled.
 
-Sim set out to recover the horses, bearing a couple of carrots he had found among the supplies.
+*Thanks.*
 
-A sigh escaped Gond—then a crossbow string snapped.
+Blood trickled down his right upper arm. So they'd had a scout out on the flats. The fellow had a foot in the stirrup of his crossbow and was hauling up on the string. He got a second bolt into the groove before Gond could clear the wagon. Gond started toward him, knowing damned well he wasn't going to make it.
 
----
+The lock caught the scout just above the ear. His shot went wide. He turned and ran and Gond was after him.
 
-## Complication in the Dunes
-
-Pain lanced across Gond's upper arm; crimson soaked his sleeve. A fourth slaver—missed in the count—worked desperately at the crank, loading another bolt.
-
-Before Gond could pursue, the girl hurled the loosened chain lock. It whistled past the guard's ear and clanged against rock, missing the man but startling him into dropping his bolt. Her act bought a precious instant; Gond seized it.
-
-"Girl, stay with your brother! Don't move!" he roared, already a blur of motion. Gond sprinted after the slaver, blood dripping past his elbow. Sand swallowed the noise of his footsteps; only the ragged sound of his own breathing marked the chase. Shortly he heard Pell's rhythmic pants a few paces behind, but could not spare a look back.
-
-Halfway across the first dune the slaver fitted another bolt into his crossbow, whirled, and fired again. The bolt hissed past Gond's cheek, close enough to feel the wind of its passing. Adrenaline drowned the pain in his arm, and Gond mustered another burst of speed. The crude black blade he had claimed earlier rasped free of its sheath, rough iron glinting dully.
-
-They clashed atop a wind‑carved ridge. The slaver fought desperately, edges of panic slicing his motions. Gond renewed his grip on the bloody sword hilt; parried, riposted, and disarmed him with a brutal twist. But as he raised his sword for a finishing blow the girl's voice cut through the wind.
+They'd barely got past the horses when the fellow dropped the crossbow, drew his sword and turned on him. A handy trick. Gond had used it a time or two himself. He beat the blade aside, stepped in close and brought the pommel down on the man's wrist. The sword fell in the sand.
 
 "*Don't kill him!*"
 
-Alia stood at the dune's base, small hands balled, chin lifted. Behind her Dax leaned on a driftwood staff, blood seeping through a hastily wrapped ankle.
+The girl stood beside the wagon, both fists clenched.
 
-Gond's blade hovered. In the staccato hush he heard his own breathing and, beneath it, the echo of forging hammers—of the life he'd left, lives he'd taken. He lowered the sword.
+Gond looked down at the man on his knees. "You a friend of his?"
 
-"Get out of my sight," Gond growled, lowering the blade. "And if I ever see your face again..." He let the threat hang. The man scrambled away, dropping his crossbow, and vanished into the salt mist.
+She shook her head. "Please."
 
-The air settled. Gond sank to one knee as fresh blood oozed from his arm.
+"Get out of my sight," Gond growled.
 
----
+He waited till the fellow disappeared over the rise. "Mind telling me what the hell you threw that lock at him for?"
 
-## Refuge at the Way‑Station
+"He was going to shoot you."
+
+"Then why—"
+
+"He made them stop so Dax could have a drink."
+
+Gond rubbed the blood off his arm. He wondered how far the bastard would get before he found somebody with a horse.
+
+They unhitched the bays. Pell packed the spare sword, a crossbow and a case of bolts, keeping Maera's knife handy at his belt. The boy insisted on having a look through the repair kit before they'd hoist him up. He came away with a little hatchet, grinning as though he'd found a purse full of gold. They left the wagon and the crates where they stood.
+
+By the time they'd crossed the flats Gond had learned that Dax was sixteen, his sister Alia twelve, and that the two of them could disagree at considerable length about the proper care of a hatchet. Dax had hurt his left ankle when the slavers took the family on the road. He'd been on his way to submit his masterwork to the carpenters' guild.
+
+"What'd you make?" Gond asked.
+
+"A chair."
+
+"Could use one of those myself."
+
+***
 
 By twilight they reached the abandoned way‑station, moss‑covered walls glowing emerald in dying light. Broken statues of forgotten gods lined the courtyard, their faces weathered blank—judging neither the righteous nor the damned.
 
-Sim had coaxed the horses inside the crumbling stable. Pell stacked confiscated crates by the hearth, coins jingling in pockets he pretended not to have. He looked up as Gond entered, children at either side.
-
-Inside the guardroom, Sim cleaned and rebound Gond's wound. Alia hovered, handing fresh‑boiled cloths; Dax built the fire, hobbling about but feet seemingly recovering after riding the best part of the day.
+Sim got the horses under cover in the grotto and set about cleaning Gond's arm. Dax sat with his foot up, splitting kindling. Every time Alia went by he'd hold out his hand and she'd give him another stick.
 
 "Ah, I almost forgot," said Gond. "Alia—this ribbon must be yours."
 
 The girl accepted the ribbon wordlessly, holding it tightly.
 
-Later, around a sputtering fire, Pell sketched a rough map in the dirt. "Patrol road runs here," he said, dagger tracing a line intersecting the path they had used. "We're safe enough for a night, maybe two. But they'll be swarming like angry hornets once that bastard guard starts squawking." He avoided Gond's gaze.
+"How many of us did he get a good look at?" Pell asked that evening.
 
-"Pell, take the first watch," said Gond. "And put that fire out before midnight. We saw how visible woodsmoke is in this country." Pell nodded grimly.
+"Three," said Sim.
 
-Gond considered the children, the black sword resting beside his knee, the distant glow of Blackwater's lights beyond the hills. "I'll head to Blackwater alone before dawn. I'll take one of the horses. If I'm not back by the following morning, take the children to Maera. She'll find a place for them somewhere."
+"Well, he'll say six, seeing as how we got the better of him. Two bay horses, two children, one fellow with a bloody great mark on his forehead. Where do you suppose they'll look first?"
 
-"Understood, my friend," said Pell. "Stay safe."
+"The road back to Maera's," said Gond.
 
-"And you."
-
-Alia offered the ribbon back. "For luck," she said.
-
-"Keep it," Gond said gruffly. "I'll be back by tomorrow morn."
+"Right. I'll take first watch."
 
 ***
 
-## A Change of Plans
+At first light six mounted men crossed the trail back to Maera's. The last passed so close to the mouth of the grotto that Gond could hear the squeak of saddle leather. For a moment the rider looked straight in at him. Then he kicked his horse into a trot and was gone.
 
-The pre-dawn glow found Gond on a bluff above the way-station, studying their back trail. The morning mist clung to the valleys below, and through it he could see movement on the far ridge—a lone rider picking his way along the distant trail.
+"Well," said Pell behind him. "There goes my suggestion."
 
-Gond crouched lower, watching. The scout moved with purpose, eyes scanning the landscape methodically. His path would take him within a quarter-mile of the way-station's grotto, close enough to spot any careless movement or telltale smoke.
+"I want to go to the valley," Alia said.
 
-But as Gond watched, something strange happened. The rider's gaze swept across the grotto without pause, as if the ancient walls were invisible. He continued along the ridge, never once glancing toward their hiding place, though the morning light should have made the stone walls clearly visible.
+Gond turned. "You been listening?"
 
-Gond blinked, rubbing his eyes. When he looked again, the scout was already disappearing over the far crest, having passed them by completely.
+"Yes. You said he'd have to walk if we went back down the coast. He can ride up to the temple, can't he?"
 
-*Whatever Maera said about this place being protected…* Gond shook his head, unsettled. He'd seen enough in his years as a mercenary to know when something wasn't natural. But protected or not, they couldn't rely on it forever.
+Pell looked at Dax's ankle. "He can have my horse."
 
-He hurried down the bluff.
+Sim had the contents of the storeroom laid out on a blanket. "A week in the hills. How do you feel about porridge?"
 
-"Scout," said Gond without preamble. "Might be a search party."
+"Depends. How many times a day?"
 
-Pell spat into the ashes. "How long before they decide to search the way-station?"
+"Three, if we're lucky."
 
-"I figure we've got a couple of days at most." Gond studied the children's faces—Alia clutching her ribbon, Dax testing his weight on his injured ankle. "Whatever's protecting this place, it seems real enough. That scout should have spotted us easily."
+"I'll get us some dried meat and salt in Blackwater. Be back tonight."
 
-Pell's eyebrows rose. "You believe Maera's talk about blessings and curses?"
+"Long ride for a bit of salt," Pell observed.
 
-"I believe what I saw." Gond's voice carried grudging acceptance. "But I also believe what she said about determined pursuit. Use your judgment while I'm gone, but don't trust to miracles."
+"I've got a couple of friends I'd like to look up while I'm there."
 
-Pell's grin was sharp as a blade. "Miracles? We used up our share of those escaping from the slave ship."
+"I'll bet you have. We leave at first light tomorrow. Sooner if those bastards come back."
 
-Gond's original plan had been simple: drop the children with Maera, let her network find them safe passage to distant lands. But with slave catchers scouring every trail…
+"I know the way." Gond led the other bay out into the dawn.
 
-"I was going to take you to Maera," he said, kneeling to meet Dax and Alia's eyes. "She has ways of getting people to safety. But with this many hunters…" He shook his head. "They'll be watching her place, questioning anyone who comes near."
+Alia offered the ribbon back. "For luck," she said.
 
-Alia's hand found her brother's. "What does that mean?"
-
-Gond's jaw tightened as he made the choice that would change everything. "It means you're coming with us. All the way to the hidden valley Maera told us about."
-
-Pell's eyebrows shot up. "Gond, that's—"
-
-"Madness?" Gond stood, shouldering his pack. "Maybe. But leaving them here is death, and trying to reach Maera is a trap." He looked at each face in turn. "Stay hidden. No more fires. Pell, use your judgement. If they start heading up to the way-station, set off. I'll find you on the trail."
-
-Pell muttered something under his breath about collecting strays, but he was already checking his weapons. "Your call. But if we're dragging children through the wilderness, we'd better move fast and quiet."
-
-Sim nodded approvingly. "The valley can shelter us all. And perhaps…" He glanced at the children with something like hope in his weathered features. "Perhaps that's as it should be."
+"Keep it," Gond said gruffly. "Did you more good yesterday than it ever did me."

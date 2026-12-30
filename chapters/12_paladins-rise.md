@@ -1,20 +1,10 @@
 # Chapter 12: Paladin's Rise
 
-A month had passed since the golden light, and Gond still couldn't walk through the settlement without notice. Heads turned as he passed. Conversations paused mid-word. Children peered from behind their mothers' skirts, wide-eyed and whispering.
-
-The valley had changed in those weeks. What had begun as a desperate refuge for escaped slaves had grown into something resembling a proper community. Where once there had been only crude lean-tos, now sturdy cabins with stone foundations lined the hillsides. Marta's vegetable garden had expanded into terraced plots where beans climbed wooden stakes and squash vines sprawled between rows of turnips. The sound of Jorik's hammer rang from dawn to dusk at his new forge, where he'd transformed salvaged chain links into horseshoes and broken sword blades into farming tools.
-
-But the most significant change was in how people looked at Gond.
-
-They no longer simply waited for his orders—they sought his blessing. Mothers brought sick children to him. Hunters asked him to consecrate their weapons. Even mundane disputes were brought before him, as if his touch with the divine granted him wisdom in all matters.
-
-Gond hated it.
-
-"You can't keep avoiding them," Pell said, settling beside him on the rocky outcrop where Gond had taken to eating his morning meal. Below them, the settlement bustled with activity, but Gond could see several people glancing up toward his retreat.
+"You can't keep avoiding them," Pell said, settling beside him on the rocky outcrop where Gond had taken to eating his morning meal.
 
 "I'm not avoiding them. I'm eating breakfast."
 
-"Up here. Alone. For the third day running." Pell bit into a piece of dried meat. "They think you're angry with them."
+"Up here. Alone. For the third morning running." Pell bit into a piece of dried meat. "They think you're angry with them."
 
 "I'm not angry." Gond stabbed at his porridge with unnecessary force. "I'm just… tired of being treated like some kind of saint."
 
@@ -22,128 +12,238 @@ Gond hated it.
 
 "I healed him. There's a difference."
 
-Pell raised an eyebrow. "Is there? Because from where I was standing, Dax was gone. No breath, no heartbeat, blood everywhere. Then you touched him and he sat up like he'd been taking a nap."
+"Depends who you talk to. Fellow down on the coast road tells me Dax was laid out on a board with a copper on each eye when you came along. D'you know what the first thing was he did when you brought him back?"
 
-Gond set down his bowl, appetite gone. The memory of that moment still haunted him—the absolute certainty that the boy was beyond help, followed by the impossible surge of power that had proven him wrong. He'd performed smaller healings since then, mending cuts and curing fevers, but nothing approaching that first miracle.
+"I suppose you're going to tell me."
 
-"The power isn't always there," he said quietly. "Sometimes I reach for it and find nothing. What happens when someone really needs help and I can't—"
+"Swallowed one of the coppers."
 
-"Then you do what you can with your hands and your sword, same as always." Pell's voice was matter-of-fact. "But that doesn't mean you should hide from the gift when it's there."
+Despite himself, Gond laughed. "You told him that was a load of horseshit, I take it."
 
-Before Gond could respond, Sim appeared at the top of the path, slightly out of breath from the climb. "Gond, you need to come down. There's someone here to see you."
+"Well, I told him about the coppers."
 
-"Another sick child?"
+Gond put his spoon down.
 
-"No." Sim's expression was strange—part wonder, part uncertainty. "An elf. She says she's been traveling for weeks, drawn here by—by Alanyi's call."
+"Look, mate, by the time Lira and I got back those two were long gone, and I came around the side of the shelter just in time to see Sim take his hand away. From where I was standing, that boy was dead. Then there was that bloody great flash of light and next thing I knew he was sitting up talking to his sister."
 
-Gond and Pell exchanged glances. Elves were legends in these parts, creatures of story and song who kept to their hidden forests. What would bring one here?
+"Ask his sister what she saw. There was a bubble on his lips every time he breathed. She put my hand right on the spot where she could feel his heart beating."
 
-They made their way down the winding path to the settlement's heart, where a crowd had gathered in a respectful circle around the newcomer. Gond could see her through the gaps between bodies—tall and graceful, with silver hair that caught the morning light and clothes that seemed to shimmer with their own inner radiance.
+"All right. He was alive. How about you?"
 
-The crowd parted as Gond approached, and he got his first clear look at her. She was beautiful in the way of growing things—ageless and serene, with eyes the color of deep forest pools. But there was something else in those eyes, a weight of years and knowledge that made Gond feel suddenly young and foolish.
+"What about me?"
 
-The elf's gaze lingered on his fading brand, her head tilting as her fingers traced patterns in the air, following the outline of where the twin manacles had once burned so clearly. The marks were still visible, but faded now—more shadow than scar, as if the mark of his bondage was being erased. When she spoke, her voice carried the music of wind through leaves, each word flowing like water over stones.
+"Well, for the better part of two days there we weren't any too sure *you* were going to make it."
 
-"You are the one they call the Healer of the Hills."
+That part of it Gond would have to take Pell's word for. As far as he was concerned, he'd fallen on his face in the dirt one afternoon and opened his eyes the next instant to find himself in bed, stripped to the skin, with Alia trying to get him to swallow a spoonful of broth.
 
-It wasn't a question. Gond nodded anyway, acutely aware of the watching crowd. "I'm Gond. And you are?"
+The first thing he'd asked her was what time they were going to bury Henrik and Nell.
 
-"Silviana Starweaver, Lore-keeper of the Moonwood Circle." She inclined her head slightly. "I have traveled far to find you, drawn by a calling I have not felt in many decades."
+*Yesterday,* she'd said.
 
-"What kind of calling?"
+Down below them, between the shelter and the lake, a little girl sat astride Dax's shoulders, solemnly directing him where to go with a tug on one ear or the other. From up here Gond could just make out the ball of dirty gray wool that passed for her doll's head.
 
-Silviana stepped closer with the fluid grace of wind through branches, and Gond caught the scent of pine and lavender that seemed to cling to her. "The touch of Alanyi. Her power flows through this place like a river, and you…" She reached out as if to touch his face, her movements deliberate and unhurried, then stopped, her hand hovering inches from his skin. "You are the source. I sense great gifts growing in you—some already awakened, others still sleeping, waiting for their time."
+"Yesterday morning," he said, "a woman brought her little boy to me. Got a lump here, on the side of his neck. I put my hand on it. Nothing. Tried again. Still nothing."
 
-Murmurs rippled through the crowd. Gond felt heat rise in his cheeks, uncomfortable with the scrutiny. "I don't know about gifts. I just do what I can to help."
+"What's Sim say?"
 
-"Modesty." Silviana's lips curved in a slight smile. "That is good. The goddess has little use for the proud." She lowered her hand. "But false modesty serves no one. You have been chosen, Gond of the Branded Brow. The question is whether you will accept what you have become."
+"Thinks it's a tooth. Going to pull it today."
 
-"And what's that?"
+"Well, then."
 
-"A paladin of Alanyi. Her champion in a world that has forgotten her light."
+"She asked me what the boy had done wrong."
 
-The words hit the crowd like a rock in a pond. Some gasped, others fell to their knees. Gond heard someone whisper a prayer, another person sob with what sounded like relief.
+Pell stopped chewing.
 
-"Forgotten her light?" Gond asked. "What do you mean?"
+"What the hell do I tell her, Pell?"
 
-The corners of Silviana's mouth drew down, fine lines deepening around her ancient eyes. "The goddess of mercy has been pushed aside by those who profit from suffering. Where once her temples offered sanctuary, now the priests of Kemiss—god of commerce—hold sway, blessing slavers' chains and counting coin from slave auctions. And darker still…" She paused, glancing around at the listening crowd. "There are whispers of banned worship returning, evil cloaked in false righteousness."
+"Tell her you don't know how to pull a tooth."
 
-"I'm not a paladin," Gond said, his voice rougher than intended. "I've got some healing abilities, maybe even from Alanyi, but it's a gift that others have as well. Sim here also has the power of healing."
+"That's about what I did tell her."
 
-Silviana's expression grew gentle but firm. "A mere healer does wield such power that it can be sensed leagues away, Gond. A mere healer does not call an elf from her forest home after a century of silence. A mere healer does not gather the lost and broken and forge them into something stronger." She gestured toward the settlement around them. "Look at what you have built here. Look at what you have become."
+"Good. Now go down there and hold the little bugger still for Sim."
 
-Gond followed her gaze, seeing the community through her eyes. The former slaves who now stood tall and proud. The children who played without fear. The gardens and workshops and homes that had grown from nothing but hope and determination.
+There was a clatter of loose stones on the path behind them.
 
-"I can't be a paladin," Gond said. "That would mean—"
+"Too late," Sim said, a little out of breath. "He's done it himself. Wiggled it till it came out. Gond, there's someone here to see you."
 
-"It would mean you have a lot of work ahead of you," said Silviana, eyes glinting humorously.
+"Tell 'em to wiggle it."
 
-"Look around at these people," she continued. "They followed where you led. They trusted where you guided. They believed because you gave them reason to believe." Silviana's voice carried absolute certainty. "That is what paladins do, Gond. They kindle hope in the hopeless. They stand as light against the darkness."
+"I'd rather you told her yourself."
 
-Sim stepped forward, his face bright. "Accept it, Gond. We all can see it."
+A tall, silver-haired woman stepped around him. She wore a green cloak stained nearly to the knees with the red mud of the stream crossing. A strand of hair had caught on the tip of one long, delicately pointed ear.
 
-Gond looked at his friend, then at the elf, then at the faces surrounding them. All waiting for his response. All hoping he would accept what they already believed.
+Gond got to his feet, upsetting what was left of his breakfast.
 
-The weight of their expectation pressed down on him like a physical thing. Part of him wanted to deny it, to insist he was just a man with a useful talent. But another part—a part that had been growing stronger since that first night in the ruined temple—recognized the truth in Silviana's words.
+All his life he'd been hearing stories about elves. In a fair number of them a man who'd done an elf a discourtesy ended up getting turned into a frog or some such thing.
 
-"All right," he said finally. "Say I accept it. Say I am what you think I am. What then?"
+He hoped she hadn't heard the bit about wiggling it.
 
-"Then you learn," Silviana said. "You grow into your power, and your power grows with you. You discover what it truly means to serve the goddess of peace and mercy."
+***
 
-She gestured toward his fading brand. "Already the goddess works to free you from the marks of bondage. As your connection to Alanyi deepens, her light will erase all traces of your enslavement. And in time…" Her voice grew soft with wonder. "In time, you will carry that same gift to others. The touch that heals wounds can also heal the scars of slavery itself."
+"Silviana Starweaver," she said, inclining her head. "Lore-keeper of the Circle of Whispers. And you are the one they call the Healer of the Hills."
 
-"You mean I could remove their brands?" Gond asked, thinking of the marked faces throughout the settlement.
+"I'm Gond."
 
-"More than remove—erase completely, as if they had never been. It is one of the greatest gifts a paladin of mercy can offer: the chance to be truly free, unmarked by past suffering."
+"That should save us both a good deal of time."
 
-"And after that?"
+Pell gave a suspicious little cough.
 
-The elf's expression grew somber. "After that, you face the trials that await all who carry Alanyi's light. The darkness has grown strong in her absence, Gond. It will not suffer a new paladin to rise unopposed."
+"May I ask you something, Gond? A month ago today, about an hour before noon, what were you doing?"
 
-Gond nodded slowly, feeling something settle into place inside his chest—not resignation, but acceptance. The reluctant mercenary was gone, burned away in golden fire and weeks of gradual understanding. In his place stood something new, something he was still learning to be.
+He looked at Sim.
 
-"Then teach me," he said. "Both of you. Help me understand what I've become."
+"The sun was just coming over the top of the shelter," Sim said. "I'd say that's about right."
 
-Silviana smiled, and for the first time it reached her ancient eyes. "The first lesson begins now. Come—there is much to discuss, and the day grows short."
+"I was trying to keep a boy alive. Why?"
 
-As they walked toward Gond's shelter, Silviana's gaze fell upon the sword at Gond's side. Her steps slowed, and she tilted her head as if listening to something only she could hear.
+"I was in my garden in the middle of the forest, a good three weeks' walk from here. I was tying up a rosebush. And for the first time in a very long while, I felt the touch of Alanyi through one of her own."
 
-"Your blade," she said quietly. "May I see it?"
+She held up a finger. A little sliver of black showed under the nail.
 
-Gond hesitated, then drew the silver sword. Even in the afternoon light, it seemed to gleam with its own inner radiance, the steel unmarked despite use in hard fighting. The moment the blade cleared its sheath, a subtle hum could be heard, nearly beyond the range of human hearing.
+"I've had that thorn ever since. How is the boy?"
 
-Silviana's eyes widened with recognition, her breath catching as she stared at the blue-silver steel. "By the ancient trees," she whispered, her voice barely audible. "I had heard rumors, but to see it with my own eyes…" She looked up at Gond with something approaching reverence, her hands trembling slightly. "Do you know what you carry?"
+"Down there, just about to walk into the lake if he doesn't start watching where he's going."
 
-"A sword that used to be crude iron," Gond said. "It changed during my travels."
+She followed his pointing finger. Dax had waded in up to his knees, to the evident delight of his passenger.
 
-"Not just any sword—a blade touched by divine will." Silviana's voice carried the weight of ancient knowledge. "The old songs speak of such weapons—steel transformed by righteous purpose, forged not in earthly fires but in the crucible of a paladin's awakening. There have been perhaps a dozen such blades in all the long years since Alanyi first walked among mortals."
+"And you found your way here from that?" Gond asked.
 
-Sim moved closer, his eyes bright with wonder. "The legends are true, then? About paladin weapons?"
+"As far as the stream. I spent most of yesterday afternoon going up and down the wrong side of it. A young woman with a bow finally took pity on me."
 
-"More than true. They are living things, in their way—extensions of the divine will that flows through their bearers." Silviana gestured toward the blade. "That steel will never dull, never break, never fail you in righteous battle. It will grow in power as you grow, becoming more than mere metal as your connection to Alanyi deepens."
+"Lira," Pell said. "I imagine she wanted to know a few things about you first."
 
-Gond stared at the sword, remembering the moment it had sheared through the slaver captain's weapon like parchment. "It cut through steel during the battle."
+"Among other things, whether I knew how to dress a deer. I do, as it happens." She looked down over the valley. "I'd very much like to see what you've built here."
 
-"And it will do far more than that, in time." Silviana's expression grew distant, remembering. "The last such blade I saw was carried by Ser Aldric the Pure, three centuries past. His sword could cleave through enchanted armor as if it were silk, and its light could banish shadows that had never known the sun."
+"Come on then. I'll introduce you to the people who built it."
 
-"What happened to him?" Gond asked.
+***
 
-"He fell defending a village from a demon incursion, his blade blazing like a star until the very end." Silviana's voice was soft with old grief. "His sword dissolved into mist upon his death, for the blade had become an extension of his soul."
+Marta had a party of women and children out rigging awnings over the new garden beds. She'd pieced the canvas together out of scraps too small to be much use in the roof of a shelter, and the first good gust of wind off the lake belled the whole contraption out like the mainsail of a ship.
 
-Gond sheathed the weapon carefully, feeling its weight differently now. Not just steel and leather, but a sign of his calling.
+"Ease off on that line!" she bellowed. "You there, the tall one. Grab hold of the other end."
 
-As they walked toward Gond's shelter, the crowd began to disperse, but Gond could feel their eyes following him. The weight of their hope, their faith, their need. It no longer felt quite so crushing. Instead, it felt like purpose.
+The lore-keeper of the Circle of Whispers grabbed hold.
 
-Behind them, Sim fell into step with a spring in his stride that hadn't been there in weeks. "A paladin," he murmured, just loud enough for Gond to hear. "Alanyi be praised, I knew it from the start."
+By the time they got to the forge, Gond had almost got used to the idea of walking around in broad daylight with an elf.
 
-"Don't get smug about it," Gond said, but there was no real irritation in his voice.
+Korven was making horseshoes. A length of chain lay coiled at his feet, a big iron cuff still fastened to one end. As Gond watched, the smith knocked the last link off, tossed it back in the fire and nodded to Jorik to work the bellows.
 
-"Wouldn't dream of it," Sim replied, grinning.
+"That's one way to get rid of the damned things," Gond said.
 
-Silviana glanced between them, her expression amused. "I see you have already learned one of the most important lessons of being a paladin."
+"Be a lot easier if they'd used decent iron."
 
-"Which is?"
+"Are those the chains you wore?" Silviana asked.
 
-"That even the chosen need friends."
+"Some of 'em." Korven held up the cuff. "Want a souvenir?"
 
-Despite everything—the weight of destiny, the burden of power, the uncertainty of what lay ahead—Gond found himself smiling.
+She took it, turning it over in her hands.
+
+"Do you know," she said to Gond, "the last time I saw a paladin of Alanyi at work, he was trying to get one of these off a man's leg."
+
+"How'd he make out?"
+
+"He had to send for a smith."
+
+Korven grunted. "Sensible fellow."
+
+"Is that what you think I am?" Gond asked.
+
+"A sensible fellow? I've scarcely had time to find out. A paladin, yes."
+
+The bellows wheezed to a stop.
+
+"Keep pumping, damn it," Korven said.
+
+Jorik started up again.
+
+Gond had come across paladins of Turin often enough in his travels. Generally, the first thing you saw of one was the crest on his helm, bobbing along above the heads of a couple of hundred well-armed men. He'd never seen one of Alanyi's. Until this morning he'd have bet good money nobody else alive had, either.
+
+"All right," he said. "Say I am a paladin. What does that mean I've got to do tomorrow morning?"
+
+"Well," Sim said, "you could start by coming over to my place after breakfast. I've got a woman with a bad leg and a man who's been pissing blood for three days. They both want to see you. I've got a pretty good idea what to do about the leg. I'd like you to have a look at the other fellow first."
+
+"And if I can't do anything for him?"
+
+"Then I'd appreciate it if you'd stick around and help me figure out what we *can* do."
+
+Gond looked at Silviana. "Is it always like this?"
+
+"As I recall, he did a good deal of riding about looking for people. You seem to have got around that difficulty."
+
+A laugh went up from behind him. They'd picked up quite a following on the way down from the garden.
+
+Silviana stepped closer, reaching out toward his face. She stopped with her hand a couple of inches short of his forehead.
+
+"May I?"
+
+Gond nodded.
+
+Her fingertips were cool. She traced the outline of one manacle, then the other. The ridges had flattened out over the last few weeks. He'd have been hard put to find them himself with his eyes shut.
+
+"Here, where the irons join. Can you see what's happening, Sim?"
+
+"The links are gone."
+
+"Yes. Two circles now, almost complete." She lowered her hand. "In time, Gond, you may learn to lift the mark from others as well. Imagine walking down that road a free man, with nothing on your brow to show you'd ever been a slave."
+
+"How soon?"
+
+Jorik had let go of the bellows again. Sweat ran down from under the strip of cloth he wore around his forehead.
+
+"My brother works in the quarries down the coast. I could go look for him if I could take this thing off. First thing the guards do at the gate is make you take it off yourself."
+
+"Mine stays," said a woman behind him.
+
+Gond turned around. Marta had come down from the garden, a coil of rope slung over one shoulder.
+
+"Merchant who sold me swears he never laid eyes on me. But I was working on a topsail for him the day they took me, and six other women saw me carried out of his loft with this thing still smoking. One of these days I'm going back there with those women."
+
+Silviana handed the cuff back to Korven.
+
+"Forgive me," she said. "I made rather free with your forehead."
+
+"Just so we're clear on that."
+
+"We're clear," Gond said. "Anybody wants the mark taken off, they'll have to ask me themselves. And you might want to give me a bit of time to learn how before you go making any travel plans, Jorik."
+
+"How much time?"
+
+"Gods, I don't know. I just found out I was a paladin."
+
+He turned to Sim. "I'll be there in the morning. After breakfast."
+
+***
+
+"Then teach me," Gond said when the three of them were alone. "Both of you. I'm getting damned tired of putting my hands on people and wondering what's going to happen."
+
+"We can start at dawn," Silviana said. "There's a grove of pines just below the old oak. Will you meet me there?"
+
+"Aye."
+
+"And leave your sword behind."
+
+Gond glanced down at his side. "Does it bother you?"
+
+"It's been singing to me all the way up the hill. May I see it?"
+
+He drew the sword and laid it across his knees. She leaned forward and tapped the flat of the blade with a fingernail. A clear, high note hung in the air. It took him a moment to pick out the lower one underneath it.
+
+"Yes," she said softly. "I remember that sound."
+
+"The fellow who needed the smith?"
+
+She nodded. "I was holding his sword for him when he died. One moment it was lying across my palms just as yours is now. The next I could see my hands through it. Then it was gone."
+
+Gond ran a finger along the place where the nick had been.
+
+"That captain put a foot of steel through my leg," he said. "By the time I got around to looking at it there was hardly a scratch. How much worse than that does it have to be before I start worrying?"
+
+"I'd start a little sooner, if I were you."
+
+Below them, a man with a stick had come up to Sim's shelter and settled himself on the step. A woman sat down beside him. By the time Gond got his sword back in its sheath there were two more waiting behind them.
+
+"Thought you said tomorrow morning."
+
+"I did," Sim said. "Apparently they didn't care for the idea."
+
+He started down the path. Gond got up and went after him.

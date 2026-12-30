@@ -1,149 +1,413 @@
 # Chapter 19: The Tide Turns
 
-The war council had been in session for three days, and the maps spread across the long table bore the scars of heated debate—ink stains, torn edges, and the circular marks left by countless mugs of bitter ale. Gond stood at the head of the table, his silver-white sword resting against his chair. The weapon hummed with barely contained energy, responding to the tension that filled the room like smoke from a poorly tended fire.
+Pell moved one of Grimjaw's engines half an inch to the left.
 
-"Two thousand, three hundred, give or take a few stragglers," Pell said, tapping the map. He placed a series of small wooden tokens on the map, each representing enemy formations. "Got about two hundred horses on the flanks. Six big siege engines, maybe more, right down the middle. And these are pros, Gond, not the usual dirt-scratchers we've been hitting."
+"Put that back," said Grimjaw.
 
-Thorek Ironheart leaned forward, his braided beard clicking softly as the metal rings struck the table's edge. "They're moving slow. Those engines are slowing them down, forcing them to stick to the main roads." His thick finger traced the enemy's projected route. "Here, through Millhaven Pass. It's the only way to get those machines through the mountains."
+"Can't. You'll kill my uncle."
 
-Elena Brightblade studied the terrain with a tactician's eye, her thin hands mapping elevations and chokepoints. "The pass is narrow—maybe fifty yards at its widest point. Steep walls on both sides, loose scree that would make climbing difficult." She looked up, meeting Gond's gaze. "It's perfect for an ambush, but only if we can get our forces in position without being detected."
+Grimjaw looked at the little block of wood, then at Pell. "What the hell's your uncle doing up there?"
 
-"My beauties ain't exactly mountain goats," Grimjaw rumbled, his gold-capped teeth glinting. "But I can strip 'em down. Smaller bits, easier to haul. Won't get the same reach, sure, but in a tight spot like this pass? Range won't matter. It's all about putting the hurt where it counts."
+"Been dead these six years. But if he was taking a load of fish over the pass, that's where he'd be." Pell wet his finger and rubbed out a section of the mountain. "There's a road here."
 
-Silviana Starweaver sat with her hands folded, her ancient eyes reflecting depths of knowledge that spanned centuries. "The elven paths through the high country could move small groups undetected. My people know ways through the mountains that haven't been used by human feet in generations." Her voice carried the musical cadence of her race, but underneath lay steel. 
+Gond leaned over the map. "How good a road?"
 
-"We can position archers on the heights with Grimjaw's engines," said Gond. "Rain death from above and block the pass entrance, while our main force strikes from the front, bottling them in the pass."
+"Well, when I was a lad I took a cart up it once. Took most of the morning getting the cart out again. After that I stuck to the boats." He drew a crooked line from the Millhaven end of the pass to the saddle above it. "You put your fish in two baskets, sling 'em over a mule, and if you get a good early start you can have 'em stinking up the market on the other side by noon."
 
-Maera spread intelligence reports across an empty section of the table, her network's careful observations laid out in neat rows. "My people in Millhaven say the enemy vanguard hits town tomorrow night. They're demanding food, grabbing guides, and threatening to torch the place if folks don't cooperate." Her expression was grim.
+"Can they get horses up there?"
 
-"How long?" Gond asked, his voice quiet.
+"Aye. One at a time. And they're going to have men with 'em who know the way."
 
-"If they maintain their current pace, they'll reach the valley in a week," Pell replied. "But that assumes they don't encounter any… obstacles along the way."
+Maera nodded. "They've taken eight men off the fish wharf. One to each team of oxen and two to show the horsemen the road. The wives went to the guildhall to get their wages in advance."
 
-Gond's smile was sharp as a blade's edge. "Then we'd better make sure they do."
+"Get 'em?" Pell asked.
 
-***
+"What do you think?"
 
-The preparations began before dawn, with Pell's scouts melting into the pre-dawn darkness like shadows given purpose. They carried with them detailed maps of Millhaven Pass, marking every boulder that could provide cover, every ledge that could hold an archer, every weakness in the rocky walls that could be exploited. Behind them came the main force, moving in small groups to avoid detection, their gear muffled and their weapons wrapped in cloth to prevent telltale glints of metal.
+Pell picked up the marker again. "Give me this side of the pass. I'll get word to the men to make a run for it here, where the track doubles back. Once they're round the bend we can bring the whole bloody mountain down if you like."
 
-Grimjaw's engineers worked with the focused intensity of master craftsmen, breaking down their massive siege engines into components that could be pulled by teams of oxen. The bronze-reinforced frames were disassembled into sections, the torsion springs carefully wrapped and protected, the throwing arms secured with leather straps. What had been instruments of defensive warfare were being transformed into tools of ambush, their destructive power concentrated into portable packages of death.
+"How are you going to get word to them?" Gond asked.
 
-Thorek led his dwarven warriors up the mountain paths, their heavy armor replaced with lighter mail that wouldn't ring against stone. Each dwarf carried a crossbow in addition to their traditional weapons, and their movements spoke of warriors who had fought in mountain passes before. They knew how to use terrain as a weapon, how to turn stone and gravity into allies.
+"Well, I could go down and tell 'em."
 
-Elena coordinated the human fighters, organizing them into strike teams that could move independently but fight as a coordinated whole. Former slaves who had learned the art of war stood alongside veteran soldiers who had abandoned corrupt masters, their shared purpose binding them more tightly than any oath of allegiance. They carried grappling hooks and climbing gear, prepared to scale the pass walls if the battle demanded it.
+Gond waited.
 
-Silviana led a small group of elven archers along paths that seemed to exist more in memory than reality, their feet finding purchase on ledges that human eyes could barely see. They moved with the fluid grace of their race, carrying longbows of yew and ash that could drive arrows through mail at distances that would make human archers weep with envy. Their quivers held arrows with heads designed for different purposes—bodkins for armor, broadheads for flesh, and a few special shafts with tips that gleamed with more than mere steel.
+"Seemed a pretty good idea when I thought of it," Pell said, putting the block down.
 
-Gond himself moved between the groups, checking preparations and offering words of encouragement. But those who looked closely could see something different in his bearing—a confidence that went beyond mere tactical planning. His hand rested easily on his sword's hilt, and the weapon's faint luminescence seemed to pulse from within its sheath. Divine power flowed through him like a river finding its course, no longer the uncertain trickle of his early days but a steady current of purpose and strength.
+Korgan Ironshield had spent most of the night going over his figures with Maera. By morning the five ports had acquired another three hundred men.
 
-Five days later, the last of the ambush force reached their positions. Millhaven Pass stretched below them like a stone corridor, its walls rising nearly two hundred feet on either side. The road that wound through its length was barely wide enough for two wagons to pass, and the loose scree on the slopes would make any attempt to climb treacherous at best. It was, as Elena had observed, perfect for an ambush.
+"Two thousand, three hundred, give or take a few stragglers," Korgan said. "About two hundred horses. Six big engines, right down the middle."
 
-Now all they had to do was wait.
+Gond had seen a column that size on the march. By the time the last poor bastard got on the road, the men up front were generally sitting down to dinner.
 
-***
+"How many can we get between the bends?"
 
-The enemy vanguard appeared at the pass entrance as reached its high point in the cloudless sky. Fifty cavalry rode in loose formation, their horses picking their way carefully over the rocky ground. Behind them came the scouts on foot, eyes scanning the heights for any sign of danger. They moved with the caution of professionals who understood that mountain passes were natural killing grounds, but their very caution worked against them—they were looking for obvious threats, not for the carefully concealed positions that Gond's forces had spent days preparing.
+"With the engines? Six hundred, if they're obliging enough to bunch up for us," Elena said.
 
-Gond crouched behind a boulder the size of a small house, positioned where he could see the entire length of the pass. Beside him, Thorek held a crossbow loaded with a bolt that would signal the beginning of the attack. The dwarf's breathing was steady and controlled, his eyes fixed on the enemy column with the patience of a hunter waiting for the perfect shot.
+"Then we'll have to do something about the other seventeen hundred."
 
-"First group's through," Pell's voice whispered from a speaking stone, one of Silviana's elven innovations that allowed communication across distances. "Main column's entering the pass now."
+They'd been at it till nearly dawn with that damned word of his hanging over them. At one point Thorek had asked quite civilly how he proposed to go about annihilating two thousand men with the hundred or so he could spare from the valley. Gond had been considerably less civil in his reply.
 
-Gond peered around the boulder's edge and felt his breath catch. The intelligence reports hadn't done justice to the sheer size of the enemy force. The column stretched back beyond the pass entrance, a river of steel and leather that seemed to flow endlessly between the stone walls. Siege engines rolled on massive wheels, their throwing arms reaching toward the sky like the limbs of mechanical giants. Infantry marched in disciplined ranks, their spears creating a forest of steel points that caught the afternoon light. Cavalry rode on the flanks, their horses snorting and stamping in the confined space.
+He put a finger on the road beyond the second bend. "Let the vanguard through. There's a fork here. Can your people get there ahead of them?"
 
-"Grimjaw," Gond whispered into his own speaking stone. "You ready?"
+Silviana studied the map. "We can persuade them to take the longer road. For a while."
 
-"Been ready since before you were born, lad," came the gravelly chuckle. "Just say when."
+"Good. By the time they come back looking for their engines I want 'em to have to ask us for them."
 
-Gond watched as more of the column entered the pass. The enemy commander was being cautious, sending his forces through in manageable groups rather than risking the entire army in the narrow confines at once. It was smart tactics, but it also meant that Gond's forces would face smaller numbers in each engagement.
+"And if the rear comes up while your friend's still down there talking to the fishmongers?" Grimjaw asked.
 
-The main body of the enemy army was now fully committed to the pass, their siege engines rumbling over the rocky ground with sounds like distant thunder. Officers rode up and down the column, shouting orders and maintaining formation. The professional discipline was impressive, but it also made them predictable.
+"Then you get to shoot at the rear."
 
-"Elena," Gond spoke into the stone. "Crossbows ready?"
+"With what? You've got my bloody engines up here." Grimjaw put the block back where he'd had it in the first place. "I can strip 'em down. Smaller bits, easier to haul. Won't get the same reach, mind you. Once I set 'em up I'll be lucky to cover the road from here to here."
 
-"Loaded and aimed," came the crisp reply. "Waiting for your signal."
+His broad thumbnail covered both the road and a good bit of Pell's mountain.
 
-"Silviana?"
+"How long can you give me?" Pell asked.
 
-"The heights are ours," the elf's musical voice carried clearly through the stone. "My archers have clear shots at their officers."
+"Till the first of their big machines gets round that second bend. After that you'll have one down on the flat where they can turn it on us."
 
-Gond felt the divine power surge within him, responding to the moment of decision. His sword's luminescence brightened, casting silver light across the boulder's surface. The warmth in his chest spread outward, filling his limbs with strength and his mind with clarity. This was the moment that would determine the fate of everyone who had chosen to follow him, everyone who had placed their trust in his leadership.
+"Fair enough."
 
-"For freedom," he whispered, then raised his voice to carry across the pass. "Now!"
+It was a damn sight more than Gond would have given him. He looked at the little track ending in bare parchment.
 
-Thorek's crossbow sang, its bolt taking an enemy officer from his saddle. The signal was taken up by every hidden position, and suddenly the pass erupted in controlled chaos.
-
-Pell's team at the mouth of the pass leveraged huge boulders, loosened from the sockets. These fell into the pass, precipitating a rockslide that blocked retreat for the majority of the army that had already entered.
-
-Grimjaw's modified engines spoke next, their smaller frames compensating for reduced range with increased accuracy. Bolts the size of spear shafts punched through armor and flesh, while clay pots filled with alchemical fire shattered against stone and metal, spreading flames that clung like liquid death. The narrow confines of the pass turned the siege engines' fire into a concentrated barrage that no formation could withstand.
-
-Elena's crossbowmen opened fire from concealed positions along the pass walls, their bolts raining down on the packed enemy ranks. The professional soldiers tried to raise shields, but the angle of fire made defense nearly impossible. Men fell screaming, their blood staining the rocky ground.
-
-Silviana's elven archers added their voices to the deadly chorus, their longbows sending arrows with surgical precision into the enemy ranks. Officers toppled from their horses, sergeants collapsed while shouting orders, and the careful discipline of the professional army began to fray under the relentless pressure.
-
-But the enemy was not helpless. Their own crossbowmen returned fire, forcing Gond's fighters to duck behind cover. Cavalry charged toward the pass walls, trying to reach positions where they could climb to the heights. The siege engines, those that hadn't been destroyed in the initial barrage, began to return fire, their massive bolts shattering stone and sending deadly fragments flying in all directions.
-
-It was then that Gond made his move.
-
-He vaulted over the boulder that had concealed him, his sword blazing with silver-white light that seemed to burn away the shadows of the pass. Divine power flowed through him like molten gold, enhancing his speed and strength until he moved with inhuman grace. His feet found purchase on the treacherous scree as if the mountain itself was guiding his steps.
-
-"For Alanyi!" he bellowed, the sound raw and powerful, cutting through the battle's roar. "For freedom!"
-
-The cry echoed back from his fighters, a wave of sound and fury. Thorek's dwarves poured down from the heights, their war hammers and axes gleaming in the afternoon sun. Elena's fighters emerged from concealment, their swords and spears ready for close combat. Even Silviana's elves descended from their lofty perches, drawing curved blades that sang through the air with deadly precision.
-
-The enemy tried to form defensive lines, but the narrow confines of the pass worked against them. Their superior numbers became a liability as soldiers pressed against each other, unable to maneuver or bring their weapons to bear effectively. The careful formations that had made them so formidable in open battle became death traps in the rocky corridor.
-
-Gond cut through the enemy ranks like a force of nature, his divine sword cleaving through armor and bone with equal ease. Where he passed, enemy soldiers fell back in terror, their professional discipline crumbling before the sight of a paladin in full divine fury. His blade left trails of silver light in the air, and each strike seemed to carry the weight of divine judgment.
-
-An enemy captain, his armor bearing the crossed manacles of the Slavers' Guild, charged at Gond with a two-handed sword raised high. The man was skilled, his movements speaking of years of training and battlefield experience. But skill meant nothing against divine power. Gond's blade met the captain's sword in a shower of sparks, and the enemy weapon shattered like glass. A return stroke opened the man's throat, and he fell without a sound.
-
-Around him, the battle raged with increasing intensity. Thorek's hammer crushed skulls and shattered shields, the dwarf's battle cries echoing off the pass walls. Elena moved like a dancer, her blade finding gaps in armor with surgical precision. Grimjaw's engines continued their deadly work, each shot carefully aimed to maximize destruction in the packed enemy ranks.
-
-But it was the sight of Gond himself that truly broke the enemy's will. Here was a figure from legend made manifest, a paladin of the old stories wielding divine power against those who would enslave the innocent. His sword blazed like a star fallen to earth, and his presence on the battlefield seemed to inspire his followers while striking terror into his enemies.
-
-The enemy commander, a grizzled veteran with scars that spoke of a dozen campaigns, tried to rally his men for a counterattack. He rode through the chaos on a destrier that snorted and stamped, its hooves striking sparks from the stone. His voice carried over the din, calling for his soldiers to remember their oaths and their pay.
-
-But even as he shouted, an elven arrow took him through the throat. He toppled from his saddle, and with his fall, the last organized resistance crumbled.
-
-What followed was not a battle but a rout. The professional army that had marched so confidently into the pass broke and ran, their discipline shattered by the ferocity of the ambush and the terror inspired by Gond's divine presence. Some tried to surrender, throwing down their weapons and calling for mercy. Others fought to the end, selling their lives dearly in the rocky confines of the pass.
-
-But most tried to flee, abandoning their siege engines and supplies in their haste to escape the killing ground. Some managed to break through Gond's forces at the opposite end of the pass, and streamed into the hills beyond. But the majority tried to retreat back through the mouth of the pass. When they found the exit from the pass blocked, they kneeled in surrender, cowering.
+"Get all eight of 'em, Pell."
 
 ***
 
-The sun was setting by the time the last echoes of battle faded from Millhaven Pass. The rocky ground was littered with the detritus of war—broken weapons, abandoned armor, and the still forms of those who would never see another dawn. The air was thick with the smell of blood and smoke, and the cries of the wounded echoed off the stone walls.
+Five days later Gond lay on his belly watching a man piss against a rock.
 
-Gond stood in the center of the carnage, his sword's light dimmed to a faint glow. Divine power still flowed through him, but the blazing intensity of battle had faded to a steady warmth in his chest. Around him, his fighters moved through the aftermath, tending to their own wounded and securing prisoners from among the enemy survivors.
+He'd been watching the same fellow for the better part of an hour. He'd seen him ride up with the first fifty horsemen, come back twice to hurry the infantry along, and finally dismount almost directly under Gond's nose. He'd even watched him pick a burr out of his horse's tail.
 
-The cost had been lighter than he had dared hope. Eighteen dead from his own forces, with perhaps twice that number wounded. Against an enemy army of over two thousand, it was a victory beyond his most optimistic projections. But each fallen fighter represented a life cut short, a family that would mourn, a future that would never be realized.
+He'd have given a month's pay to know what the man had done with Pell.
 
-Thorek approached, his armor stained with blood and his hammer still dripping. "It's done, lad. The ones that ran won't stop until they reach the coast, and those that stayed…" He gestured toward the prisoners being gathered under guard. "Well, they'll have some thinking to do about their choice of employers."
+"First group's through." Silviana's voice came faintly from the speaking stone cupped in his hand. "They're following us."
 
-Elena emerged from the shadows, her practical armor showing the marks of close combat. "We've secured their siege engines—six of the big ones, plus enough crossbows and spears to outfit a small army. Their supply train was carrying enough food to feed our settlement for months."
+The horseman finished, shook himself and climbed back into the saddle. Below him the road wound between walls of gray stone nearly two hundred feet high. At the narrowest point two wagons could have passed each other, provided neither driver gave a damn what happened to his wheels.
 
-Grimjaw's laughter boomed across the pass as he examined the captured siege engines with professional interest. "Look at these beauties! Dwarven-made, every one of them, but sold to the highest bidder without thought for how they'd be used. Well, they're in proper hands now."
+A team of oxen came laboring up the grade, ropes stretching tight across their backs. Then the bronze nose of a siege engine hove into view. One wheel struck the rock the horseman had just watered and the whole contraption lurched sideways. A man in a short blue smock ran up with a block of wood and chocked the wheel while the driver beat hell out of his oxen.
 
-Silviana descended from the heights with her elven archers, their movements as graceful as if they were walking through a forest glade rather than a battlefield. "The enemy's retreat is complete," she reported. "My scouts report scattered groups fleeing south, but no organized resistance remains."
+*There's one of 'em.*
 
-Maera appeared from wherever she had been observing the battle, her network's intelligence having proved invaluable in the victory. "Word of this will spread faster than wildfire," she said, her voice carrying satisfaction. "Every slaver from here to the southern kingdoms will know that the Paladin of Alanyi is not to be trifled with."
+On the far side of the road a second blue smock disappeared into a cleft in the rock.
 
-Gond nodded, but his attention was focused on the broader implications of their victory. The Slavers' Alliance had committed their main field army to this attack, confident that their superior numbers and professional training would be enough to crush the rebellion in its cradle. Instead, that army had been shattered, its remnants scattered to the winds.
+"Grimjaw?"
 
-"This changes things," Gond said, his voice still rough from the battle but clear enough to carry. "Their main army's broken. The slaver cities? They're vulnerable now. They've got their town guards, sure, maybe some hired muscle. But nothing like *this*." He gestured to the carnage.
+"Been ready since before you were born, lad."
 
-Thorek's grin was all teeth. "Aye. And now we've got their big smashers to knock on their pretty gates."
+"Any sign of Pell?"
 
-Elena nodded, already calculating. "Saltmere, Blackwater, Port Sorrow... their armies were their shield. Without them..."
+"Aye. He's got himself a job."
 
-"Without 'em, they're just rats in a trap," Gond finished, his voice hard. "Now those are cities we can crack open. People we can free. This whole rotten business? We end it."
+"What?"
 
-The divine power stirred within him again, responding to the vision of liberation that stretched out before them. For months, they had been fighting a defensive war, reacting to enemy moves and trying to protect what they had built. But this victory had changed the strategic balance.
+"Leading the off ox on the third team."
 
-Now they could go on the offensive.
+Gond raised his head an inch. Sure enough, there was Pell, hat pulled down over his eyes, plodding along with a hand on the beast's horn. As Gond watched, he stepped in a great steaming pile of ox shit.
 
-Pell materialized from the shadows, his thief's instincts having kept him alive through another battle. "So what's the plan, then? March on the cities while they're still reeling from this defeat?"
+It did him a world of good to see that.
 
-Gond looked around at the faces of his commanders, seeing the same realization dawning in their eyes. The tide of the war had indeed turned, but not in the way any of them had expected. Instead of a desperate defense of their valley sanctuary, they now had the opportunity to strike at the very heart of the slave trade.
+The first engine cleared the grade. The driver called a halt to rest his team and was promptly ordered on by the mounted officer. By the time the last engine came abreast of Gond the first was almost to the bend.
 
-"Back to the valley," he said, the decision settling in his voice. "See to our wounded. Honor our dead. Then we plan. These cities, they've dug in deep over the years. Won't be a quick kick in the door." A grim smile touched his lips. "But they *will* fall. After today, that's not a hope. It's a promise."
+"Six," said Grimjaw.
 
-As his forces began the long march back to their valley home, Gond remained for a moment longer in the pass. The setting sun painted the stone walls red as blood, and the shadows stretched long across the battlefield. Somewhere in the distance, a carrion bird called, its cry echoing off the rocks.
+Gond had counted five. Then he spotted another man making his way up the fish road on hands and knees, the soles of his boots showing white where the nails had worn through.
+
+"Seven."
+
+The man in the blue smock was back under the first engine. He was hammering at something with his block of wood. Pell came trotting up the line, ducked under the traces and caught him by the arm. The man shook him off.
+
+"Oh, for the love of Alanyi," Gond muttered.
+
+Thorek, crouched beside him with his crossbow ready, gave him a puzzled look.
+
+The officer rode forward to see what the trouble was. The man gave one last whack with the block and ran. Pell took off after him.
+
+The near wheel of the siege engine rolled majestically on around the bend.
+
+The rest of the engine dropped onto the axle with a crash that sent half the team down in a tangle of harness. The officer's horse shied, throwing him up against the wall. An infantryman jabbed at Pell with his spear. Pell went sprawling, scrambled up again and vanished into the cleft after the man in blue.
+
+"Now!"
+
+Thorek's crossbow sang. High above the mouth of the pass, three men threw their weight on the ends of long poles. For an instant Gond could see daylight under a slab of rock the size of a house.
+
+It slid out a few feet and stopped.
+
+*Oh, shit.*
+
+Then the whole face of the slope below it gave way.
+
+He lost sight of the rear of the column in a rolling cloud of dust. Stones bounced clear across the road and smashed against the opposite wall. Through the rumbling he heard Grimjaw's first volley go over, followed almost immediately by a second from the ledge below him. One of the great bolts went clear through a pair of oxen. Another caught the driver of the third team in the chest and pinned him to the frame of his machine.
+
+Men at the rear broke and ran for Millhaven. Those on the near side of the slide pushed forward, driving the infantry up against the stalled engines. Elena's crossbowmen fired down into them.
+
+So far, so good.
+
+A stone chip took a nick out of Gond's ear. Thorek hauled him back by the belt just as a second bolt shattered against the rock where his head had been.
+
+"That one's working," the dwarf remarked.
+
+The fourth engine had slewed across the road. Its crew had backed one wheel up the bank to get the elevation they needed. Even as Gond peered over the edge, they let fly again. A man on the lower ledge spun halfway round and sat down. His feet dangled over the edge for a moment before he toppled off.
+
+Gond put the stone to his mouth. "Grimjaw, get that bastard!"
+
+"Can't depress the arm far enough. Get him to move back twenty yards, would you?"
+
+"Right." Gond shoved the stone inside his shirt. "Come on."
+
+He went down the scree on his backside, digging in his heels to steer. Thorek and half a dozen dwarves came sliding down behind him. By the time he hit the road his boots were full of gravel and he was going considerably faster than he'd intended.
+
+He ran straight into a spearman, knocked him flat and went over him headfirst.
+
+The fellow saved Gond's life by hanging onto his spear. Gond tripped over the shaft getting up, and a two-handed sword whistled over his head.
+
+A captain, by the crossed manacles worked in gold on his breastplate. Damned good with that great awkward thing, too. He'd shortened his grip on the backswing and was coming in low to take Gond across the belly even as Gond got his own blade out.
+
+The captain's sword broke about a hand's breadth above the hilt.
+
+Gond's return stroke opened his throat.
+
+For a moment they stood almost nose to nose. The captain looked down at the stump of his sword. So did Gond. There wasn't a nick in the edge of the bloody thing.
+
+Then the captain sagged against him, blood pouring down the front of Gond's mail.
+
+"Get down, you fool!"
+
+He let the body take him down. Thorek's hammer sailed over the two of them and caught the man at the windlass squarely between the shoulder blades.
+
+By the time Gond got disentangled the dwarves had the engine. Thorek was trying to persuade the surviving crew to back it down the bank. From the far bend came a great deal of shouting and the squeal of wood scraping on stone. The first engine was going over on its side, shoved bodily off the road by the men behind it.
+
+Gond could see daylight beyond them. They'd got the road open.
+
+"Let 'em go!" he yelled as two of the dwarves started after them.
+
+The men pouring out the far end of the pass could run all the way to the next kingdom for all he cared. It was the ones behind him he was worried about. A good hundred spears had formed up against the slide, points out. With the engines between them and Elena's men they'd be able to take the pass back a wagon length at a time.
+
+He fished the speaking stone out of his shirt. Slippery little bastard. He wiped it on his breeches.
+
+"Lower battery! Give those spearmen another volley!"
+
+He heard the order repeated a little way above him. Then a woman's voice, quite distinct.
+
+"No."
+
+Gond looked up. He could see the underside of the throwing arm sticking out over the ledge. Behind it the crew chief had her hand on the release.
+
+"I said fire, damn you!"
+
+"And I said no. Look at 'em!"
+
+A spear clattered onto the road. A man stepped over it and went down on his knees, both hands on top of his head. Behind him the front rank had opened up. Through the gap Gond could see men kneeling four and five deep in the dust.
+
+One of the points still sticking up wavered, then went over backwards as its owner let go.
+
+From somewhere up the ridge came the ratcheting of a windlass.
+
+"Hold your fire!" Gond bellowed into the stone. "All along the line. Pass it on!"
+
+The ratcheting stopped. The order came back to him from Elena, then Grimjaw, then faintly from the high ground beyond the slide.
+
+The woman on the ledge was still watching him.
+
+"Get a couple of your people up where they can see the far side of that bloody heap," he called up to her. "Let me know if anyone comes back."
+
+"Aye."
+
+"And leave that thing loaded."
+
+"Did you think I was going to unwind it by hand?"
+
+Gond put his sword away and walked out into the open.
+
+The first man on his knees was bleeding from the nose. Blood dripped off his chin onto his breastplate. When Gond stopped in front of him he screwed his eyes shut.
+
+"Who's in charge here?"
+
+The man opened one eye and looked past him at the captain.
+
+"Besides him."
+
+***
+
+By sundown Elena had a hundred and nineteen prisoners. Then a man they'd laid out with the dead sat up and asked for a drink.
+
+"A hundred and twenty," she said, striking out the figure. "I'm putting a dozen on each watch. We'll need three watches, more if you want anybody fit to fight when we get home."
+
+"Where the hell are we going to put them all?"
+
+"The stockyard. It's fenced, there's water and we can get the wounded under the cattle sheds. I've sent word to move the cows."
+
+"Anybody ask the cows?"
+
+"No. I've had enough trouble with the men."
+
+Their weapons lay stacked on the other side of the slide. Down by the stream a file of prisoners passed full water buckets up one side of the bank and empty ones down the other. The man with the bloody nose was in it.
+
+"How many of ours?" Gond asked.
+
+"Eighteen dead. Still getting the wounded down."
+
+He could see a pair of boots sticking out from under a cloak at the foot of the ledge. He'd watched those boots swinging back and forth over his head.
+
+"Some of these men were pressed in Millhaven," Elena said. "So they say. I've got others accused of burning out a farm on the way up. Who's going to hear them?"
+
+"You are. Send for the people who saw it. Start as soon as they get there."
+
+"Good. You can tell Lira how long we'll be feeding them."
+
+Grimjaw had three of the six engines fit to travel. Two needed new axles and the sixth, he informed Gond, would make a very fine bonfire. It took another day to get the road clear enough to bring the supply wagons through and the better part of the following morning to find out what was in them.
+
+The answer, as far as Gond was concerned, was mostly weevils.
+
+"Here." Pell tossed him a handful of barley. "Try that."
+
+Gond bit down on a grain. Hard and dry. "How much?"
+
+"Twenty sacks."
+
+"Well, that's something."
+
+"All twenty belong to Millhaven." Pell pointed to a row of sacks set well apart from the rest. "Those are ours."
+
+"All ten?"
+
+"Generous bastards, aren't they?"
+
+The fellow in the blue smock came up with a pair of saddled horses. He'd been introduced to Gond as Will, and had spent most of the morning picking out the sacks with the fish guild's mark on them.
+
+"Got a cart with a broken wheel down the supply road," he said. "Just past the ford. Two men trying to get it back on."
+
+"Well, you ought to be able to help 'em with that," Gond said.
+
+"I would, only they had a woman tied to the back of it. She was having a bit of trouble keeping up when I passed 'em yesterday."
+
+Pell took the reins. "Coming?"
+
+***
+
+The two men had got the wheel on all right. Now they were having the devil's own time getting the horse out of the traces. It had put a foot through a rotten plank in the little bridge below the ford.
+
+Gond rode up on the off side, leaned down and laid the edge of his sword against the back of the nearer man's neck.
+
+"Hands on the cart."
+
+The other fellow made a grab for a crossbow on the seat. Pell kicked it out of his reach and caught him one across the ear with the flat of his blade.
+
+"Hands on the cart," Pell repeated. "Getting hard of hearing?"
+
+The woman was sitting in the road, her wrists tied together above her head. The rope ran through an iron ring in the tailboard. She'd lost both shoes. Gond cut her loose and handed her his knife.
+
+"Can you manage?"
+
+She nodded and hauled herself up by the tailboard. Two men and a girl lay trussed in the bed of the cart. By the time Gond had the plank pried up and the horse on its feet she'd cut the others free.
+
+"Now, what the hell am I going to do with you two?"
+
+"Well, you could always let us go, mate."
+
+He'd heard that voice in his sleep often enough. For a long time after he'd got off the ship he'd wake up with the last two words still ringing in his ears.
+
+*Nothing personal.*
+
+"Turn around."
+
+Kael turned first. His left ear was beginning to swell. Beside him Borin still had his big hands spread out flat on the side of the cart.
+
+"Go on, Borin. Turn around. Let's have a look at you."
+
+Borin had grown a beard. Otherwise he looked much the same as he had the night he'd stood on a bench at the Prancing Dragon and drunk Gond's health in ale Gond had paid for.
+
+"Well, I'll be damned," Pell said. "These the two?"
+
+"Aye. Bought me a couple of drinks. Put something in the second one and sold me to the slavers while I was out cold."
+
+"First one," Kael said.
+
+Gond stared at him.
+
+"You never finished the second."
+
+The woman held out Gond's knife, hilt first. "Who's going to do something about us?"
+
+For a moment he couldn't make head or tail of what she was asking him.
+
+"You know what they did to you," she went on. "You want me to tell you what they did to us?"
+
+"Aye," he said, taking the knife. "I do."
+
+They'd run when the army came through their master's farm. The catchers had overtaken them before they'd got a mile down the road. Borin had hit the older man in the mouth with the butt of his crossbow. The girl had tried to get away while they were tying him up. That was why her mother had been made to walk.
+
+"How far?"
+
+"Ask him. He rode."
+
+Kael looked down at her feet.
+
+Gond squatted beside her. There was gravel embedded in the raw flesh of both heels. He got his waterskin and washed out what he could. The girl helped him bind them up with strips torn off the bottom of his shirt.
+
+When he got up Pell was gathering the weapons into a blanket.
+
+"Plenty of room in the stockyard," he said.
+
+Gond had been working out what he'd do to Borin and Kael since the first night in the hold. In all that time it had never once occurred to him he'd have to feed the bastards.
+
+"How many others out here doing this?" he asked.
+
+Borin shrugged. "Half the lads we used to ride with. You've made it damned hard to earn an honest living, Gond."
+
+Pell started to laugh. Borin looked quite put out.
+
+"All right," Gond said. "I want you to find those lads. Tell 'em what happened to the army they were following. Tell 'em the people who ran are under our protection. Next man we catch running 'em down is liable to get a crossbow bolt through his guts before he even sees us. Got that?"
+
+Borin nodded.
+
+"Both of you. I want it heard in every pisshole on the coast where a man can hire a sword."
+
+"You're letting 'em go?" the woman asked.
+
+"To carry a message."
+
+"I heard the message."
+
+She held out her hand to her daughter. Between them they managed to get her up on the seat of the cart.
+
+Pell waited till they were out of earshot before he said, "I could have had that word all over Millhaven by tomorrow night."
+
+"I know."
+
+"Well?"
+
+Gond took the bundled weapons from him and slung them across his saddle. "I want 'em to hear it from somebody they know."
+
+"Aye," Pell said. "I daresay you do."
+
+They took the cart as far as the ford. There was a party of Grimjaw's men camped by the water with a pot of beans on the fire. Gond got bowls for the four passengers and saw them settled in one of the empty wagons going back to the valley. There was room for the woman to put her feet up.
+
+He got two more bowls.
+
+Borin ate his standing up. He wiped the bowl out with a finger and licked it clean, then started down the road to Millhaven without so much as a by-your-leave. Pell had given the pickets orders to let the two of them through.
+
+Kael sat on his haunches by the fire, scraping round the rim of his bowl with a wooden spoon.
+
+"Say I do what you tell me," he said. "I give up catching. What pays a man for that?"
+
+"You used to guard caravans."
+
+"With what?" He glanced at the bundle across Gond's saddle.
+
+Gond opened his mouth. A year or two back he'd have been able to give him half a dozen names off the top of his head. Men who'd advance a fellow enough for a sword and a decent pair of boots if somebody they trusted would vouch for him.
+
+Kael waited.
+
+"There's more in the pot," Gond said finally.
+
+"Aye. Thanks."
+
+He had a second bowl, washed it out in the ford and went after Borin.
+
+By the time Elena came down with her roll they were long gone. Gond gave her the names of the four people on the wagon and told her where to find them. She added four to the tally for Lira, put down ten sacks of barley against it and sent the fastest rider they had on ahead.
+
+"Any more?" she asked.
+
+Down the road the pickets were putting the barrier back up.
+
+"That's all," he said.

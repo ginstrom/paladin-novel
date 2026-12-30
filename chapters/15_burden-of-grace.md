@@ -1,225 +1,413 @@
 # Chapter 15: Burden of Grace
 
-The victory had come at a price.
+"Seven dead," Pell said. "Twelve wounded. Three in a bad way."
 
-Gond knelt beside the still form of young Willem, one of the settlement's newest arrivals—a boy of perhaps sixteen who'd taken up a sword for the first time in his life three hours ago. Now he lay motionless on the bloodstained grass, his chest rising and falling in shallow, labored breaths.
+"And Voss?"
 
-"Internal bleeding," Sim said quietly, his hands already stained red from his examination. "The crossbow bolt went deep. I've done what I can, but…"
+"Dead. What's left of his company's halfway down the mountain by now."
 
-But it wasn't enough. Gond could see that much without divine sight. The boy's skin had taken on the waxy pallor that spoke of life ebbing away, and his breathing grew more ragged with each passing moment.
+Gond barely heard the last of it. He'd had his hands clamped around the shaft of the bolt all the way back to the palisade, trying to keep the damn thing from moving. Now Sim had cut Willem's shirt away and he could see what a hell of a job he'd made of it.
 
-Around them, the settlement bore the scars of battle. The slavers had been routed—those who survived the initial charge had fled into the forest, leaving behind their dead and wounded. Captain Voss himself lay among the fallen, his expensive armor no protection against the fury of people fighting for their homes.
+"Hold him still," Sim said.
 
-It should have been a moment of triumph. Instead, Gond's shoulders sagged as if invisible stones had been piled upon them, each fallen defender adding to the burden that pressed down on his spine.
+He got the head out. For a moment the blood welled up between his fingers, then slowed to a trickle.
 
-"How many?" he asked.
+"Still bleeding inside," he muttered.
 
-"Seven dead," Pell reported, his voice carefully neutral. "Twelve wounded, three seriously. Including young Willem." He paused. "Could have been much worse."
+On the next blanket Silviana was bent over Peska. Beyond her lay Sif, one arm twisted up under her, a wad of bloody linen pressed into the crease where her leg joined her body. Her sister knelt beside her, both hands on the pad.
 
-Could have been. But Willem was dying, and two other defenders lay nearby in grave condition.
+"How long do I have to keep pressing?" she asked.
 
-Gond placed his hands on Willem's chest, feeling for the familiar stirring of divine power. It came readily, flowing through him like warm honey. The divine light sought out the damaged places within the boy's body—the internal bleeding, the shattered ribs, the trauma that went deeper than flesh.
+"Till I get back to you," Sim said. "Put all your weight on it. That's right. I'll be right back."
 
-The healing began, golden light suffusing Willem's broken form. Gond felt the boy's wounds responding, blood vessels mending, bones knitting together. For a moment, hope flared in his chest. Willem's breathing steadied, color returning to his pale cheeks.
+Willem caught at Gond's sleeve.
 
-Then, like a gentle but unmistakable pressure against his consciousness, came Alanyi's voice: *Ease his suffering, my son. But his path ends here. Provide comfort, not healing. His spirit yearns for release.*
+"Did I get him?"
 
-Gond's hands trembled. The divine instruction was clear, undeniable. But Willem was so young, had fought so bravely. Surely the goddess would want him to live, to see the world they were building.
+"Aye," Gond lied. "Got him good. Now lie still and let me see what I can do about that hole in you."
 
-"No," Gond whispered, pouring more power into the healing. "I can save him. I can—"
+He slipped his hands under Sim's. The warmth came readily enough. Too damn readily. Before he could catch his breath he was following the track of the bolt down through splintered bone and torn flesh, closing up one little hole after another. He'd get one stopped and the pressure would start the next one bleeding again.
 
-The warmth that had filled his chest suddenly drained away, leaving behind a hollow ache that echoed with each heartbeat. His fingertips, which had tingled with divine energy moments before, now felt cold and numb. The golden light flickered and died, abandoning him to channel his own mortal will against death itself. Sweat beaded on Gond's forehead as he fought to continue the healing without divine support. The effort was enormous, like trying to fill a river with a bucket. His vision blurred, his hands shook, and he felt something fundamental within himself beginning to tear.
+Willem's breathing steadied. A little color came back into his cheeks.
 
-Around him, he could hear voices—Sim urging him to stop, Silviana speaking urgently in elven, others calling out in alarm as they saw him collapsing.
+"There you go," Gond murmured. "Just a bit more."
 
-Willem's eyes fluttered open, meeting Gond's for a brief moment. The boy's lips moved, forming words too quiet to hear. Then his chest stilled, and the light faded from his gaze.
+The ache caught him under the ribs.
 
-Gond's hands fell away as consciousness fled. He collapsed beside Willem's body.
+*Ease his suffering, my son. His path ends here.*
 
-***
+He'd asked Silviana how he'd know when Alanyi spoke to him. Well, she'd been right about that much. He'd have known that voice anywhere.
 
-Gond regained consciousness in the healer's tent. Sim and Silviana were sitting beside him.
+"No," he whispered.
 
-"Where are the other wounded?" asked Gond.
+His hands began to shake. Sim tapped him twice on the wrist.
 
-Sim's expression was pained. "You've been out for five days. Silviana and I together were able to save Peska, but Sif…"
+There was still time to draw back. He could ease the pain, let Sim take his place, move down to the other end of the row. He could hear Sif's sister asking if it mattered that the blood was coming right through the pad.
 
-Gond closed his eyes. The corners of his mouth drew back in a grimace.
+Willem opened his eyes. His hand closed on Gond's and for a moment Gond could feel the iron dragging at his left wrist and Jord's fingers slipping out of his.
 
-"You did everything you could," Sim said gently.
+"Hang on, lad."
 
-"Did I, Sim? Did I really?" Gond’s voice was a ragged whisper. "She *told* me. Alanyi. Said to let him go, ease his pain... let him find peace. But I was too damn stubborn. Thought I knew better than a goddess." He choked back a sound that was half sob, half snarl. "And Sif... Sif's dead because of my bloody pride."
+Gond drew his wrist out from under Sim's fingers and went back in.
 
-"Gond—"
+He'd lost all feeling in his hands now. Somewhere close by Sim was shouting at him to stop. Just one more little tear, so small Gond could have covered it with the tip of his finger. He got the edges together. Held them.
 
-"Nine people died because they believed in me. Because they thought the 'Healer in the Hills' could protect them from anything." He looked up at Sim, his eyes hollow. "And when the goddess herself gave me clear instruction, I ignored it. What kind of paladin does that make me?"
+The heart under his hands gave a little flutter and stopped.
 
-Before Sim could answer, Silviana spoke up. The elf's usually serene expression was troubled, her ancient eyes reflecting a pain that went deeper than the day's losses.
+For an instant he could see the boy's face quite clearly, his lips moving as if he were trying to tell Gond something.
 
-"Come," she said simply. "There is something you need to see."
-
-She led him away from the battlefield, through the settlement and up the slope toward the old temple ruins where they'd first practiced channeling divine power. Gond followed, still weak but able to walk. Instead of stopping at their usual meditation spot, Silviana continued climbing, following a path Gond had never noticed before.
-
-The trail wound through dense forest, marked only by occasional stones that seemed to have been placed with deliberate care. As they climbed higher, the sounds of the settlement faded below them, replaced by the whisper of wind through ancient trees.
-
-"Where are we going?" Gond asked.
-
-"To a place of answers," Silviana replied. "Or perhaps, to a place where the right questions become clear."
-
-They emerged into a circular clearing dominated by a single massive oak tree. The bark was deeply furrowed, each groove and ridge telling the story of countless seasons. The scent of rich earth and growing things filled the air, while overhead, the canopy rustled with a sound like distant voices sharing ancient secrets. The tree's branches spread overhead like a living cathedral, and at its base, carved into the bark itself, was a symbol Gond recognized—the intertwined circles of Alanyi, goddess of peace and mercy.
-
-"Every paladin of Alanyi has a tree that marks their connection," said Silviana without preamble. "Alanyi bid me to carve this symbol for you, making this your tree."
-
-Gond approached the tree slowly, his fingers tracing the worn grooves of the carving. The bark felt warm beneath his touch, as if life pulsed just beneath the surface. "How many paladins have there been?"
-
-"Fewer than you might think. More than the world remembers." Silviana's voice carried the weight of centuries. "Each one faced the same crisis you face now—the moment when divine power proves insufficient to prevent all suffering, when the burden of choice becomes too heavy to bear."
-
-"And what happened to them?"
-
-"Some broke under the weight. They abandoned their calling, convinced they were unworthy of divine grace." Silviana's eyes were distant, remembering. "Others became consumed by their power, believing themselves above mortal concerns. Both paths lead to the same destination—the loss of what makes a paladin truly effective."
-
-Gond slumped against the ancient bark, the rough surface a small comfort. "And the others? The ones who didn't break or go mad with power?"
-
-"They learned the hardest lesson, Gond. That this power... it's not about stopping every tear, every death. It's about trusting that Alanyi sees a bigger picture, a pattern we can't. That sometimes, true mercy is... letting go."
-
-The words were like hammer blows. "So I'm just supposed to... what? Nod and say 'fair enough' that Willem's dead? That I spat in Alanyi's eye because I was too arrogant to listen?"
-
-"You are supposed to accept that Willem died because it was his time, and Alanyi knew his spirit was ready for release. That seven good people died because they chose to stand against evil, knowing the cost." Silviana turned to face him, her expression gentle but implacable. "Your defiance was not malice, Gond—it was love. But divine wisdom encompasses more than mortal understanding."
-
-"But I nearly died trying to save him—"
-
-"And that taught you something crucial about the relationship between divine will and mortal desire." She placed a hand on his shoulder. "The gods do not give us power to override their judgment, but to serve their greater purpose. The question is not whether you can save everyone—it is whether you will learn to trust divine guidance even when your heart rebels against it."
-
-Gond closed his eyes, feeling the weight of her words settle over him. In the distance, he could hear the sounds of the settlement—people rebuilding, tending to the wounded, preparing for whatever came next. They were continuing on despite their losses, finding strength in each other and in the hope he'd helped kindle. He stayed there for a long time, the ancient oak a silent witness to his turmoil. Eventually, he rose, the stiffness in his limbs a dull echo of the ache in his spirit, and made his way back down to the valley.
+Then his forehead hit the floor.
 
 ***
 
-Two days later, the raw edge of grief had settled into a heavy quiet that lay over the valley like the morning mist. Nine fresh mounds of earth marked the resting place of those who had fallen defending their new home. Gond stood before them as the first light of dawn touched the peaks, the air cold and still. He had visited at dusk the day before, and again now, a silent vigil for Willem, for Sif, for the seven others whose names were now etched into the valley's memory. His shoulders were slumped, not from physical exhaustion, but from a weariness that settled deep in his bones. He ran a hand over the rough wood of a hastily made grave marker, the name 'Willem' barely legible.
+"Where are the other wounded?"
 
-A twig snapped behind him.
+Sim looked up from the foot of the bed. He had a needle in his hand and one of Gond's socks pulled over his fist.
 
-Gond’s body tensed as he turned.
+"Well, for a start," he said, "most of them have gone home."
 
-A figure emerged from the tree line—a dwarf, but unlike any he'd encountered before. This one wore armor that gleamed with more than mere polish, inscribed with runes that seemed to shift and flow in the pale light. His beard was iron-gray, braided with small metal rings that chimed softly as he moved. At his belt, he carried a warhammer that radiated an aura of barely contained power.
+"How long?"
 
-The dwarf’s gaze took in the scene – the fresh graves, Gond’s solitary figure. "A heavy price for peace." His voice was rough, accented with the cadence of mountain folk.
+"Five days."
 
-"Who are you?" Gond asked simply.
+Gond tried to sit up. Sim put the sock aside and helped him get his back against the wall. By the time he'd managed that, he needed to lie down again.
 
-"Thorek Ironheart, of the Iron Covenant." The dwarf’s eyes fixed on Gond with an intensity that was almost physical. "Word reached us of a battle here. And of a man leading the defense, a paladin of Alanyi, some said." He gestured to the graves. "I see I was late to the dance, but the music lingers."
+"Willem?"
 
-Gond’s posture didn’t ease. "And what do you find, now that you're here?"
+Sim shook his head.
 
-Thorek studied him for a long moment, his eyes moving from Gond's face, still etched with sleeplessness and sorrow, to the sword at his side. The dwarf's expression shifted, a flicker of professional interest replacing his initial assessment.
+"Peska?"
 
-"May I?" Thorek gestured toward the weapon.
+"She'll keep the arm. Silviana got the bleeding stopped and the two of us managed to get the shoulder back in. She's been giving me hell about the sling."
 
-Gond hesitated, then drew his blade and offered it hilt-first. The silver steel caught the dawn light, its surface unmarked despite the battle.
+"And Sif?"
 
-Thorek took the sword with the reverence of a master craftsman, his calloused fingers running along the fuller, testing the balance, examining the edge with an expert's eye. His breathing grew shallow as he studied the weapon, turning it this way and that. The dwarf's weathered hands traced the blade's surface with the delicate touch of someone who understood metal at its most fundamental level. He held it up, squinted at the grain of the steel, even brought it close to his ear and tapped it gently with one thick finger, listening to the tone it produced.
+Sim picked up the sock again. The point of the needle had come right through the heel and stuck in the blanket.
 
-"By Turin's hammer," he whispered, his voice filled with awe. "This is no mortal blade."
+"Sif died while you were unconscious. Before we got her off the floor."
 
-"What do you mean?" Gond asked, his own weariness momentarily forgotten.
+"She told me," Gond said.
 
-The dwarf looked up, his eyes wide with something approaching religious fervor. "I have worked metal for over two centuries, lad. I have forged weapons for kings and heroes, blades that have carved their names into legend. But this…" He held the sword up, watching light play along its perfect edge. "The steel is too pure, the balance too perfect. The edge holds a sharpness that should be impossible to maintain. And the way it resonates when struck—it sings with harmonics I've never heard from earthly metal. This is beyond my ability to forge. Beyond any mortal smith's ability."
+"Who did?"
 
-"Silviana spoke of weapons transformed by divine will," Gond murmured.
+"Alanyi. Told me to ease his pain and let him go. Didn't you hear her?"
 
-"Silviana is right," Thorek replied, carefully returning the weapon to Gond's hands, "You carry a blade touched by the divine. The steel itself has been blessed, transformed into something that exists as much in the realm of spirit as in the world of flesh."
+"I heard you say no. I thought you were talking to me."
 
-Gond stared at the sword, remembering the sword's seeming transformation from iron to silver sword-steel.
+"I was talking to both of you."
 
-Thorek looked from the sword to the graves, then back to Gond. "I came seeking a paladin. I find a man who stands guard over his dead, who carries their loss like a shield. A man willing to burn out his own soul to heal the wounded, even when it nearly kills him. A leader who grieves for every soul he couldn't save." The dwarf's expression softened slightly. "I find a paladin, right enough. One who's learning the hard way that even a god's chosen champion can't walk the path without allies."
+It took Sim a good long time to get the needle free of the blanket.
 
-"Allies?" Gond echoed, the word tasting foreign on his tongue, still thick with grief.
+"I should have gone straight to Sif," he said. "When you went down you weren't breathing. I turned you over and got your tongue out of the way. By then Silviana was calling for help with Peska."
 
-"The Iron Covenant has watched the corruption of the Marshal Order for two centuries," Thorek said, his voice carrying the weight of old anger. "We have seen Turin's teachings twisted to serve those who would enslave the innocent. It began when the kingdom banned worship of Gorlatch—the old evil god—and his followers went underground, infiltrating other orders. The corruption spread like poison through the ranks." His expression darkened. "We have waited for a sign that the old alliance between our peoples might be renewed."
+"If I'd left Willem when she told me to, I could've saved Sif."
 
-He stepped forward, extending his hand to Gond. "Your victory here was not won by divine power alone. It was won by people standing together, fighting for something greater than themselves. That is the true strength of a paladin—not the miracles you can work, but the hope you can inspire in others."
+"Could you?"
 
-Gond looked at the offered hand. Slowly, he reached out and clasped the dwarf's forearm in the traditional warrior's greeting. As their hands met, Thorek spoke a phrase in the old dwarven tongue, his voice carrying the weight of ritual and ceremony. The metal rings in his beard chimed softly, and for a moment, the air itself seemed to thrum with significance.
+Gond looked up sharply. Sim met his eyes.
 
-"The Iron Covenant offers its aid," Thorek said formally. "Our weapons, our knowledge, our strength in the battles to come. But more than that, we offer partnership—the chance to rebuild what was broken, to restore the alliance that once stood against the darkness."
+"I'd like to know," the priest said. "I've been lying awake at night trying to figure out what I could've done if I'd got there a little sooner."
 
-"And in return?"
+Outside, somebody asked if Gond was awake. Sim called out that he was.
 
-Thorek's smile was fierce and proud. "In return, you continue being what you are—a beacon of hope in a world that has forgotten what hope looks like. You stand against the slavers and their corrupt allies. You show the world that divine power still flows to those worthy of it."
+Sif's sister came in carrying a blanket folded up small against her chest. She set it down beside the bed.
 
-Gond felt something shift inside him—not the divine power he'd grown accustomed to, but something more fundamental. The crushing weight of solitary responsibility began to ease, replaced by the strength that came from shared purpose.
+"I boiled it twice," she said. "You'll have to turn that side down. I can't get the stain out."
 
-"There will be more battles," he said.
+"You could've kept it," Sim said.
 
-"Aye, there will."
+"I don't want the damned thing."
 
-"More losses. More hard choices."
+She stood there looking from one to the other of them.
 
-"Aye. But you will not make them alone."
+"I called you," she said finally.
 
-Gond looked towards the settlement, where the sounds of life were beginning to stir. Smoke rose from cooking fires, and the distant clang of a hammer on metal spoke of rebuilding.
+"I know," Sim said.
 
-It wasn't perfect. It wasn't safe. But it was real, and it was worth fighting for.
+"You said you'd come back."
 
-"When do we start?" he asked.
+"I did. I'm sorry."
 
-Thorek's grin was answer enough.
+"How was I supposed to hold on and go get somebody at the same time?"
+
+Gond swung his feet over the edge of the bed. He had to hang on to the frame to keep from pitching forward.
+
+"You couldn't. I heard you calling, too."
+
+"I know you did. You looked right at me."
+
+He had no recollection of looking at her. What he could remember, down to the last bloody detail, was the little tear he'd been trying to close up inside Willem's chest.
+
+"When Sim tapped me on the wrist," he said, "that was the signal for me to stop. Alanyi had already told me there was nothing more I could do for Willem except ease his pain. I went right on trying to save him."
+
+"Why?"
+
+"I thought I could."
+
+She rubbed the heel of one hand with the thumb of the other. There were little half-moon cuts where her nails had dug into the skin.
+
+"My brother says you killed her."
+
+Sim started to say something.
+
+"I told him to go to hell," she went on. "He was up in the woods chasing those bastards while I was sitting on the floor with my hands in her guts. He could've come back, too."
+
+She pulled the blanket toward her, straightened a turned-under corner and pushed it back again.
+
+"Next time," she said, "I want somebody to start at the other end."
+
+"What do you mean?" Sim asked.
+
+"You and Gond can work on the first one all day if you like. I want somebody else going down the line. Somebody who'll keep going even if the two of you drop dead."
+
+"All right," Sim said.
+
+"Who?"
 
 ***
 
-The war council convened that evening around the central fire, the flickering flames casting dancing shadows across the faces of those gathered. Gond sat with Thorek on his right and Silviana—who had greeted the dwarf’s arrival with quiet understanding earlier in the day—on his left. Pell, Sim, and Lira completed the circle. Around them, the settlement had settled into its nightly routines, but there was an undercurrent of anticipation in the air, fueled by the news of the dwarf’s arrival and the alliance he brought.
+It was another two days before Gond could manage the climb up to the pine grove. Silviana let him sit on his usual rock long enough to catch his breath, then started up the path again.
 
-"The attack by the slavers was not random," Thorek said without preamble. "The Crimson Company is—was—one of the most professional slaver outfits on the continent. They don't move without significant payment and solid intelligence."
+"Where the hell are we going now?"
 
-"Someone hired them specifically to take me," Gond said. It wasn't a question.
+"Just up to the oak."
 
-"Aye. And when they failed to return, their employers will send others. Larger forces, better equipped, more ruthless." The dwarf's expression was grim. "You have perhaps a month before the next attack. Maybe less."
+He'd heard people in the valley refer to it as *the* oak, which had struck him as bloody silly considering how many of the things grew on the hillside. Then he got around the last bend in the path and saw it.
 
-"Then we need to be ready," Pell said. "Better defenses, more fighters, escape routes—"
+One of the lower branches was as big around as the trunk of any tree Dax had felled for the palisade. It came down nearly to the ground, then curved up again, thick with green leaves. Gond ducked under it.
 
-"No." Gond's voice, though quiet, sliced through the planning. "No more running. No more hiding."
+At eye level, cut into the deeply furrowed bark, were the intertwined circles of Alanyi. A bead of clear sap swelled at the bottom of one of the cuts. There were still chips of bark caught in the folds of a root.
 
-The circle fell silent, all eyes on him. He saw their questions, the same ones that had gnawed at him since Willem died.
+"Your work?" he asked.
 
-"We've been reacting," he said, his gaze sweeping over them. "Waiting for them to hit us, patching the walls, mourning our dead. That's not living. That's just... waiting for the end. And it's not enough. Not while this scum still draws breath and deals in chains."
+"Yesterday afternoon. Alanyi asked me to do it."
 
-Silviana's eyes, ancient and knowing, met his. "What are you saying, Gond?"
+"Yesterday?"
 
-"I'm saying we stop cowering. We take the fight *to them*." His voice gained strength, a spark of the old fire, but tempered now with a weary resolve. "The slavers, the ones who pay them, the whole rotten system. We burn it down. And we build something decent from the ashes."
+"Yes."
 
-Thorek leaned forward, a slow grin spreading across his face. "That's not a battle you're talking about, son. That's a war."
+*After Willem.*
 
-"Then it's a war," Gond said, the words settling over the fire like a vow. "A war to give folk a chance to live free, without looking over their shoulder every day."
+"It's an old custom," she said. "When a paladin of Alanyi took up residence in a place, we marked a tree. People who needed him could come and wait there. Even if the town had been burned and there wasn't a house left standing, chances were the tree would still be there."
 
-"The Iron Covenant has been preparing for such a war for two centuries," Thorek said slowly. "We have weapons, siege engines, warriors trained in the old ways. But we have lacked something crucial—a cause that could unite the scattered forces of good."
+"What if the paladin was a hundred miles away?"
 
-"And now?" Sim asked.
+"Then one of us sat with them till he got back."
 
-The dwarf's smile was fierce and proud. "Now we have a paladin."
+Gond eased himself down onto the root.
 
-As the council continued late into the night, planning and preparing for the battles to come, Gond felt the last of his doubt fade away. Willem's death still grieved him, and he knew there would be more losses ahead. But he also knew that the boy's sacrifice—and the sacrifice of all who had fallen—would not be in vain.
+"Did she say anything else?"
+
+"She was quite particular about which tree she wanted."
+
+"About Sif, I mean."
+
+"No."
+
+"Would she have lived if I'd got there in time?"
+
+Silviana sat down beside him. "Her sister asked me the same thing. I couldn't tell her. I had both hands inside Peska's shoulder. The first good look I got at Sif was when I helped wash her."
+
+He scraped a little dab of sap off his thumb.
+
+"She asked me something else," Silviana said. "Whether I'd be willing to start at the other end next time. I told her I would. Now I'd like two people who know what they're doing to come with me."
+
+"Who do you want?"
+
+"Who can you spare?"
+
+By the time they got back down the hill he'd come up with four names. Sim crossed out two of them on the grounds that one fainted at the sight of blood and the other was generally the one who had to pick him up. They settled on a midwife and a woman who'd spent ten years patching up men in a logging camp.
+
+"One of you needs to be able to call me off a patient," Gond said. "If I don't move when you tap me, yell for help. Have somebody bloody well sit on me if you have to."
+
+"I did yell for help," Sim said.
+
+Gond put down the bit of charcoal he'd been writing with.
+
+"Right. Who's big enough to sit on me?"
+
+They took the list over to Sif's sister that evening. She read it through, then made them go over to the guest shelter with her and show her where the second lot of bandages were going to be kept.
 
 ***
 
-The weeks that followed were a blur of motion and relentless effort. The war council’s decision to take the fight to the slavers had unleashed a torrent of activity. Gond, Thorek, and Pell orchestrated a series of daring raids on slaver caravans and supply trains snaking through the foothills and along the less-guarded trade routes.
+Nine fresh graves on the rise above the lake. Willem on the end, next to Sif. Somebody had put up a rough wooden marker for each of them. On Willem's the last two letters were squeezed in so tight you could barely read them.
 
-One such raid, targeting a caravan rumored to be carrying not only slaves but also a shipment of weapons for a slaver outpost, became a template for their operations. Pell’s scouts, a growing network of former slaves with an intimate knowledge of the terrain and slaver tactics, had pinpointed the caravan’s route through a narrow defile.
+Gond was trying to work out how to get the post out of the ground without disturbing the grave when a voice behind him said, "Give it a twist first, lad."
 
-Under the cover of a moonless night, Gond led a mixed force of thirty fighters—veteran defenders of the valley, newly trained recruits eager to prove themselves, and a core of Thorek’s hardened dwarven warriors. They moved like shadows, their approach masked by the sighing of the wind through the rocks.
+He turned. A dwarf in a coat of finely worked mail stood a few paces down the slope. Iron-gray beard, braided and caught up in little metal rings. A warhammer hung from his belt. Behind him, back where the path came out of the trees, Pell leaned against a pine, picking his teeth.
 
-The attack was swift and brutal. The slavers, overconfident in their numbers and the remoteness of the location, were caught completely by surprise. Arrows hissed from the darkness, felling guards in their tracks. Thorek’s dwarves, axes whistling, smashed through the caravan’s meager defenses, their battle cries echoing off the canyon walls. Gond, his divinely touched sword a silver gleam in the gloom, moved through the chaos, his presence a beacon for his fighters and a terror to their enemies. He focused on disabling guards, his strikes precise, his movements economical. He saw a young woman, no older than Willem, cowering as a slaver raised a sword. Gond’s sword flashed, and the slaver crumpled, his sword falling uselessly to the ground.
+"Thorek Ironheart, of the Iron Covenant." The dwarf held out his forearm. "Your friend down there said I'd find you up here."
 
-The fight was over in minutes. The surviving slavers threw down their weapons, their faces etched with disbelief and fear. The real prize, however, lay in the crude wooden cages and chained lines at the caravan’s center. Thirty men, women, and children, their eyes wide with a mixture of terror and dawning hope, were cut free.
+"Gond." He gripped the dwarf's arm. "What can I do for you?"
 
-The scene repeated itself, with variations, half a dozen times in the following month. Each successful raid brought a fresh wave of liberated souls to the valley. They arrived in a steady stream—gaunt, weary, often injured, but with a spark of defiance in their eyes. The valley, once a quiet sanctuary, buzzed with new life and purpose. The settlement swelled, new shelters rising almost daily.
+"Well, for one thing, you can let me have a look at that sword."
 
-Those who could fight, and chose to, were put to training. Thorek, with a gruff sort of patience, drilled them in the use of pike and shield, his voice barking commands that echoed through the training grounds. Pell, with his characteristic stealth, taught the art of moving unseen, of striking from the shadows. Even Sim found himself instructing newcomers in basic first aid, his gentle hands tending to the wounds of training as readily as those of battle. The clang of steel on steel became a familiar sound, a counterpoint to the hammering from Dax’s expanding construction crews and Korven’s busy forge, now supplemented by dwarven smiths who had arrived with Thorek.
+Gond glanced down. "What is it about this damn thing? Nobody ever asked to see it when it was a lump of black iron."
 
-Supplies, too, flowed into the valley. Captured weapons armed the new recruits. Confiscated food and coin bolstered their stores. Bolts of cloth, tools, and even livestock taken from the slavers’ supply trains were put to immediate use, easing the hardships of the growing community.
+"Was it now?"
 
-One morning, Gond stood watching Dax and a team of laborers, their faces grim with determination, as they worked to widen the narrow, winding path that was the only entrance to the valley. Rocks were being levered out of the way, trees felled, the treacherous track slowly being transformed into a defensible road.
+He drew the blade and offered it hilt first. Thorek took it, checked the balance, ran a calloused thumb across the edge and squinted down the length of the fuller. Then he laid it across two fingers and tapped the flat with the nail of his thumb.
 
-Dax, his face streaked with sweat and dirt, paused in his efforts, looking up at Gond. "Making it easier for folks to get in, but also easier for trouble to find us, if we're not careful."
+Gond watched the rings in the dwarf's beard quiver.
 
-Gond nodded, his gaze sweeping over the transformed landscape – the bustling activity, the new faces, the grim set to the trainees' jaws. This wasn't just a hideout anymore.
+"Do that again," he said.
 
-"Time for hiding's done, Dax," Gond said, his voice quiet but carrying a new weight that made the nearby workers pause. "This isn't just a sanctuary now. It's a fortress. A beacon. Let 'em come. We'll be ready."
+Thorek tapped the blade a little farther down. The low note was stronger this time. He waited, head cocked to one side, then tried again.
+
+"Damn it."
+
+"What's missing?"
+
+"How'd you know there was anything missing?"
+
+"Friend of mine did much the same thing when she first saw it. There was another sound under that one." Gond took the sword back. "I've seen a fellow with a hammer like yours before, too. In an old temple of Alanyi, about a week's walk from here."
+
+"A dwarf?"
+
+"Couldn't tell you. He was about this high." Gond held his thumb and forefinger a few inches apart. "Carved in the stone. There were four of 'em."
+
+Thorek unfastened a little leather case at his belt and fished out a scrap of dressed hide and a stick of charcoal.
+
+"Show me."
+
+Gond did the best he could. He'd never been much of a hand at drawing. By the time he'd finished with the axe and the hammer he'd pretty well used up the space, and had to squeeze the last two in on the end, much as whoever had lettered Willem's marker had done.
+
+"That's a two-handed sword," he explained. "And that thing sticking out over his ear's the point of the other fellow's spear."
+
+"Turin's Guardians," Thorek said.
+
+"In a temple of Alanyi?"
+
+"Aye. There was a time you could've walked into a temple of either one and found the other right there alongside. We still sing our part of the old rite when we lay a war-priest to rest." He hummed the two notes he'd struck from the blade. "Then we stand around like a pack of bloody fools waiting for an answer. Been doing it for two hundred years."
+
+He rolled the hide up carefully and put it back in the case.
+
+"Mind if I keep that?"
+
+"You're welcome to it. Now, did you come all the way up here to look at my sword?"
+
+"No," Thorek said. "I came to tell you who paid the Crimson Company."
+
+***
+
+That evening around the fire Pell laid out the papers he'd taken off Voss. Thorek put a narrow strip of parchment beside them. It had been cut lengthwise through a row of figures, leaving a jagged edge.
+
+"Try it against that one," he told Pell.
+
+The two halves fitted together, right down to the little hook on the tail of the last nine.
+
+"Advance against delivery of one healer, alive," Pell read. He gave a low whistle. "Have a look at what they were willing to pay for you, mate."
+
+Gond looked. He'd guarded caravans worth a good deal less.
+
+"Where'd you get your half?"
+
+"Pay clerk at the Guild house in Saltmere sold it to one of our people. The money came out of a fund the five ports keep for settling their differences with folks like you."
+
+"How much did you pay the clerk?" Pell asked.
+
+"Too damn much. He's got a family to feed, he tells us. Must be a hell of a big family."
+
+Thorek leaned over the fire to get a light for his pipe.
+
+"My people broke with the Marshal Order two hundred years ago. They were blessing chains in Turin's name even then. When the worship of Gorlatch was outlawed, a good many of his priests found a very comfortable berth in the order. Mostly the same bastards we've got running the Guild's errands today."
+
+"And the Iron Covenant?" Lira asked. "Whose errands do you run?"
+
+"Our own, when we can afford to. I've got a dozen good men down by your forge, two of 'em smiths. You're welcome to their services and mine. Anything more than that I'll have to put to our council."
+
+"What do you want in return?" Gond asked.
+
+"Next time we go after a shipment of chains coming out of Ironhold I'd like to know we've got somewhere to bring the people wearing 'em."
+
+Gond looked across at Lira.
+
+"How many people?" she asked.
+
+Before Thorek could answer, a scout came sliding down the bank behind them, scattering pebbles into the fire.
+
+"There's a caravan coming up through the defile. Three wagons, cages on all three. They're stopping at the spring to change teams."
+
+"How long before they're out the other side?" Pell asked.
+
+"An hour. Maybe less."
+
+Beyond the defile the road joined the main trade route. A man could ride eight abreast down there, and a mile farther on was a Guild post with a permanent garrison.
+
+"How many guards?"
+
+"Eight that I saw."
+
+Gond looked at Thorek. "How soon can you get those men of yours down to the spring?"
+
+***
+
+The key turned. The door didn't budge.
+
+"Lift up on it," a woman inside said. "They always have to lift up on it."
+
+Gond got a shoulder under the crosspiece and heaved. The door swung out, taking him with it, and he landed flat on his back in the dust.
+
+The woman peered down at him. "You all right?"
+
+"Aye. How about you?"
+
+"Been better."
+
+Pell had the teams turned around at the head of the defile. The last two guards had thrown their swords down when they saw Thorek coming up behind them, and were sitting by the spring with a dwarf between them. One had a nasty cut across his scalp. Sim was sewing it up.
+
+"Come on out," Gond said. "We'll get rid of these damn cages and you can ride the rest of the way sitting up."
+
+The woman made no move to get down.
+
+"Where are we going?"
+
+"Up to the valley. We've got food up there, a place to sleep. My friend over there can have a look at that leg for you."
+
+"It's my father's leg. He's got it across my lap. Been sitting like this since yesterday morning."
+
+They had to take the side off the cage to get the old man out. By the time they'd got him settled on a bed of straw in the bottom of the wagon, the woman could stand on her own legs again.
+
+Pell came up with the count. "Thirty, all told. What d'you want to do about the wagons? We'll never get 'em around that bend."
+
+"Leave 'em at the foot of the hill. Send somebody up for litters." Gond turned to Thorek. "How often do they come through here?"
+
+"Twice a week. More when the roads are good."
+
+"We could put a watch on that post. Find out when they're changing the guard. Hit their supply wagons first, then take the post itself. If we had enough men we could cut the whole road between here and—"
+
+"Excuse me," the woman said.
+
+Gond turned around.
+
+"Where else can we go?"
+
+"What?"
+
+"You said we could go up to your valley. Now you're telling me you're going to start a war up there. Where else can we go?"
+
+Her father had got himself up on one elbow to hear the answer.
+
+***
+
+It took the better part of the night to get thirty people up the hill. The last stretch Gond carried one end of the old man's litter himself.
+
+Two mornings later he found Dax and half a dozen others levering a great slab of rock out of the bank at the bend. A length of cord stretched across the track, knots tied in it at intervals.
+
+"Width of a wagon," Dax explained, nodding toward the cord. "Plus a foot either side so you don't take the hubs off coming around. Give us a couple of weeks and you can bring 'em clear up to the gate."
+
+"Good lad."
+
+"You might want to put somebody up on that rock over there, though."
+
+"Why?"
+
+"Well, I asked Korven how wide a war chariot is." Dax spat on his palms and took hold of the lever again. "It's a damn sight narrower than a wagon."
+
+Gond walked back up to the settlement. The woman from the cage was sitting outside the guest shelter, helping her father get his boot on over a freshly bandaged foot. She'd asked him twice more on the way up the hill where they could go, and he still hadn't given her an answer.
+
+He found Lira at the stores.
+
+"That business about taking the road," he said. "I want to put it to everybody in the valley."
+
+"Good," she said. "There's a woman over at the guest shelter who's got a question for you."

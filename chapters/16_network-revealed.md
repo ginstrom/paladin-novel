@@ -1,223 +1,297 @@
 # Chapter 16: The Network Revealed
 
-A sign that everything was about to change came with the morning mist—a column of riders approaching from the south, moving with the disciplined precision of a military unit. The valley’s defenders, more numerous and better organized than they had been mere weeks ago, sounded the alarm from newly reinforced watchtowers that now studded the widened valley entrance. These weren't slavers. The banners they carried bore symbols Gond didn't recognize, and at their head rode a figure he knew all too well.
+The first siege engine to come up Dax's new road got stuck in the gate.
 
-"Maera," Pell said, lowering his spyglass from the main watchtower, a more robust structure than the one that had stood there previously. His own gear was newer, his armor showing the polish of recent acquisition. "But she's not alone."
+Gond had been up on the watchtower with Pell, trying to make out what the hell the oxen were dragging behind them. He'd recognized Maera near the head of the column, along with a score of riders he hadn't seen before. Then the mist lifted a bit and he got a good look at the great bronze fittings on the first sledge.
 
-Gond stood on the watchtower platform, the morning air cool against his face. Below, the settlement was already stirring, the sounds of a small, bustling town replacing the quieter hum of a fledgling refuge. Smoke rose from numerous cookfires, and the clang of hammers from multiple forges—Korven’s original and a larger, newer setup manned by Thorek’s kin—provided a steady rhythm. He studied the approaching group. Twenty riders, all armed and armored, but weapons sheathed, right hand up and palm outward in the warrior's sign of peace. And at their center, unmistakable despite the distance, was the elderly healer who'd first set him on this path.
+He'd spent three extremely unpleasant weeks on the receiving end of one of those things once.
 
-"How many?" Thorek asked, joining them on the platform. The dwarf’s own armor gleamed, and the warriors accompanying him bore well-maintained weapons, a testament to the recent influx of supplies. The past month had seen Thorek and his Iron Covenant dwarves working tirelessly, transforming the valley’s defenses and its defenders.
+"Wouldn't you know it," he said. "All the trouble we went to widening that bloody road."
 
-"Twenty mounted, maybe more following on foot," Pell reported, his gaze sweeping the column. "Mixed group—some look like soldiers, others like civilians. They seem to be navigating the widened path with relative ease. And there's something else." He handed the spyglass to Gond. "Look at the rear guard."
+Below them, a runner had fetched up against the new gatepost. The fellow driving the oxen laid on with his goad. The post creaked, the timber bracing the platform shifted under Gond's boots and Dax came pelting out of the carpenter's shed.
 
-Gond adjusted the focus and felt his breath catch. Bringing up the rear of the column, several sturdy oxen strained to pull heavy sledges along the now-passable road. These were laden with an array of strange contraptions, stacks of thick timber, and numerous bands of steel that glowed faintly with an inner, magical light. Dwarven runes, intricate and potent, were etched into the metal, pulsing softly. Beside the sledges, directing their careful movement over the improved terrain, was a dwarf even larger than Thorek, nearly as wide as he was tall.
+"Whoa! Whoa, damn you!"
 
-"Grimjaw Ironforge," Thorek breathed, his voice filled with something between awe and disbelief. "What in Turin's name is he doing here?"
+The driver pulled up. A dwarf nearly as broad as he was tall came round from behind the sledge.
 
-"You know him?" Gond asked.
+"Get me an axe," he said.
 
-"Know him? Lad, Grimjaw is the finest siege engineer in the known world. His engines have broken more fortress walls than any other dwarf alive." Thorek's expression was troubled. "But he serves the Crown of Ironhold. Has for thirty years. What would bring him here, to a place that was a hidden goat track only weeks ago?"
+"You touch that post and I'll take the axe to you," Dax told him.
 
-They had their answer within the hour, as the column reached the settlement's now clearly defined and guarded entrance. Maera dismounted with the fluid grace of someone half her age. But it was the woman beside her who commanded immediate attention—tall, regal, with the bearing of someone accustomed to command. Her armor was practical but well-made, and the sword at her side showed the wear of frequent use. As she dismounted, her feet found the ground in a perfect fighting stance—weight balanced, knees slightly bent, one hand resting casually on her sword hilt while her eyes swept the settlement's improved defenses, the disciplined ranks of its new fighters, and the general air of bustling preparedness with professional assessment.
+Pell leaned over the rail for a better look.
 
-"Gond," Maera said, approaching with a smile that didn't quite reach her eyes. "You've been busy since we last met."
+"Back 'em up," Dax said. "Now unhitch the near pair and bring 'em round here. You got a length of chain?"
 
-"Maera." Gond clasped her hands in greeting. "You look… different."
+"Aye."
 
-"War changes everyone," she replied simply. Then, turning to her companion, "Allow me to present Captain Elena Brightblade, formerly of the Royal Guard of Westmarch."
+"Well, get it."
 
-The woman stepped forward, her movement flowing in the way of a trained warrior—shoulders square, spine straight, each step deliberate and controlled. Her gaze assessed Gond with professional interest, taking in his posture, the way he carried his sword, the confidence in his bearing. "So you're the one they're calling the Healer in the Hills. You're younger than I expected."
+A woman in a battered breastplate had already dismounted. She sent two men back down the line of sledges, pointed to the bare stretch of road at the bend and waited till one man was posted above it and the other below before turning her attention to the proceedings at the gate.
 
-"And you're farther from Westmarch than I'd expect a Royal Guard to be," Gond replied carefully.
+Dax passed the chain round the rear of the sledge, hooked it to the yoke and slapped an ox on the rump. The back end slewed round a good two feet. Another pull and the runner came clear of the post.
 
-Elena's smile was sharp as a blade. "Former Royal Guard. I resigned my commission when I learned what my king was really funding with his tax revenues." Her expression darkened. "Turns out the slave trade has more friends in high places than I'd realized."
+"Grimjaw Ironforge," Thorek said behind Gond. "What in Turin's name is he doing here?"
 
-Before Gond could respond, a commotion from the rear of the column drew their attention. The massive dwarf—Grimjaw, presumably—was bellowing orders, directing a team of his own sturdy apprentices as they began to unload the sledges with surprising speed. They laid out the timbers, the glowing steel bands, and the various intricate contraptions with practiced efficiency. Even in their disassembled state, the components hinted at formidable power. Gond could already imagine how these pieces might fit together—the gleam of bronze fittings, the rune-etched steel promising devastating force.
-
-Gond noticed how the settlement’s inhabitants—a mix of long-term refugees and scores of newly liberated individuals—gathered to watch. Their faces showed less raw fear and more curious assessment than they might have a month prior. They had seen battle, participated in raids, and were now part of a community actively fighting back. Amazement was still plain as they took in the array of components and the promise of the war machines to come. Children pointed with trembling fingers at the glowing steel bands, their parents drawing them closer, but with a sense of wonder now tinged with the understanding that these tools were for *their* defense, *their* fight. The sounds of Korven's original forge and Dax's carpentry crews were now augmented by the rhythmic clang of Thorek's dwarven smiths and the organized industry of a war camp. This new arrival of materials and expertise for weapons of war spoke of an escalation, but one they were increasingly prepared for.
-
-"Grimjaw!" Thorek called out, striding toward his kinsman. "What brings you to this place?"
-
-The larger dwarf looked up from his work, his face splitting into a grin that revealed teeth capped with gold. "Thorek Ironheart! Should have known you'd be mixed up in this madness." He gestured towards the piles of timber and glowing steel. "As for what brings me here—let's just say I got tired of building weapons for people who use them on the innocent."
-
-"You defected?" Thorek's voice was carefully neutral, but Gond caught the undercurrent of hope.
-
-"Defected, resigned, told the Crown to stuff their gold where the sun don't shine—call it what you will." Grimjaw's expression grew serious. "But when word reached me that a paladin of Alanyi had risen, that the old alliance might be renewed… well, some things are more important than steady pay."
-
-He gestured toward the unloaded components and the heavily laden oxen. "Brought more than just myself, too—components for some of my beauties, and enough tools to outfit a real forge. I hear tell your man Korven's been doing good work, and Thorek’s lads have certainly been busy"—he nodded towards the newer, larger forge already smoking nearby—"but if you're planning to take on fortified cities, you'll need weapons that can punch through stone walls."
-
-Gond's shoulders straightened. The weight of leadership was familiar now, the initial shock replaced by a steady resolve. These weren't just desperate refugees seeking miracles anymore; many of his people were becoming seasoned, and these newcomers were professionals, soldiers and leaders who'd made calculated decisions to join his cause, drawn by word of his actions.
-
-"Any more coming?" he asked Maera.
-
-The elderly woman's smile was enigmatic. "That depends on how well this meeting goes. But first, there are things you need to understand about what you've started here."
-
-She led them to the settlement's council area, where a crowd had gathered to witness the arrival of so many newcomers. As they settled around the central fire, Maera gestured for silence.
-
-"For the past month, especially," she began, "I've been traveling. Not as a simple healer, but as a messenger, carrying word of the victories won and the slaves freed by those in this valley. News of your raids travels fast, Gond. Faster than you might think."
-
-"What kind of people have you been meeting?" Pell asked, his thief's instincts clearly on alert.
-
-"The kind who've been waiting for a sign that change is possible," Elena answered. "Soldiers who've grown sick of enforcing unjust laws. Merchants who've lost family to slavers. Nobles who remember when honor meant something more than profit."
-
-Maera nodded. "The network has been growing for years—people connected by shared disgust at what our world has become. But we've lacked something crucial: a symbol, a leader, a cause that could unite us."
-
-"And now?" Gond asked.
-
-"Now we have the Healer of the Hills," Maera said, her voice carrying conviction. "The paladin who doesn't just defend, but attacks. Who strikes at the heart of the slave trade, offers hope to the hopeless, and protection to the innocent. The man who proved that divine power still flows to those worthy of it, and that mortal courage can make that power manifest."
-
-Gond felt the familiar stirring of divine energy, responding to the faith and hope radiating from those around him. But beneath it was something else—a growing awareness of the scope of what was being offered to him.
-
-"How many?" he asked quietly.
-
-"In the immediate area? Perhaps two hundred fighters, scattered across a dozen groups." Elena's voice was matter-of-fact. "Across the continent? Thousands. Maybe tens of thousands, if the right call goes out."
-
-The numbers were staggering. Gond had grown accustomed to thinking in terms of his settlement's population—a few hundred souls at most. The idea of commanding thousands was both exhilarating and terrifying.
-
-"And what do they want in return?" Thorek asked pragmatically.
-
-"Victory," Grimjaw said bluntly. "An end to the slave trade and the corruption that enables it. A chance to build something better than what we've got now."
-
-"That's not a small request," Sim observed quietly.
-
-"No," Maera agreed. "It's not. But then, small requests don't require paladins."
-
-As the discussion continued, Gond found himself studying the faces around him. These weren't the desperate refugees who'd first sought him out, driven by immediate need and personal tragedy. These were professionals, people who'd made calculated decisions based on strategic thinking and long-term planning.
-
-It was both humbling and intimidating.
-
-"There's something else," Elena said, her voice cutting through the tactical discussions. "Intelligence we've gathered about your enemies' response to recent events."
-
-The circle fell silent, all attention focused on the former Royal Guard.
-
-"The attack by the Crimson Company wasn't an isolated incident," she continued. "It was a test—a probe to determine your capabilities and weaknesses. When Captain Voss failed to return, it sent a message to some very powerful people."
-
-"What kind of message?" Gond asked.
-
-"That you're a genuine threat. Not just to individual slaver operations, but to the entire system that enables them." Elena's expression was grim. "They're organizing a response. Multiple companies, coordinated attacks, political pressure on anyone who might support you."
-
-"How long do we have?" Thorek asked.
-
-"Weeks, maybe a month. But when they come, it won't be fifty slavers with crossbows. It'll be hundreds, possibly thousands, with their own war machines and magical support."
-
-The weight of her words settled over the gathering like a physical presence. Gond felt the divine power stirring within him, responding to the threat against those under his protection. But he also felt something else—a clarity of purpose that cut through the fear and uncertainty.
-
-The familiar pulse flickered through him, weaker than before but still unmistakable—that echo of blazing light from Dax's healing, from Mira's restoration. And he remembered painfully his failure with Willem. The memory lasted only a moment, but it left him with the growing awareness that his strength was not infinite.
-
-"Then we don't wait for them to come to us," he said quietly.
-
-"What do you mean?" Maera asked.
-
-Gond stood, his gaze sweeping across the assembled faces. "I mean we take the fight to them before they can organize their response."
-
-"That's a significant escalation," Elena warned. "Caravans are one thing, but once you start actively attacking slaver operations, there's no going back. You'll be committed to total war."
-
-"We're already committed," Gond replied. "The moment I chose to heal instead of hide, the moment I decided to build something instead of just surviving—we were committed. The only question is whether we fight on our terms or theirs."
-
-Grimjaw's laugh rumbled like distant thunder, his eyes brightening as his weathered face creased into deep lines of anticipation. His massive hands rubbed together with barely contained eagerness. "Now that's the kind of talk I like to hear! Time to get these beauties assembled! My hands have been idle too long."
-
-"The Iron Covenant stands ready," Thorek added formally. "Our weapons, our warriors, our knowledge—all at your disposal."
-
-"And your network?" Gond asked, looking at Maera.
-
-The elderly woman's smile was fierce and proud. "The network has been waiting for this moment for years. Give the word, and you'll have more allies than you know what to do with."
-
-Gond felt the weight of decision settling on his shoulders, but this time it didn't feel crushing. Instead, it felt like destiny—the culmination of everything that had brought him to this point.
-
-"Then let's give them something to really worry about," he said.
+"Learning how to get a sledge through a gate, by the look of it."
 
 ***
 
-The planning session that followed stretched late into the night, maps and intelligence reports spread across every available surface. What emerged was a picture of the slave trade that was both more extensive and more vulnerable than Gond had realized.
+"Thirty years," Thorek said. "Thirty years you've been building engines for the Crown of Ironhold. Last I heard they'd given you a whole bloody mountain to play in."
 
-"We need to buy some time," Gond said. "Redouble our attacks on their caravans and supply chains. Every caravan we liberate means more swords on our side, and forces them to spread their strength to protect the others. Every supply train we hit strengthens us and weakens them."
+"Aye, and a very nice mountain it was, too." Grimjaw spat a shaving out of his mouth. He'd been down on his hands and knees looking at the joint where Dax had spliced two lengths of oak to get the height he needed for the gates. "Who taught the lad to do that?"
 
-"That should be enough to postpone the slavers' attack on the valley until we can meet it on our terms," agreed Elena.
+"Ask him. What happened to the mountain?"
 
-"And then we bring the fight to them," answered Gond with a grim smile.
+"Gave it back."
 
-"The key is the coastal cities," Elena explained, pointing to a series of marks on the largest map. "Blackwater, Westport, Ironhaven—they're the major hubs where slaves are processed and shipped. Take out their operations, and you cripple the entire network."
+Thorek waited.
 
-"Easier said than done," Pell observed. "Those cities have walls, guards, political protection."
+"Along with some suggestions as to what His Majesty might do with it." A grin spread through Grimjaw's beard, showing a mouthful of gold-capped teeth. "He'd sold my last six beauties to the slavers. Wanted another dozen by spring."
 
-"We're not starting from nothing," Gond interjected, gesturing toward the settlement around them. "Every slaver operation we've hit has added to our capabilities. The Crimson Company alone yielded fifty crossbows, two dozen swords, and enough chain mail to outfit our best fighters."
+"Did he give you these?" Gond asked.
 
-Thorek nodded approvingly. "Aye, and the caravan raids have brought in more than just weapons. Gold from their strongboxes has let us purchase what we couldn't make or capture."
+"Paid for these out of my own pocket. You can tell him so if he asks."
 
-"Plus the defectors bring their own equipment," Elena added.
+"And you?" Thorek turned to the woman in the breastplate. "Last time I saw you, you had a couple of hundred of the Royal Guard at your back."
 
-"Walls can be broken," Grimjaw said confidently, patting a stack of glowing steel bands. "Guards can be defeated. As for political protection…" He shrugged. "Hard to protect something that's been reduced to rubble."
+"Last time I saw you, you were on the wrong side of the river," she said.
 
-"We're not talking about destroying cities," Gond said firmly. "We're talking about liberating them. There's a difference."
+"Aye. Been meaning to thank you for that."
 
-"Aye, there is," Thorek agreed. "But liberation sometimes requires force. The question is how much force, and how precisely applied."
+"Captain Elena Brightblade," Maera put in, taking pity on Gond. "Formerly of the Royal Guard of Westmarch."
 
-As they debated tactics and strategies, Gond found himself thinking about the people who would be caught in the middle of whatever conflict was coming. The slaves who needed liberation, yes, but also the ordinary citizens who'd been living under the current system without necessarily supporting it.
+"Formerly?"
 
-"What about the people?" he asked. "The ones who aren't slavers or slaves, but just… people. Shopkeepers, craftsmen, farmers. What happens to them when we start tearing down their cities, deposing their rulers?"
+"They sent us to collect the king's share of the proceeds from an auction," Elena said. "I resigned my commission."
 
-The question brought a moment of silence to the planning session. It was Elena who finally answered.
+"That's all it took? Tell 'em you quit and off you go?"
 
-"That's what separates a liberation from a conquest," she said quietly. "A conqueror doesn't care about the people caught in the middle. A liberator makes them part of the solution."
+"Well, I waited till I was on the right side of the river."
 
-"Meaning?"
-
-"Meaning we don't just tear down the old system—we help build the new one. We show people that there's a better way to live, a better way to organize society." She gestured toward the settlement around them. "You've already started doing that here. The question is whether you can do it on a larger scale."
-
-Gond looked around at the faces gathered in the firelight—former soldiers and current refugees, dwarven engineers and elven lore-keepers, thieves and priests and healers. All of them united by a shared vision of something better than what they'd left behind.
-
-"We can," he said with quiet certainty. "We will."
+Maera took Gond's arm. "Have you got a place where we can spread a map out? I've been sitting on mine for the better part of a week."
 
 ***
 
-The interruption came just as the war council was breaking up—urgent voices from the settlement's edge, the sound of people in distress. Gond looked up from the maps to see Sim hurrying toward them, his face grave.
+Gond had been under the impression that Pell had a pretty good idea of what lay between the valley and the coast. By the time Maera got through with his map, Pell had pulled up a stool and was copying things down as fast as he could write.
 
-"Gond," the priest called out. "There's a family at the gates. Refugees from Millhaven. They've been traveling for days, and…" He paused, his expression pained. "The grandmother is dying."
+"That's a sheep shed," he objected when she put a little cross beside the north fork of a stream.
 
-Gond felt the familiar stirring of divine power.
+"It was when you went by. Lira slept in the house just up the hill from it. There's a woman there will take a family for a night or two if you give her a little warning."
 
-"Show me," he said.
+"What about the mill?"
 
-The family huddled near the settlement's entrance—a man and woman in their thirties, three children ranging from perhaps six to twelve, and an elderly woman who lay on a makeshift stretcher. Even from a distance, Gond could see the gray pallor of approaching death, the labored breathing that spoke of a body giving up its fight. The scent of sickness hung in the air—that particular mixture of fever sweat and something deeper, more final.
+"Cross it off."
 
-"This is Jorik and Mira," Sim said quietly as they approached. "Their children—Tam, Bess, and little Fen. And this is Jorik's mother, Grandmother Nessa."
+Pell put his pen down. "All of them?"
 
-The old woman's eyes fluttered open as Gond knelt beside her stretcher. Despite her condition, her gaze was clear and aware. Her breath came in shallow whispers, each exhalation carrying the faint rattle of fluid in her lungs. "You're him," she whispered. "The healer. I told them… told them we had to reach you."
+"The miller's boys got away. They'd had three families in the loft the night before. Somebody in the village told a patrol it was the way to the Healer in the Hills."
 
-"Grandmother, save your strength," Jorik said, his voice thick with grief. "The healer is here now. He'll make you well."
+Gond reached across and drew a line through the mill.
 
-But as Gond placed his hands on the old woman's chest, feeling for the familiar flow of divine power, he sensed something else—a gentle but unmistakable presence in his mind. Alanyi's voice, soft as a whisper but clear as crystal: *Her time has come, my son. Ease her pain, but do not hold her spirit to this world. She has completed her purpose.*
+"How long have you been doing this?"
 
-Gond's hands trembled slightly. The instruction was clear, just as it had been with Willem. But this time, he remembered the cost of defiance—the tearing sensation, the lesson learned too late.
+"The eldest of those boys was a baby the first time I slept there."
 
-"I understand," he whispered, so quietly that only the goddess could hear.
+She took a silver-green leaf out of the folds of her skirt and laid it in the fork of the stream. The stem swung slowly round till it pointed up the valley.
 
-Instead of the full healing power he might have channeled, Gond let only a gentle warmth flow through his hands. Not the blazing light that could mend bones and restore life, but a softer radiance that eased pain and brought peace. The old woman's labored breathing grew easier, the lines of suffering smoothing from her face. The scent of sickness faded, replaced by something cleaner—like wildflowers after rain.
+"Handy little things," she said. "Keep a patrol from seeing you if you stand still long enough. Tell you which way to turn. Ever try asking one where you're going to sleep tonight?"
 
-"Better?" he asked gently.
+She picked it up. Under it, in Pell's cramped hand, was a list of names. Gond recognized three he'd carried over the wall out of Blackwater. He'd damn near worn his tongue out repeating them.
 
-Grandmother Nessa smiled, her eyes bright despite her failing body. "Much better. The pain is… gone." She turned her head toward her family. "Come close, all of you."
+"Did they get away?"
 
-As the family gathered around her, the old woman spoke in a voice that was weak but clear. "I need you to understand something. I've been ready to go for weeks now. The sickness… it should have taken me before we ever left Millhaven."
+"Aye. Nella's got a job driving a fish cart. Hobb sends his empties out on it. If there's a chalk cross under the bung, somebody at this end has a look inside."
 
-"Grandmother, don't say that," young Bess whispered, tears streaming down her face.
+"How many people have you got?"
 
-"Hush, child. Listen." Nessa's gaze moved to each family member in turn. "I held on because you needed me to. Because you needed a reason to keep going, to make this journey. If I had died back home, you might have given up. Might have thought there was no point in seeking the healer."
+"Depends what you want them for. I've got a woman in Saltmere who'll give me the name of every man on the gate for the next three nights. If you want her to stick a knife in one of them you'll have to ask her yourself."
 
-Jorik's face crumpled. "We would have come anyway. For the children—"
+"Fighters," Gond said.
 
-"Would you?" Nessa asked gently. "Or would grief have made you think it was too dangerous, too uncertain? I know you, my son. You would have found reasons to stay, to accept what seemed inevitable." She reached out with a trembling hand to touch his cheek. "I stayed because you needed hope. And now… now you're here. You're safe. The children will grow up free."
+"Two hundred I can vouch for," Elena said. "Scattered over a dozen groups. Some of them are guarding those houses you've been putting marks against. I've heard a good deal about the thousands waiting to join us the minute somebody raises a banner. I'd be obliged if you'd let me know where they are."
 
-Gond felt tears stinging his eyes as he watched the family's grief and understanding war across their faces. The firelight flickered across the old woman's peaceful features, casting gentle shadows that seemed to soften the lines etched in her face.
+She moved a mug off one corner of the map. "Voss drew his pay here. There were men in there taking the king's money to hunt down runaways when I was still in the Guard. Now they're hiring whole companies. You've got a few weeks, maybe a month, before somebody else comes up that road."
 
-"I'm ready now," the old woman said, her voice growing fainter. "Ready to meet Alanyi in the next world."
+"Then we don't wait for them to come to us," Gond said. "We hit the wagons carrying their pay. Take their food, their horses. Every man they put on a wagon's one less they can send up here."
 
-She closed her eyes, her breathing growing shallow. The night air seemed to still around them, as if the world itself was holding its breath. Within minutes, her chest ceased its gentle rise and fall, her face peaceful in the firelight. The scent of wildflowers lingered for a moment longer, then faded into the cool night air.
+"Sounds good to me," Grimjaw said. "When do we start?"
 
-The family wept, but it was the clean grief of acceptance rather than the bitter anguish of senseless loss. As they held each other, Gond stood slowly, feeling the weight of divine wisdom settling over him.
+"Well," said Lira from the doorway, "you can start by taking that table outside."
 
-"You did the right thing," Sim said quietly, appearing at his side. "I saw what you did—the healing that eased her pain without prolonging her suffering. That took wisdom."
+***
 
-Gond nodded, thinking of Willem and the lesson learned through defiance. "Sometimes mercy means letting go," he said, echoing Silviana's words from that terrible day. "Sometimes the greatest healing is knowing when not to heal."
+The woman whose cage he'd opened in the defile sat in the front row with her father. She'd brought him a stool and was sitting on the ground beside it, rubbing his feet. Every so often he'd lean down and ask her what Gond had said.
 
-As the family began the process of preparing Grandmother Nessa for burial, Gond returned to the dying fire where Elena and Maera waited. The weight of what they were planning—what he was committing to—was enormous. But for the first time since accepting his calling, he felt truly ready for what lay ahead.
+"Any questions?" Gond asked when he'd finished.
+
+"Aye." She put her father's foot down. "If I say no, do we still get to sleep here tonight?"
+
+"Of course you do."
+
+"And when you get back with another wagonload of people and there's nowhere to put them?"
+
+Gond glanced at Lira.
+
+"Go on," she said. "Tell her."
+
+"We'll find room. Anybody who wants to stay can stay. You don't have to fight and you don't have to agree with me."
+
+"I'd just as soon go," a man at the back called out. "Only I'd like to get over the pass with my head still on."
+
+"There's a track above the falls," Pell said. "We could get a party through there after dark."
+
+"Can you take him?" the woman asked, indicating her father.
+
+Pell looked at the old man's feet. "Not up that track, no."
+
+It took the better part of the afternoon to work out how to get a wagon over the pass. The long way round they'd have to spend a night in the open. Elena wanted eight men for the escort, two of them mounted. Gond had been counting on both those horses.
+
+"Which goes first?" the woman asked. "Us or the raid?"
+
+By now he was getting a little tired of hearing her voice.
+
+"You do," he said.
+
+"Right." She picked up her father's other foot.
+
+"And what are we going to do with the guards?" Korven asked.
+
+"Depends on how quick they are laying down their arms," said a man near the fire.
+
+A few people laughed. Korven turned round. "I laid mine down once. Fellow that took 'em sold me for less than the hammer I was carrying."
+
+Nobody had much to say to that.
+
+By the time Marta read the proposal back to them, it was getting too dark for her to see what she'd written. Volunteers could go after the slavers' caravans and supply wagons. Anyone who laid down his arms was to be taken prisoner and put under guard. The council would see to food and care for the prisoners, same as for anybody else in the valley. Lira made Marta read out the bit about who had charge of the stores twice.
+
+"And if we want to go after the towns?" Grimjaw asked.
+
+"Then you get to listen to all this again," said Pell.
+
+Marta set two covered bowls on the table. She'd put a strip of white cloth on one and a bit of charcoal in front of the other. Each person passing the table got a pebble to drop into the bowl of his choice.
+
+Gond got up to get his.
+
+"Where are you going?" Lira asked.
+
+"Thought I'd vote."
+
+"Go ahead. Then go for a walk."
+
+He dropped his stone in the bowl with the white cloth and went up to the oak. From there he could see the people filing past the table, but he couldn't hear a word anybody said.
+
+He could, however, have told Lira which bowl the fellow with the bad cough had used. He went a little farther up the hill.
+
+When Pell came for him the moon was up.
+
+"A hundred and six for it, forty-three against. Counted 'em out loud, twice. Fellow by the fire thought Marta'd slipped a handful in while nobody was looking."
+
+"Did she?"
+
+"She offered to let him search her. He went home."
+
+At first light Elena's two riders and six foot guards took the wagon out. The old man sat up front beside the driver with his feet on a sack of oats. His daughter watched Gond from the back till the bend took her out of sight.
+
+***
+
+Over the next few weeks they hit three supply trains, lost two good horses and acquired a herd of pigs nobody would admit to having stolen. The first time Gond came home with prisoners, Lira handed him a bucket and sent him down to the stream to fetch their water.
+
+By the time Maera called them together to plan the fourth raid, there were close to three hundred people in the valley. Elena could put half of them on the wall, provided she didn't mind having half the wall defended by people who'd had their first lesson with a crossbow that morning.
+
+They were still arguing over who could be spared when Sim came to the door.
+
+"Gond. There's a family at the gate. They've come all the way from Millhaven."
+
+"How many?"
+
+"Six. You'd better come."
+
+An old woman lay on a litter made of two fishing poles and a piece of sailcloth. The man holding the poles at the head end had strips of the same cloth wound round his palms. Sim had to take the poles out of his hands before he'd let go.
+
+"Here he is, Mother," the man said. "Just like I told you. He'll make you well."
+
+"Teren, give her a little room." Sim drew him back. "This is Nessa. That's her son. Vela's his wife."
+
+Vela had a little boy on each side of her. An older girl knelt by the litter, holding a cup to her grandmother's lips. A trickle of water ran down the old woman's cheek.
+
+Gond took the cup. "What's your name?"
+
+"Bess."
+
+"Would you get me something to prop her up with, Bess?"
+
+The girl stripped her shawl off, rolled it up and had it under Nessa's head before Gond could get a hand behind her neck.
+
+"You're him," Nessa whispered.
+
+"Depends who you're looking for."
+
+"The healer. I told them… told them we had to reach you."
+
+He bent down to listen to her chest. A wet, bubbling sound came from deep inside her with every breath. He'd heard it before, kneeling over Mira. He'd got rid of it that time.
+
+*Ease her pain, my son.*
+
+His hand stopped halfway to her breastbone.
+
+"What's the matter?" Teren asked.
+
+"Nessa," Gond said. "What do you want me to do?"
+
+"Heal her, damn you! What do you think we carried her all this way for?"
+
+The old woman moved her lips. Gond put his ear to them.
+
+"Hurts," she said. "Can't… talk."
+
+"I can help you with that. Would you like me to?"
+
+She nodded.
+
+He laid a hand where she showed him, just below the ribs. The muscles that had been drawing her up into a knot gradually let go. She stretched her legs out. Bess pulled the blanket down over her feet.
+
+"Better?"
+
+"Much better." Nessa took a little air in, tried it again. "Bess, did your father tell you why we left Millhaven?"
+
+"To get you well."
+
+"Aye. What was he going to do the day before we left?"
+
+Bess glanced up at Teren. "Take Tam down to the boats."
+
+"Seven years," Nessa said. "Seven years they'd have had him for what we owed on the boat. Then they'd have come back for Fen."
+
+"I'd have got him out in a year," Teren said.
+
+"You said that about your brother."
+
+Vela pulled the two boys in close. Tam was watching his father.
+
+"You knew?" Bess asked. "You knew he couldn't make you well?"
+
+"I knew I was dying. I wanted you over that pass before I did."
+
+"You made us carry you." Teren held out his hands. Blood had soaked through the wrappings. "All the way up that bloody hill. You lay there listening to me tell the children what we were going to do when you got better."
+
+"Aye," she said.
+
+"You could have told me."
+
+"Would you have come?"
+
+He turned away.
+
+"Well, I wish you'd told me," Bess said. "I kept making you eat."
+
+Nessa managed a little smile. "I wish you'd told me what it was."
+
+Bess bent over her, her face buried in the old woman's neck. Gond took his hand away. After a while he went to find Sim a blanket to put under the litter. The ground was getting cold.
+
+When he came back Teren had sat down in his place. He'd unwound the bloody strips of sailcloth and taken his mother's hand in both of his.
+
+Gond stood there through the long interval between one breath and the next. Then another, longer still.
+
+Teren bent his head to listen.
+
+He was still holding her hand when Sim came to take the children inside.

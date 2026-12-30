@@ -1,133 +1,271 @@
 # Chapter 13: Healing Hands, Troubled Heart
 
-The morning sun filtered through the valley's canopy, casting dappled shadows across the clearing where Gond sat cross-legged on a flat stone. His hands rested palm-up on his knees, fingers slightly curled as Silviana had shown him. The position felt ridiculous—like a street performer waiting for coins. His left foot had gone numb twenty minutes ago, and a persistent ache was building between his shoulder blades from holding his spine so rigidly straight.
+Gond was trying to pick a pine needle off his knee.
 
-"Breathe," Silviana said from her place on the moss-covered log beside him. "Feel the light within you, not as a foreign thing, but as part of your very essence."
+It ought to have been a fairly simple operation. He could see the damn thing clearly enough. He could even see his thumb and forefinger come together on either side of it. Yet every time he lifted his hand, there it sat.
 
-Gond's jaw tightened. "I feel like an idiot."
+"How long did that last after you healed Dax?" Silviana asked.
 
-"That is progress." Her voice carried the hint of a smile. "Yesterday you felt like a fraud."
+"Couldn't tell you. I was asleep for most of it."
 
-Three weeks had passed since the elven lore-keeper's arrival. Three weeks of what she called "divine education" and what he called "sitting around pretending to be mystical." The settlement had grown accustomed to seeing them together each dawn—the gruff former mercenary and the ageless elf, an unlikely pair of teacher and student.
+"And yesterday?"
 
-"Close your eyes," Silviana instructed. "Reach for the warmth you felt when you healed Dax."
+"Started about noon, when I was working on that fellow's back. Thought it'd be gone by now."
 
-Gond obeyed, though his shoulders remained rigid. The memory came easily enough—the desperate pull in his chest, the sensation of something flowing out of him and into the dying young man. But trying to summon that feeling deliberately was like grasping smoke.
+"Anything else?"
 
-"I can't—" he began.
+"My left foot's gone numb."
 
-"You are trying to command it," Silviana interrupted. "Divine power is not a sword to be wielded. It is a river to be channeled."
+"Try taking it out from under you."
 
-"Rivers can be dammed."
+He straightened his leg. A thousand little needles went to work on the sole of his foot.
 
-"And what happens to a river when it is dammed?"
+Three weeks of what Silviana called his divine education and what Gond privately referred to as sitting around pretending to be mystical. Every morning at dawn he came up to the ring of stones in the pine grove and sat cross-legged on a flat rock, his hands palm up on his knees like a street performer waiting for somebody to drop a copper in them.
 
-Gond opened his eyes to find her watching him with those ancient, knowing eyes. "It finds another way through. Or it builds pressure until it breaks free."
+"How do you feel now?"
 
-"Precisely." She gestured toward the settlement below, where smoke rose from cooking fires and the sounds of daily life drifted upward. "Your power has been finding its own way through—in moments of crisis, when your conscious mind steps aside."
+"Like an idiot."
 
-The strain. Gond's hand moved unconsciously to his chest, where a persistent ache had settled after each healing. Not pain exactly, but a tension, as if he were forcing divine energy through channels too narrow to contain it properly. After healing Dax, he'd slept for nearly two days. The smaller healings since—a child's fever, an infected wound, a broken bone—left him exhausted for hours.
+"That's progress. Yesterday you felt like a fraud."
 
-"The exhaustion will lessen," Silviana said, reading his thoughts with unsettling accuracy. "As you learn to open yourself properly to the divine flow rather than fighting against it."
+He brushed the pine needle off his knee.
 
-A commotion from below interrupted their session. Voices raised in argument, the sound of running feet. Gond was on his feet before he'd consciously decided to move. His hand reached for the sword that wasn't there—he'd left his weapons in his hut, as Silviana insisted during their morning sessions.
+"Tell me what happens before you lose the feeling in your fingers," she said.
 
-"Gond!" Pell's voice carried up the slope, sharp with urgency. "We need you!"
+"My hands shake."
 
-The thief appeared through the trees, his usually composed face tight with worry. Behind him came Sim, supporting a woman Gond didn't recognize—middle-aged, her clothes torn and bloodied, her left arm hanging at an unnatural angle.
+"And before that?"
 
-"Found her at the valley's edge," Pell said without preamble. "Says she's been walking for days, following rumors of a healer."
+"There's a sort of ache. Here." He pressed a fist up under his ribs. "Starts out feeling good, if anything. Warm. Then it starts to hurt."
 
-The woman raised her head. Gond saw the desperation in her eyes—the same look he'd seen in every refugee who'd found their way here. But this was different. Worse. Her skin had a grayish pallor. When she tried to speak, blood flecked her lips.
+"How long did you go on working on that man's back after it began to hurt?"
 
-"Internal injuries," Sim said quietly. "Beyond my skills."
+"He walked out of there, didn't he?"
 
-Heat bloomed beneath Gond's ribs, spreading outward like spilled wine through fabric. His fingertips tingled with an electric warmth that made his hands tremble slightly. But this time, instead of letting it flow unchecked, he tried to apply Silviana's teachings. He closed his eyes briefly, reaching for that sense of channeling rather than commanding.
+"Yes. I passed him on my way up here. He was cutting firewood."
 
-"Bring her to the healing circle," he said, his voice steadier than he felt.
+"The silly bastard. I told him to stay off his feet for a week."
 
-They'd established the healing circle at Silviana's suggestion—a ring of smooth stones in a grove where the light fell just so, where the very air seemed to hum with potential. As they laid the woman on the soft grass within the circle, Gond knelt beside her and placed his hands gently on her shoulders.
+Silviana waited.
 
-"What's your name?" he asked.
+"About an hour," he admitted.
 
-"Mira," she whispered. "My… my village. They came in the night. Slavers. I hid in the root cellar, but when I tried to help the others…" She coughed, more blood staining her lips.
+"Gond!" Pell called from below. "Give us a hand, will you?"
 
-Gond felt the rage building—the old, familiar fury at the injustice of it all. But beneath that anger, something else stirred. The divine light, responding not to his commands but to his compassion. He let himself feel Mira's pain, her terror, her desperate hope.
+Gond got to his feet, made a grab for the sword that wasn't there and damn near fell on his face when his left foot gave out on him.
 
-The power flowed through him like warm honey, slower and more controlled than before. He felt it seeking out the damaged places within her—the internal bleeding, the shattered ribs, the trauma that went deeper than flesh. Through his palms, he sensed torn vessels sealing themselves, felt the grinding sensation of bone fragments drawing together and fusing. Her labored breathing eased as punctured lung tissue mended, and the gray pallor of her skin gradually warmed to healthy pink. But as the healing progressed, Gond became aware of something else: the effort of proper channeling.
+Pell and a fellow from the gate were struggling up the last steep stretch of the path with a litter between them. Sim walked alongside, supporting a woman's arm in both hands. Each time one of the men so much as stumbled, a little cry escaped her.
 
-The world blazed white around him. That same overwhelming pulse of divine essence he'd felt with Dax, but more focused now. More controlled. The connection formed between divine will and mortal need, a bridge of golden light that let him channel Alanyi's grace into her broken body. Each mended bone required deeper concentration. Each sealed wound demanded greater spiritual focus.
+"Set her down here," Silviana said, spreading her cloak on the grass inside the ring.
 
-The divine power flowed endlessly from its source—but his capacity to channel it had limits. The realization should have frightened him, but instead it brought clarity. This was the true challenge of his calling: not just the responsibility of choice, but learning to be a worthy vessel for divine grace.
+"Anybody else?" the woman asked as they lowered her. "From my…"
 
-When the healing was complete, Mira sat up slowly, her color restored, her breathing clear. She stared at her mended arm in wonder, flexing fingers that had been broken moments before.
+She coughed. A spray of bright red blood spattered Sim's sleeve.
 
-"How do you feel?" Gond smiled.
+"From your village? Just you so far, Mira. We've got people out looking." Sim shifted his grip on her arm. "There. Is that any easier?"
 
-"Good," said Mira, eyes alight. "Very good. Better than I've felt in years."
+She nodded. Between his hands her forearm bent in a place where God had never intended an arm to bend.
 
-Gond swayed slightly as he stood. Silviana's steadying hand touched his elbow. "Rest here tonight," he told Mira. "Sim will see that you're fed and given clean clothes. Tomorrow, if you choose to stay, we'll find you a place among us."
+"Slavers hit the place a couple of nights ago," Pell said. "Lira found her in the brush down by the stream."
 
-As they helped Mira to one of the guest shelters, Gond caught Silviana's eye. The elf nodded approvingly, but her expression remained serious.
+Gond knelt beside the litter. "Mira, I want to put my hands on your chest. Can I do that?"
 
-"You felt it," she said once they were alone again. "The true effort."
+"You're the one…"
 
-"The strain," Gond said, settling heavily onto a fallen log. "The healing you showed me demands more focus, more spiritual discipline."
+"That's him," Pell said.
 
-"Precisely," Silviana corrected. "The divine power does not diminish—it flows endlessly from its source. But your capacity to channel it safely grows only through practice and spiritual development. But you've already grown much stronger. That healing would have left you unconscious a week ago."
+"Yes. Please."
 
-Gond considered this as he watched the settlement below. More people had arrived in recent days—word of the "healer in the hills" spreading despite their efforts at secrecy. Each new face brought hope and desperation in equal measure. Each represented another choice, another burden.
+He slipped a hand under her back and put the other flat against her breastbone.
 
-"What if I lack the strength to channel the power? I don't know if I could repeat that healing if another injured person appeared now."
+The arm could wait. With every breath more blood came up, and there was precious little air going in to take its place.
 
-"Alanyi will never ask you to give more than you can," said Silviana.
+*Easy now.*
 
-Gond thought that could be taken in more than one way, but said nothing.
+He'd been in such a damned hurry with Dax. This time he let the warmth spread at its own pace, following it down into her chest. The first thing he came across was a broken rib. He started to draw the ends together, then stopped. Somewhere behind it blood was welling up as fast as he could clear it away.
 
-But even as Silviana spoke, Gond knew he wouldn't refuse. Couldn't refuse. Not when faces like Mira's looked to him with such desperate hope. The choice had been made the moment he'd first felt the divine light stir within him—perhaps even before that, in the slave ship's hold when he'd chosen to help others escape rather than flee alone.
+There. A tear no longer than his little fingernail. He held the edges together. Once, twice, the beat of her heart forced them apart again. The third time they held.
 
-"The exhaustion will pass," Silviana continued. "Your body will adapt, learn to channel the power more efficiently. But the weight of choice—that will remain."
+Mira coughed so hard her head came up off the litter. Sim got a folded blanket under her and held her while she brought up a great clot of dark blood.
 
-As if summoned by her words, another commotion arose from the settlement's edge. More voices, more urgent calls for the healer. Gond closed his eyes and felt the divine power stirring again, ready to answer the call.
+"Better out than in," he murmured, wiping her mouth.
 
-"How do you bear it?" he asked. "Knowing that every choice to heal one person might mean being too weak to heal the next?"
+Gond waited for the next cough. A few flecks of red on the cloth. Then nothing.
 
-Silviana was quiet for a long moment, her gaze distant. "You learn to trust," she said finally. "Trust that the divine light knows its own purpose, even when you cannot see it. Trust that each healing, each choice, serves a greater pattern."
+"My sister took the children up the hill behind the mill," Mira said. "There's a path there that comes out by the sheep pens."
 
-Another call echoed up from below—Pell's voice again, urgent but not panicked. Gond pushed himself to his feet, his legs unsteady beneath him. His hands shook slightly as he brushed dirt from his knees, and he had to pause a moment to let a wave of dizziness pass. The ache in his chest had deepened, but beneath it, he felt something else: a strange sense of rightness, as if he were finally walking a path meant for him.
+It took him a moment to catch on. She'd said the whole thing in one breath.
 
-"Come," Silviana said, rising gracefully beside him. "Let us see what new challenge awaits."
+"You hear that, Pell?"
 
-As they made their way down the slope, Gond reflected on the morning's lesson. He was beginning to understand that divine power wasn't something he possessed—it was something that possessed him, flowed through him, changed him with each use. The thought should have terrified him, but instead it brought an odd sort of peace.
+"Sheep pens. I'll tell Lira."
+
+Gond eased the broken rib back into place. Mira drew a long breath, let it out and took another, deeper still. Then she looked down at her arm.
+
+The ache started just as he reached for it.
+
+"I've got that," Sim said. He'd laid out two thin pieces of wood padded with strips of old blanket. "If you'll hold her elbow steady for me—"
+
+"How long?" Mira asked.
+
+"Six weeks, give or take. We'll have a better idea once the swelling goes down."
+
+"Can I carry a child?"
+
+"How big a child?"
+
+"He's three. Big for his age. My sister's got a baby of her own, and it's a long way back up that hill."
+
+"We've got people to carry him," Sim said.
+
+"He won't let 'em. He'll take off into the woods the minute he sees a stranger." She looked at Gond. "I've got to go with them. Can you fix it?"
+
+A good splint, six weeks of rest and she'd have the use of the arm again. In the meantime her boy was up on a hillside somewhere with a pack of slave catchers looking for him.
+
+"Aye," he said. "I think so."
+
+Sim held on to the elbow himself.
+
+This time there were two bones, both broken, one end driven well up alongside the other. As Gond eased them apart his hands began to shake. He braced his elbows against his knees. Through the pain under his ribs he could feel Mira reaching back, trying to move her fingers, helping him find where things ought to go.
+
+"Go on," he said through his teeth. "Try it now."
+
+The little finger curled up. The one beside it followed, then the other two. She put her thumb across them and squeezed.
+
+"Does that hurt?" Sim asked.
+
+"No." She opened her hand. Closed it again. "Could I have a drink of water?"
+
+Gond reached for the cup beside the litter.
+
+It hit the ground upside down, splashing water all over the front of his breeches. He hadn't even felt it slip.
 
 ***
 
-The afternoon brought three more refugees: a family fleeing burned farmlands, their youngest child burning with fever. Gond healed the boy, then spent an hour teaching the parents how to recognize the signs of infection. By evening, Gond was so exhausted from channeling that he felt hollow inside. Still, the child's laughter as he played with the other settlement children made the cost seem worthwhile.
+The boy's father carried him up to the grove wrapped in a heavy woolen cloak. All Gond could see of him was a tuft of damp hair and an arm dangling limply over his father's elbow.
 
-As darkness fell and the settlement settled into its nightly routines, Gond found himself sitting by the central fire, staring into the flames. Silviana approached with two cups of the herbal tea she favored—something that tasted of mint and sage.
+"We were waiting down by your place," the man told Sim. "Then he started shaking all over and his eyes rolled up in his head. They said to bring him up here."
 
-"The hardest lesson," she said, settling beside him, "is learning when not to heal."
+"How long did it last?"
 
-Gond accepted the cup gratefully, letting its warmth seep into his hands. "Meaning?"
+"I don't know. A minute? Seemed like forever."
 
-"A paladin's capacity to channel divine power has limits, even as the power itself flows endlessly. Exhaust yourself on minor ailments, and you may lack the spiritual strength when true crisis strikes. The power to heal is also affected by the strength of the conduit-your own power as a paladin, but the patient's connection to Alanyi also anchors the connection, helps the power flow. You must take all of this into account when deciding who to heal."
+"Take that cloak off him. Let me see."
 
-The weight of her words settled over him like a heavy cloak. "So I'm supposed to choose who deserves healing and who doesn't?"
+As they unwrapped the boy, his mother caught sight of Mira standing a few yards away, gathering her hair up behind her head and tying it back with a strip of cloth.
 
-"You are supposed to choose wisely. To see the larger pattern, the greater need." Silviana sipped her tea, her expression thoughtful. "Sometimes Alanyi herself may guide your choices—instructing you to heal fully, or merely to ease suffering. Above all else, you must strive to obey the will of Alanyi when you would channel her divine power."
+"That's the woman they carried past us," she said.
 
-"And how am I supposed to know the will of Alanyi? I've never heard her voice since that first time in the temple."
+"Aye." Gond got down beside the boy. "All right if I have a try?"
+
+"Of course."
+
+The heat coming off the little fellow was enough to warm the palms of his hands. For a moment he thought that was it, that somehow he'd got away with it again.
+
+He took one hand away. The warmth went with it.
+
+He closed his eyes, trying to find the little spark he'd felt in Dax, the answering pull he'd got from Mira.
+
+Nothing.
+
+"What's wrong?" the mother asked.
+
+He tried again, till the ache in his side had him bent nearly double over the boy.
+
+"Gond," Sim said.
+
+He sat back on his heels. Both parents were watching him.
+
+"I can't do it."
+
+"But you just did it for her."
+
+"Aye. I used up what I had left on her arm."
+
+The woman looked over at Mira. "An arm?"
+
+Gond could have told her about the three-year-old up in the hills, or what it was like to try to set two broken bones with a couple of sticks and a length of rag in the middle of nowhere. Her son gave a little moan and drew his knees up against his belly.
+
+"Aye," he said.
+
+"Let me in there, will you?" Sim asked.
+
+Gond moved aside.
+
+Sim had the father sit with his back against a tree and the boy propped up against him. He showed the mother how to get a little water into him, a spoonful at a time, and what to do if he started shaking again. For the first hour or so most of the water ran right back out of the boy's mouth.
+
+Mira went down the hill with Pell. The sun got well up over the trees. Gond sat on his rock, rubbing his hands together. When he could feel the rough cloth of his breeches under his fingers again he picked up the bucket.
+
+"Where are you going?" Sim asked.
+
+"To get some more water."
+
+"Good. We're going to need it."
+
+He made the trip four times. On the last one, coming up the path with the full bucket banging against his shin, he heard a small, petulant voice complaining about the taste of something.
+
+"Well, I told you it was going to taste awful," Sim said.
+
+***
+
+The fever had begun to turn by sundown. By the time Sim joined them at the fire, Silviana was on her second cup of the tea she favored, a mixture of mint and sage that Gond was beginning to develop a taste for.
+
+"How's the boy?"
+
+"Asleep. His father's sitting up with him. How are your hands?"
+
+Gond held them out. Steady enough.
+
+"At what point could you have stopped?" Silviana asked.
+
+"After I fixed her ribs."
+
+"Why didn't you?"
+
+"Because a woman who's got two good arms can go looking for her boy. A woman with one arm in a sling has to sit here waiting for somebody to bring him to her. If they find him."
+
+"And if you'd known that other boy was on his way up the hill?"
+
+"Well, I bloody well didn't, did I?"
+
+"No," she said. "You didn't."
+
+A log settled in the fire. Sim stretched out a foot and kicked the end of it back in.
+
+"Was there any less of Alanyi's light when you finished with Mira than when you started?" Silviana asked.
+
+"Gods, no. I could've put the whole damn valley back together with what was there. If I could've got at it."
+
+"There's no end to what she can give you. There is a very definite end to what you can stand to have pass through you. You've found it twice in as many days."
+
+"How about her end of it? Mira's, I mean. She was helping me there toward the end."
+
+"It helps a good deal to have somebody who wants what you're trying to do for them. Sometimes all they'll want is for the pain to stop. Sometimes that's all Alanyi will ask you to do."
+
+"And how am I supposed to know when she wants me to stop? I haven't heard a word out of her since that first time in the temple."
 
 "Trust me," said Silviana with a smile. "When the goddess speaks to you, you'll know it."
 
-Gond drank his tea in silence, watching the flames dance and shift. Around them, the settlement hummed with quiet activity—families sharing evening meals, guards taking their posts, the soft murmur of conversation and laughter. All of it made possible by his choice to heal rather than flee, to build rather than destroy.
+"I've been pretty damn sure she was telling me something a couple of times when it turned out I was wrong."
 
-"The boy today," he said finally. "His fever—it wasn't life-threatening, was it?"
+"Well," Sim said, "in the meantime, do you suppose you'd recognize *my* voice?"
 
-"Probably not. Sim's herbs would have broken it in a day or two."
+Gond grinned. "Depends on what you're telling me."
 
-"But his parents' faces when I healed him instantly…"
+"I asked you three times to let me at that boy. You heard me the third time."
 
-"Hope," Silviana finished. "You gave them hope. And hope, properly nurtured, can be more powerful than any sword."
+The grin went away.
 
-Gond nodded slowly, beginning to understand. Each healing was more than just the mending of flesh—it was a statement, a promise, a beacon for others to follow. The divine power flowing through him wasn't just about individual miracles, but about building something larger.
+"Here." Sim took his wrist and tapped it twice with a forefinger. "When I do that, we change places. You get out of the way and let me work. Fair enough?"
+
+"Fair enough. What if you're busy?"
+
+"Then you can damn well tell me when it starts to hurt."
+
+Someone called from the edge of the firelight. A man had driven a splinter clean through the ball of his thumb trying to put up a new door on the guest shelter. Could one of them come have a look?
+
+Sim started to get up.
+
+"Hang on a minute." Gond picked up his cup. He got it all the way to his lips without spilling a drop.
+
+"I'll go," he said. "Where do you keep the tweezers?"

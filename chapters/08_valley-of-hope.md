@@ -1,103 +1,155 @@
 # Chapter 8: The Valley of Hope
 
-The journey from Alanyi's hidden temple to the valley Maera had spoken of took them the better part of a week. The terrain grew wilder, the paths less certain. Sim, however, seemed to navigate with an uncanny sense of direction. Several times, when Gond found himself doubting their course through a dense thicket or a confusing maze of ravines, he would see Sim pause, head tilted as if listening to some distant whisper. The priest would often draw out the silver-green leaf Maera had given him, holding it cupped in his palm.
+On the fifth day out of the temple they came to a clump of birch trees that looked familiar to Gond. On one of them, about waist high, was a fresh cut where Dax had tried the edge on his hatchet that morning.
 
-One afternoon, as they rested in the shade of an ancient, gnarled oak, Gond watched Sim with the leaf. The priest held it out, turning it slowly. As the leaf pointed towards a distant, unseen cleft in the mountains, a soft, pearlescent light pulsed from its veins, so faint Gond might have dismissed it as a trick of the dappled sunlight. But the light was steady, a gentle thrum against Sim's skin. Sim nodded to himself, a quiet smile touching his lips, and then tucked the leaf away. When they resumed their march, he led them towards that cleft with renewed confidence. The way, though still arduous, seemed to open before them more easily, as if the very land consented to their passage.
+Sim opened his hand. The leaf turned slowly in his palm until the stem pointed back the way they'd come.
 
-Finally, after days of trudging over steep hills, the land opened suddenly into a wide valley sheltered by towering cliffs. A narrow waterfall tumbled down one sheer wall, pooling into a lake so clear Gond could see the bottom twenty feet down. Green grass carpeted the valley floor, dotted with wildflowers and fruit trees gone wild. The band quickly set up camp and started setting up a more permanent encampment.
+"How long's it been trying to tell you that?" Pell asked.
 
-To the surprise of Gond, Dax took the lead in constructing the encampment. He had been an apprentice carpenter, and in fact his family had been traveling to a nearby city to submit his masterwork when they were attacked by raiders. Having a purpose seemed to energize Dax, and to Gond, watching him break out of his shell and join the men in their work reminded him of a fresh recruit working his way up to full soldier.
+"I was hoping you wouldn't ask."
+
+Late the following afternoon they came out of the trees onto a ledge overlooking a wide valley sheltered by towering cliffs. A narrow waterfall tumbled down one sheer wall, pooling into a lake so clear Gond could see the bottom twenty feet down.
+
+For once even Pell had nothing to say.
+
+They picked out a nice level spot by the falls. Gond had just got the first stake driven when Dax came along carrying a dead fish.
+
+"What's for supper?" Pell asked him.
+
+"Smell it."
+
+"On second thought, I'll pass."
+
+"Found it up there." Dax pointed to a line of sticks, dried weeds and other rubbish halfway up the slope. "That's where the water comes to when it rains. I'd go another ten feet to be on the safe side."
+
+Sim picked up the axe and Pell shouldered the bundle of poles. By the time Gond had worked the stake loose all three were well on their way uphill.
 
 A week after they reached the valley, the first of the refugees arrived.
 
-She said her name was Lira, an escaped slave who looked no more than eighteen. Her dark hair hung in matted tangles around a face hollowed by hunger, and fresh cuts marked her arms where shackles had rubbed raw. She limped badly, favoring her left leg, and barely made it to the valley's edge before collapsing.
+She drank two cups of water without stopping and asked if she could have another. Sim gave her the dipper.
 
-"Maera sent me," she gasped, her breath catching in ragged sobs as Sim knelt beside her with water and gentle hands. Her fingers, raw and trembling, fumbled at the neck of her ragged tunic and drew out a silver-green leaf, clutched so tightly its edges had creased. She held it out, a desperate offering. "She said… show this. That it would prove… I am who I say. That you would know I was sent by one who helps." The leaf lay on her dirt-stained palm, seemingly ordinary, yet her eyes clung to it as if it were a sacred relic. "She said there were… people like me here."
+"Maera sent me." She fished a silver-green leaf out of her tunic. She'd held it so tightly there was a crease clear across the middle. "She said there were people like me here."
 
-Her story emerged in fragments as Sim tended her wounds. Her father had sold her into slavery to pay for debts, but she had relatively easy work as a kitchen maid in a merchant's house. But she was caught stealing bread for her sick mother, and the magistrate decided to make an example by sending her to the salt mines. She had escaped just before the guards came to claim her, and had been on the run for two weeks.
+"There's him," said Pell, pointing at Gond. "The rest of us are decent enough."
 
-But Lira had skills that had kept her alive. "My father taught me to hunt before he sold me for his debts," she said, wincing as Sim cleaned a particularly deep cut. "Tracked deer through forests thicker than this. Knew how to move quiet, how to read signs." Her eyes held a fierce pride despite her exhaustion. "That's how I made it here alone."
+Her name was Lira. She'd been on the run two weeks, ever since a magistrate had sentenced her to the salt mines. Sim got that much out of her while he cleaned the cuts on her legs.
 
-Pell emerged from the shadows, studying the newcomer with calculating eyes. "Another stray," he muttered, but without real malice. "We'll be running a proper refuge soon."
+"How'd you get past the patrols?" Gond asked.
 
-Gond found himself stepping forward before he'd made a conscious decision. Something about the girl's determination, her refusal to surrender despite everything she'd endured, called to him. "She stays," he said simply. "Anyone Maera sends is welcome here."
+"My father taught me to hunt. I could track a deer over bare rock by the time I was ten."
 
-The words felt right in his mouth, weighted with certainty he didn't fully understand. Around the fire, the others nodded their agreement, and Gond saw something shift in their faces—a recognition of his authority that went beyond mere survival.
+"Useful man to have around."
 
-After that, refugees continued to arrive in ones, twos, and threes, with similar stories for the most part: escaped slaves, peasants fleeing cruel masters, apprentices put out by their masters. Many of them carried the same silver-green leaf that Sim and Lira had. Another commonality to all the refugees was the name they mentioned: Maera. She was sending refugees on to them. Where she sent them before nobody knew.
+"He was. Up till he sold me to pay his debts."
 
-Sim took charge of the refugees, arranging shelter, and giving them tasks to keep the group fed and prepare for the coming seasons.
+By the end of the week there were three families with them and a half dozen men who'd come up together from the coast. One evening Gond found Lira watching a little boy spoon half his supper into a cup.
+
+"Saving it for his mother," Gond told her. "She's sick."
+
+"I pinched a loaf of bread for mine. Kitchen I worked in, we threw out twice that much every day."
+
+"That's what they were sending you to the mines for?"
+
+She nodded. "Who decides how much we get?"
+
+He thought it over. "Whoever's got the spoon, I suppose."
 
 ***
 
-Three weeks after finding the valley, Gond, Lira and Pell were out hunting a day's march from the valley. When Pell started down what appeared to be a clear trail, Gond's hand shot out, stopping him. Bird calls had shifted to warning silence, and his shoulders tensed as if invisible hands had gripped them. The hair on his arms stood on end.
+Three weeks after Gond and the others had first come down to the lake, Lira took him and Pell out to hunt deer.
 
-"Wait."
+Pell went right past the crossing. Lira let him get a little way up the bank before she called him back. She'd spent the better part of the morning listening to his advice on tracking deer and wanted to enjoy this.
 
-Pell frowned, scanning the area. "Looks clear to me."
+"See where they come out on the other side?"
 
-"Just wait," repeated Gond. "There's something…"
+"Well, I'll be damned." He scratched his chin. "And right here within half a day's walk of camp."
 
-Within minutes, dust clouds appeared on the horizon. An armed party, moving fast along the very route Pell had suggested.
+She lifted her foot to step out onto the first stone.
 
-"How did you—" Lira began.
+"Wait," Gond said.
 
-"Lucky guess." Gond was already moving, leading them through dense thickets that tore at their clothes but kept them hidden. "Years of staying alive in hostile territory."
+Her boot came down exactly where it had been.
 
-Lira looked unconvinced. She shot a glance at Pell, who merely shrugged and followed after Gond.
+"Get down. There's men up there."
 
-They found an alternate route through brambles and broken stone. Back at the encampment, as evening approached, Lira and Korven—a surly man who'd joined them two days prior—squared off over their dwindling food supplies. The other refugees formed a loose circle around them, some nodding agreement with Lira, others crossing their arms and scowling in support of Korven.
+She squatted beside him. A thin brown cloud rose above the far bank, drifted a few yards and settled, only to rise again.
 
-"Children eat first," Lira insisted, her voice rising with each word. "That's how decent people behave."
+"Stock," she said. "See how the dust spreads out? They're driving them past the ford."
 
-"Decent people don't survive long." Korven's hand drifted toward his knife. "Strong eat, weak starve. That's nature."
+A cow bawled. A boy on a mule came into view, whacking at the stragglers with a switch. Gond let out his breath.
 
-Other refugees began choosing sides, voices rising, hands moving toward weapons. The fragile unity of their group cracked like thin ice. Dax stepped protectively in front of his sister, while an older woman clutched her shawl tighter and backed away from the confrontation.
+"Thought we were in for it there."
 
-Gond stepped between them. When he spoke, his voice seemed to settle over the entire group like a soothing balm.
+So had she. She'd been frightened often enough to know what it did to her legs. What she couldn't quite get straight was how she'd managed to put her foot down before she'd decided to do it.
+
+They got back in time for supper, empty-handed.
+
+"That's for the children," she told Korven as he held his bowl out for the last ladleful. "I promised them."
+
+"I've got the night watch. All I got last night was what stuck to the sides of the pot."
+
+"Then you should have—"
 
 "Enough."
 
-The single word hung in the air. Korven's hand froze halfway to his blade. Lira's mouth closed with an audible snap. Even the children stopped their restless fidgeting. The refugees who had been edging toward the argument now stood perfectly still, their eyes fixed on Gond with the attention of people recognizing authority they hadn't expected to find.
+Her teeth clicked together on the end of her tongue.
 
-"We share what we have, or we all starve together." Gond's eyes moved from face to face, holding each gaze until they looked away. "Korven, you take first watch. Everyone else, you know your jobs."
+Gond stood between them. He took the ladle out of her hand, divided the stew between the two nearest bowls and went back to his supper. Korven looked down at his empty bowl.
 
-The argument died as if it had never been. Korven nodded curtly and moved to his assigned position. Lira gathered the children and began tending them. The others dispersed to their tasks, the tension evaporating like morning mist. Several refugees glanced back at Gond with expressions of relief and something approaching reverence.
+Lira tasted blood.
 
-Pell appeared at Gond's elbow as they settled for the night. "That was… interesting. Since when do you command that kind of authority?"
+Later, while Pell was scouring the pot with sand, she asked him, "Could you have gone on talking when he said that?"
 
-"Since I started making sense instead of noise." But even as Gond spoke, he wondered at how easily the conflict had resolved. The words had felt right in his mouth, weighted with certainty he didn't understand.
+"Me? Take more than one word to shut me up. Ask any—"
 
-A few evenings later, one of the newer refugees—a man named Jorik—took a turn for the worse. Fever burned through him, and angry red lines spread from a festering wound on his arm. Sim worked tirelessly, applying herbs and murmuring prayers, but the infection was winning.
+He rubbed at a patch of burnt barley.
 
-Gond knelt beside the dying man without conscious thought. His memory of the temple stirred, and he felt that he must touch Jorik.
+"Well?" she asked.
 
-"I don't think—" Sim began, then stopped as Gond placed his hands on Jorik's burning forehead.
+"I don't know."
 
-Gond sent a silent plea to Alanyi. *Please-*
+***
 
-Gond felt nothing, but watched as Jorik's labored breathing gradually eased. The man's chest, which had been rising and falling in rapid, shallow gasps, began to slow and deepen. Sweat beaded on his forehead, then began to dry. Within an hour, Jorik's eyes fluttered open, clear and focused, and he pushed himself up on his elbows asking for food.
+Next morning Gond got as far as the cook fire before Lira asked him to go away.
+
+"How far?"
+
+"Far enough so we can't hear you."
+
+He looked around at the others. Korven, of all people, nodded.
+
+Gond took his bowl down to the lake.
+
+***
+
+By the time he came back the cooks had chosen Marta, who'd spent most of her working life sewing sails, on the grounds that she could count and wouldn't be missed in the kitchen. The watch picked Korven. The families wanted Lira.
+
+"Anyone on duty gets his share put by before we start serving," Korven told him. "Same goes for the sick. Then if there's any left over the children get it."
+
+"Sounds reasonable," said Gond.
+
+"Good," said Lira. "We've already started."
+
+A few evenings later Jorik, one of the men from the coast, took a turn for the worse. Angry red lines ran up his arm from a festering cut. When Gond went in to relieve Sim the man was picking at his blanket, muttering to himself.
+
+Gond caught his hand and held it still.
+
+*Please.*
+
+He felt nothing. After a while Jorik quit struggling. Sweat broke out on his forehead and within the hour he was propped up on one elbow asking for something to eat.
 
 "Remarkable recovery." Sim's voice was carefully neutral. "The herbs work swiftly when properly applied."
 
-Gond nodded, accepting the explanation like a lifeline. "Your goddess has good timing."
+"Which herbs?"
 
-But privately, he flexed his fingers, half-expecting to see some visible sign of change. They looked the same as always—scarred, callused, ordinary. Yet the memory of that voice in the temple lingered, and with it, questions he wasn't ready to ask.
+"The ones I was just going to get."
 
-That night, during his watch, Gond found himself studying the sleeping faces around their fire. When had he become the one they looked to for answers? When had their survival become his responsibility?
+Lira came in with a covered bowl. Gond lifted the lid for Jorik.
 
-Soft footsteps announced Sim's approach. The priest settled beside him on the rocky ledge, gazing out at the star-filled sky.
+"How many of these are we filling now?"
 
-"Troubled thoughts?"
+"Two dozen counting this one. I'll call the food council together again when we get to thirty."
 
-"Just wondering how we got here." Gond kept his voice low. "Few weeks ago, I was a sellsword with no responsibilities beyond my next meal. Now…"
+She caught him reaching for the bread.
 
-"Now you carry the hopes of two dozen souls." Sim's voice held no judgment. "Heavy burden."
-
-"One I never asked for."
-
-"The best leaders rarely do." The priest was quiet for a moment. "Alanyi often chooses those who are reluctant to serve. Perhaps because they understand the weight."
-
-Gond glanced at him. "You really believe your goddess is involved in this?"
-
-"The smallest seed can grow into the mightiest oak, given proper soil." Sim's smile was gentle in the starlight. "Sometimes strength comes from unexpected places."
+"That's his, too."

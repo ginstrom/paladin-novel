@@ -1,28 +1,66 @@
 # Chapter 9: Sanctuary Found
 
-Word had apparently continued to spread through Maera's network, and the trickle of refugees remained steady. Each new face brought both hope and concern—more mouths to feed, more lives to protect, but also more hands to build their sanctuary. 
+"Ready?" Marta called.
 
-Gond began to notice patterns in their arrivals. The refugees found them too easily, following trails that should have been impossible to track. He knew that if the refugees found them this easily, slave catchers would too. And the refugees would be leading them right to the valley. Still, he couldn't bring himself to turn away desperate souls seeking shelter.
+"Go ahead."
 
-Slowly, the mood of the group transformed into something approaching hope. Sim welcomed the newcomers, organizing work parties with quiet efficiency. Pell took charge of the horses, fashioning crude sledges from rope and timber to haul supplies.
+She emptied the bucket over the seam. A thin stream of water ran down the inside of the roof, followed the rafter to the end and went down the back of Dax's neck.
 
-"These beasts are worth ten men," Pell noted, patting one horse's sturdy flank as it dragged a load of freshly cut timber toward the growing cluster of shelters.
+"Well?" she asked.
 
-The sound of axes biting into wood echoed across the valley as Dax led a crew of refugees in felling trees for construction. His carpentry skills had proven invaluable—within days of their arrival, he'd identified the best timber and organized cutting crews. "Pine for the frames," he called to a group hauling logs. "Oak for the load-bearing posts. And save those birch branches—we'll need them for roofing."
+"Give me a minute. I'm trying to think of a way to tell you it worked."
 
-Sim moved tirelessly among the injured and weary, his gentle touch and soft prayers bringing order to chaos. Alia, energized by safety, took charge of foraging together with the other children, their youthful enthusiasm infectious. Lira revealed an unexpected talent for organization, creating order from their scattered belongings.
+Gond handed him a rag.
 
-Among the newest arrivals, Gond had begun identifying useful skills. Korven, a grizzled man with burn scars covering his arms, had worked iron before his enslavement. "Give me a forge and some bellows," he'd said, examining their meager collection of tools, "and I can make what we need. Nails, hinges, proper blades." 
+"Here." Marta folded one edge of the canvas back on itself, tucked the other under it and rolled the two together. "I spent thirty years sewing sails. You get that join facing the wrong way and a good wind'll open it up for you as neat as you please."
 
-An older woman named Marta had sewn sails for fishing boats. Her weathered hands could work leather and canvas with equal skill. "Proper tents," she'd muttered, studying their makeshift shelters. "Waterproof. These lean-tos won't survive the first real storm."
+"Won't help with the water lying up against it, though." Dax sighted along the ridgepole. "We'll raise this end a foot."
 
-The sound of hammering had joined the axes as refugees fashioned tools from salvaged metal. A broken cart wheel became iron bands for reinforcing timber. Bent horseshoes were straightened into nails. Every scrap of metal was precious, every skilled hand invaluable.
+By supper the children's shelter had the only roof in camp you could stand under in a downpour and stay dry. By morning the children were sharing it with the grain.
 
-Throughout the valley, Gond's name echoed quietly. When disputes arose over work assignments, people sought his judgment. When questions needed answers, they turned to him. It seemed that Gond's mere presence was enough to calm tempers and turn anger into smiles. Gond found himself at the center of every decision, the focal point around which their small community revolved. 
+Every few days another party found its way down to the lake. A family from the south brought three packhorses and the welcome news that the granary at Thornfield had been full when they left. Pell took one look at the horses, went over to the woodpile and started helping himself.
 
-Increasingly, people began to notice strange manifestations of some kind of power in Gond. One night, he had his sword out for maintenance—oiling and polishing. He had noticed the quality of the metal increasing gradually since his experience at the temple.
+"Pine for the frames," Dax was telling the men hauling logs. "Oak for the load-bearing posts. And save those birch branches—we'll need them for roofing. Pell! Put that back."
 
-Pell seemed to take notice too. "I could have sworn that old pig sticker of yours was plain iron," he joked. "More suited for hoeing turnips than fighting. But that blade is pure sword-steel or I'm a three-legged mule."
+"Need it for a carrying frame."
+
+"You can have the offcuts. How many do you need?"
+
+"Four. Might as well fit the bay while I'm at it."
+
+Korven, their smith, spent the rest of the afternoon prying nails out of an old wheel rim and beating them straight. By the time he finished, Alia had come to tell Gond they'd picked the last of the fruit within easy reach of camp.
+
+"You'll have to send somebody with us tomorrow. Henrik says we can't go beyond the bend by ourselves."
+
+"He's right."
+
+"Well, I know he's right. That's why I'm asking."
+
+He'd meant to have both ranks out for pike practice in the morning. He sent the second rank off with the children instead.
+
+As it turned out, he might just as well have sent the first.
+
+"Dead," old Henrik remarked as the line wheeled to face Pell. He stepped through the gap at the end and poked Gond in the ribs with a stick. "So are those youngsters back there if I can get through here."
+
+"Want the job of seeing nobody does?"
+
+"Provided I get to pick my own men."
+
+"Done."
+
+While Gond and Pell spent the rest of the day teaching eight people to turn left together, Henrik picked his shelter guard and walked Alia over the route to the caves. On the way back she showed him a shorter one.
+
+That evening Gond sat on a log with his sword across his knees, running an oily rag down the blade. Pell had been sitting beside him for some time doing absolutely nothing, a skill Gond had come to appreciate.
+
+"Where's that nick gone?" Pell asked.
+
+"What nick?"
+
+"About a hand's breadth up from the guard. Caught my thumbnail on it yesterday."
+
+Gond turned the black blade over. He'd caught his own thumbnail on it often enough. He couldn't find it.
+
+"I could have sworn that old pig sticker of yours was plain iron," Pell said. "More suited for hoeing turnips than fighting. But that blade is pure sword-steel or I'm a three-legged mule."
 
 "Just proper maintenance—oiling and polishing bringing out the sword's own qualities," replied Gond. "You should try it on your own sword."
 
@@ -30,102 +68,52 @@ Pell seemed to take notice too. "I could have sworn that old pig sticker of your
 
 ***
 
-On one particularly nice evening, Gond addressed the group. "We've found our sanctuary." His voice carried quiet authority. "But safety isn't guaranteed. We must stay vigilant, ready to defend this home."
+Lira called the food council together the next morning. For the benefit of those who'd missed the last meeting she counted out fifty pebbles on a blanket. Then she took a scoop and measured barley into a pot.
 
-Pell stepped forward, arms crossed. "We should fortify the entrance to the valley. Make it defensible, discreet. Traps if needed."
+"That's breakfast." She filled a second pot. "That's supper. Marta?"
 
-Sim nodded. "We build a community of hope, but prepare wisely for those who would destroy our peace."
+"Eleven days," Marta said.
 
-Murmurs of agreement rose from the gathered refugees, voices strengthening with resolve. Gond watched their faces, something swelling in his chest, not pride, but satisfaction, maybe.
+Gond looked at the sacks stacked shoulder high along the back of the shelter. "You sure?"
 
-"We each have a role." His gaze moved from face to face, holding each one. "Together, we survive. Together, we thrive."
+Marta lifted the corner of the bottom sack. A green crust came away with the cloth.
 
-In the quiet hours before dawn, Gond stood watch atop the valley's highest ridge. Below, the fledgling community slept peacefully.
+"Ten days," she amended.
 
-"It's a good start," Pell murmured, joining him in the darkness. "But slavers won't ignore us forever."
+There was a certain amount of discussion about whose idea it had been to put the grain on the bare ground. Dax went off to get some boards.
 
-Gond nodded, his jaw set. "Let them come. They'll find more than frightened fugitives here."
+"What about Thornfield?" Korven asked.
 
-Pell's lips curved in a fierce grin. "Then we'll show them what desperate people can do when they have something worth protecting."
+"Black smoke to the south," said the woman who'd brought the packhorses. "We could see it from the hayloft. They were burning the farms down by the river."
 
-Below them, the last rays of sunset touched their hidden valley with gold. Gond felt something settle deep in his chest.
+"How far past Thornfield?" Gond asked.
 
-The next day, Pell and Gond-the only members of the group with any military experience-began training the able-bodied refugees in defense. Gond, knowing he had neither time nor weapons for proper military training, focused on teaching pike work-both because pikes provide strong defense against mounted foes and because they enable many inexperienced defenders to group up on a single enemy.
+"Two days on foot. You can make the farm from here in one if you start early and don't mind getting there late."
 
-***
+"Send two of us," Korven said. "We can slip in and out without anybody knowing."
 
-A week later, the first real crisis struck.
+"Show me," said Lira.
 
-Gond crouched beside the dwindling pile of grain sacks, his jaw tight as he counted what remained. Around him, the morning bustle of the camp continued—children playing by the lake, adults tending fires and mending clothes—but the numbers didn't lie. At their current rate of consumption, they had perhaps ten days of food left.
+She had him get one of the frames and tied a sack on either side. The smith got the load up onto his back all right. He even managed to walk a few steps. Getting it off him took Pell and Gond both.
 
-"How bad?" Pell asked, appearing at his shoulder.
+"That's a day's grain and a bit," Lira said. "Can you carry it over the ridge?"
 
-"Bad enough." Gond straightened, brushing dust from his hands. "We need to send foraging parties farther out. The valley's resources won't sustain fifty people."
+"Given time."
 
-Sim approached, his face grave. "I've been thinking the same. The fruit trees are nearly stripped, and the fish in the lake are growing scarce."
+"How much are you going to eat on the way?"
 
-"And too late in the season to plant grain," added Pell.
+Korven sat down on the sack. "All right. How much can we get on a horse?"
 
-"Come fall we'll be able to gather enough acorns, nuts and berries to tide us until spring. But until then…" Sim trailed off.
+They spent the next hour finding out. Four horses could bring back enough to give them another week. If they took along eight more people to carry what the horses couldn't, they might stretch that to a fortnight.
 
-The three men stood in uncomfortable silence, each understanding the implications. Larger foraging parties meant greater risk of discovery. But without food, their sanctuary would become a tomb.
+"I'd sooner take my chances hunting," Lira said. "But I know what I brought back yesterday and so do you. I'll track for you on one condition. Anybody follows us, we turn back and draw them off. Even if we have to leave the food."
 
-"There's something else," Sim said quietly. "The new arrivals yesterday—they brought troubling news."
+There was a long pause before Korven nodded.
 
-Gond turned his full attention to the priest. "What kind of news?"
+"I'll lead it," Gond offered.
 
-"Smoke on the horizon. Three days' travel south of here. Thick, black columns that lasted for hours." Sim's voice dropped lower. "The kind that comes from burning villages."
+Lira counted the raised hands. "That's twelve with you," she said. "Marta, will you take the count while I'm gone?"
 
-A chill ran down Gond's spine despite the morning warmth. "Systematic raids?"
+"I've been taking it while you're here."
 
-"That's what it sounds like. It's like they're clearing out the whole region. Any foraging parties will be hard to conceal."
-
-Pell cursed under his breath. "So we're caught between starvation and discovery. Perfect."
-
-Gond paced a tight circle, his boots wearing a path in the dirt. His hands clenched and unclenched at his sides as he weighed their choices, none of them good. They could ration more strictly, but hungry people made poor fighters. They could send small, stealthy foraging parties, but that would take too long to gather enough supplies. Or they could risk a major expedition to the abandoned farmsteads two days south—closer to the smoke, closer to danger, but with the potential for significant food stores.
-
-He stopped abruptly, jaw set with decision.
-
-"Gather the council," he decided. "Lira, Korven, and the other group leaders. We need to make a choice, and everyone needs to understand the stakes."
-
-An hour later, the leadership circle sat around the central fire pit, their faces reflecting the gravity of the situation. Gond laid out their predicament with brutal honesty—the food shortage, the approaching threat, the impossible choice between risk and starvation.
-
-"I say we take the risk," Korven declared, his scarred hands clenched into fists. "Better to die fighting than waste away."
-
-"Easy words from someone without children to protect," Lira shot back. "You're talking about sending people into slaver territory."
-
-"We're already in slaver territory," Pell pointed out quietly. "The question is whether we face that reality now or wait for it to find us."
-
-The debate continued for nearly an hour. Korven's scarred fists pounded a tree stump to emphasize his points, while Lira crossed her arms and turned her back when he spoke. Others shifted restlessly, some nodding at Korven's words, others shaking their heads and moving closer to Lira. Voices rose and fell as fear and desperation warred with caution and hope. Gond listened to each argument, watching faces tighten with worry and hands gesture frantically as they weighed options that all seemed to lead toward disaster.
-
-Finally, he raised his hand for silence. "We go. Tomorrow at dawn, I'll lead a party to the Thornfield farmstead. It's been abandoned for weeks—the refugees who told us about it said the family fled when the raids started. Their root cellars might still be intact."
-
-"How many?" Pell asked.
-
-"Twelve. Enough to carry significant supplies, few enough to move quietly." Gond's gaze swept the circle. "Volunteers only. No one with children under ten. No one who can't run if we need to."
-
-Sim leaned forward. "The smoke they saw—how far from Thornfield?"
-
-"Close enough to be dangerous. Far enough that we might have a chance." Gond stood, his decision made. "We leave before dawn. We'll travel fast, raid the farm that night, load what we can find, and get back before nightfall the next day. Two days, in and out."
-
-As the council dispersed to spread word of the expedition, Gond found himself staring south toward the horizon. Somewhere out there, smoke still rose from burning homes. Somewhere out there, slavers moved with methodical precision, destroying everything in their path.
-
-And tomorrow, he would lead his people directly toward that danger.
-
-The irony wasn't lost on him. A week ago, he'd promised them sanctuary. Now he was asking them to risk everything on a desperate gamble for survival.
-
-"Second thoughts?" Pell asked, settling beside him on the rocky outcrop.
-
-"Third and fourth thoughts," Gond admitted. "But the alternative is watching them starve."
-
-"Could be walking into a trap. Could be the farmstead's already been hit."
-
-"Could be." Gond's hand moved unconsciously to his sword hilt. "But we won't know until we look."
-
-Pell nodded slowly. "Then we'd better make sure we're ready for whatever we find."
-
-As evening fell over the valley, Gond stood before the assembled refugees once more. But this time, instead of promises of safety, he offered them truth—harsh, uncompromising, and necessary.
-
-"Tomorrow, some of us risk everything so all of us can survive," he said, his voice carrying to every corner of the gathering. "That's what family does. That's what we've become."
-
-The faces looking back at him showed fear, yes, but also determination. Gond gave a satisfied nod.
+Well before dawn Gond made the rounds. Henrik's men were at the shelter, Dax had a pile of boards ready for his crew and the cooks had breakfast on. Eleven volunteers were waiting by the horses. One of them was holding up a lantern for Marta while she put the last few stitches in a pack strap.

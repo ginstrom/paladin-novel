@@ -1,195 +1,371 @@
 # Chapter 26: The Wrath of Gods
 
-The Citadel of Asham-Val squatted on its rocky outcrop like a diseased tooth, its black stone walls scarred by weeks of dwarven siege engines. Gond reined in his horse at the crest of the hill, studying the fortress that had once been a beacon of Turin's justice and now served as the final stronghold of corruption.
+The Citadel of Asham-Val squatted on its rocky outcrop like a diseased tooth. A good chunk of the outer wall had been knocked out, and through the gap Gond could see the black tower of the keep. Some enterprising soul had hung a load of washing out to dry between two of the battlements.
 
-"Solid walls," Pell remarked, pulling up alongside. "Too bad about the folks inside."
+"Solid walls," Pell remarked, pulling up alongside.
 
-Below them, the combined army stretched across the valley floor—humans, dwarves, and elves united in common cause. Smoke rose from a dozen siege positions where Grimjaw's engines hurled stone and fire at the citadel's walls. The sound of metal on stone rang across the landscape like a blacksmith's hammer, punctuated by the occasional crash of falling masonry.
+"Aye. I imagine if I was going to spend the rest of my life trying to knock the damned thing down I'd want a clean shirt now and then, too."
 
-"Any word from Thorek?" Elena asked, her armor gleaming in the afternoon sun.
+They'd spent the better part of two weeks getting up into the Gray Peaks from Port Sorrow. From the look of the road below them, the last mile or so was going to take the rest of the afternoon.
 
-"He's waiting for us at the command post," Sim replied, pointing toward a cluster of banners near the siege lines. "Says he has something important to discuss."
+Thorek Ironheart met them halfway up the track, riding a shaggy pony that picked its way through the mud and overturned carts a good deal faster than Gond's horse could.
 
-Gond nudged his horse forward, and the others followed. As they descended toward the siege camp, soldiers looked up from their work—human faces mixing with dwarven beards and elven features in a sight that would have been impossible just months ago. Some raised weapons in salute, others simply nodded, but all watched him pass with the quiet respect of warriors who had seen their leader tested in battle.
+"About time you showed up," he grumbled, reaching across to grip Gond's forearm. "We were starting to think you'd let us have all the fun."
 
-The command post buzzed with activity. Maps covered every available surface, marked with siege positions, supply lines, and assault routes. Thorek Ironheart stood at the center of it all, his massive frame bent over a detailed sketch of the citadel's defenses. The dwarven war-priest looked up as Gond approached, his weathered face creasing into a grim smile.
+"What's the matter with your hand?"
 
-"About time you showed up," Thorek grumbled, but his grip on Gond's forearm was firm. "We were starting to think you'd let us have all the fun."
+Thorek turned it over. There was a fresh pink scar across the palm, the exact width of a hammer shaft.
 
-"Looks like you've been busy," Gond said, eyes scanning the map. Breaches marked the outer wall, siege towers loomed.
-
-"Aye, chewed through the rind, no problem," Thorek said, jabbing a thumb at the citadel's core—a monster of a tower. "But the heart of it? That's where the rot's dug in. Priests, their pet guards. Maybe two hundred, all frothing at the mouth. And that keep…" He spat. "Built like a mountain. Walls thicker'n a giant's skull, wards that'll laugh at steel and spit back spells."
-
-Gond frowned. "What about divine power?"
-
-"Tried it myself," Thorek admitted, his voice carrying frustration. "The corruption runs deep, but the foundations are still blessed by Turin's own hand. When I struck them with my hammer, calling on Turin's might, the stones shimmered with Turin's silver light, and I felt a jolt as if lightning itself pushed back. It resists even righteous force."
-
-"Then how do we reach them?"
-
-Thorek's eyes gleamed with something between hope and uncertainty. "There might be a way. But it's dangerous, and it requires…" He glanced around the tent, then lowered his voice. "It requires awakening something that's been sleeping for five centuries."
-
-He led them to a smaller section of the map, pointing to a structure near the base of the keep. "The Hall of Guardians. Built by my ancestors when the alliance between our peoples was strong, when Turin and Alanyi worked hand in hand to protect the innocent."
-
-Silviana stepped closer, her ancient eyes studying the markings. "I remember the stories. Four Guardians, wrought of stone and steel, animated by Turin's own wrath against injustice." Her voice was hushed, and as she spoke of that wrath, a faint scent of ozone seemed to touch the air in the command tent, as if the memory alone carried a spark of its power.
-
-"Aye," Thorek nodded. "The Guardians of Turin. My people built them as the ultimate expression of divine justice—constructs that could channel the god's power directly, arcs of silver lightning occasionally visible within their stone frames even in dormancy, unstoppable in their purpose." His expression darkened. "But when the schism came, when humans and dwarves went their separate ways, the knowledge of their awakening was… divided."
-
-"Divided how?" Gond asked.
-
-"The rituals, the words of power—my battlemasters still know them. Passed down through generations, kept alive in our war-chants and ceremonies. But the divine spark needed to wake them…" Thorek looked directly at Gond. "That requires a level of power we haven't possessed since the old alliances broke."
-
-A shiver traced Gond's spine. "You want me to wake them."
-
-"Humans don't even remember what they are," Thorek pressed on. "Think the Hall's just a dusty storeroom. The guard is light, sloppy. But that keep, where the filth is hiding..." He jabbed the map again. "That's a nut we can't crack, not with what we've got."
-
-"Unless the Guardians can," Silviana murmured, her eyes distant.
-
-"But I'm Alanyi's paladin," Gond argued, a knot tightening in his gut. "My strength is hers, not Turin's. How in the blazes am I supposed to—"
-
-"Because they were allies once," Silviana interrupted, her voice carrying the weight of ancient memory. "In the early days, before the world grew dark and divided, Turin and Alanyi worked together. Justice and mercy, strength and compassion—two faces of the same divine truth. The rituals were designed for both powers working in harmony."
-
-Thorek nodded eagerly. "My grandfather's grandfather told stories of the old ceremonies. Priests of both gods standing together, their powers intertwined like the roots of a great tree. If anyone could bridge that gap…" He looked at Gond with something approaching reverence. "It would be you."
-
-Gond stared at the map, his mind racing. The idea was audacious, dangerous, and possibly suicidal. But if it worked…
-
-"What would I need to do?"
-
-"A small team," Thorek said immediately. "Three people at most, to avoid drawing attention. You, one of my battlemasters who knows the awakening rites, and…" He glanced at Silviana. "Someone who understands the old bonds between the gods."
-
-"I'll go," Silviana said without hesitation. "This is what I came here for—to see the ancient alliances restored."
-
-"The guards?" Pell asked, ever practical.
-
-"Six men, maybe eight," Thorek replied. "Professional soldiers, but not expecting trouble. The real challenge will be the ritual itself. If it fails…"
-
-"If it fails, we're back where we started," Gond said, trying to sound more sure than he felt. "And if it works?"
-
-Thorek's grin was all teeth and fire, a flicker of silver in his eyes. "If it works, those oathbreakers will find out what Turin's real anger feels like—a silver storm, quick and final."
+"Come on. I'll show you."
 
 ***
 
-The approach to the Hall of Guardians took them through a maze of rubble and abandoned outbuildings. The siege had reduced much of the citadel's outer structures to ruins, providing ample cover for their small party. Gond moved carefully through the debris, his divine senses alert for any sign of danger.
+They'd got as far as the door of the keep three times. The last time, Thorek had taken a swing at it himself.
 
-Beside him, Korgan Ironbeard—Thorek's chosen battlemaster—muttered prayers under his breath. The dwarven warrior carried an ancient hammer inscribed with runes that seemed to pulse with a faint, inner silver light, an occasional tiny spark escaping the etched symbols. His beard was braided with iron rings that chimed softly with each step, and his eyes held the fervor of one who had waited his entire life for this moment.
+"Called on Turin, gave it everything I had. Got a flash of silver, then I was flat on my back halfway across the courtyard with my hammer on the roof of the bloody stables. Took us till yesterday to find it."
 
-Silviana brought up the rear, her elven grace allowing her to move through the rubble without disturbing so much as a pebble. She carried her staff of white wood that seemed to glow faintly in the gathering dusk, and her lips moved in silent prayers to Alanyi.
+"The ward's still good, then," Silviana said.
 
-"There," Korgan whispered, pointing ahead.
+"Aye. Five hundred years, and the first war-priest of Turin to come here and test his handiwork damn near gets his head knocked off." Thorek unrolled a sheet of stiff hide on the table. "Recognize this?"
 
-The Hall of Guardians stood before them, a low building of black stone that seemed to absorb the fading light. Unlike the ornate architecture of the keep, this structure was purely functional—thick walls, narrow windows, and a single heavy door bound with iron. Two guards stood at the entrance, their attention focused outward toward the siege lines.
+Gond did. He'd drawn it himself, up by the graves in the valley. For some reason he'd given the fellow with the axe two left feet.
 
-"Six more inside," Gond murmured, his senses sharp. "I can hear them playing dice."
+Thorek laid it alongside a floor plan. Four recesses in the walls of a long, narrow room. A circle in the middle of the floor. Korgan Ironshield, his battlemaster, had set a piece of slate on each corner to hold the curling edges down.
 
-"Cocky fools," Korgan rumbled. "Think these stones'll keep 'em safe."
+"Hall of Guardians," Korgan said. "Here, just inside the breach, along the west side of the courtyard. Those are the doors facing the keep. There's a smaller one here, opens onto the old stable yard. And this is the stair that goes down under the courtyard to the cellars of the keep."
 
-"They're in for a rude awakening," Silviana said, a glint in her ancient eyes that spoke of elven steel.
+"Can we get in that way?"
 
-The attack was swift and quiet. Gond's blade silenced the first guard. Silviana's staff flared, and the second dropped without a sound. They dragged the bodies into the shadows and faced the door.
+"You're welcome to try," Thorek said. "The fellow who put the ward on the front door did a damn thorough job on the foundations while he was at it."
 
-"Ready?" Gond asked, his voice low.
+Gond studied the drawings. On the plan, two of the figures stood at either end of the hall. The other two faced each other across the platform. A water stain had obliterated one of them.
 
-Korgan's hammer began to glow brighter, and Silviana's staff hummed with barely contained power. Gond drew his sword, feeling Alanyi's presence stir within him.
+"Which one stood there?" Korgan asked.
 
-The door burst inward with a crash that echoed through the hall. The six guards inside scrambled for their weapons, but they were too slow. Gond moved like a whirlwind, his blade weaving patterns of silver light that cut through armor and flesh with equal ease. Korgan's hammer sang as it crushed bone and steel, while Silviana's magic turned aside sword strokes and sent men flying into the walls.
+"The fellow with the spear."
 
-The fight was brief but vicious. When the last guard fell, the hall was silent except for the sound of their breathing and the distant rumble of siege engines.
+"You're sure?"
 
-"This way," Korgan said, leading them deeper into the structure.
+"The point stuck out over the other one's head. Looked like he was about to stick it in his ear. I remember wondering why the silly bastard didn't duck."
 
-The inner chamber took Gond's breath away. Four massive figures stood in alcoves carved from the living rock, each one a masterpiece of dwarven craftsmanship and divine artistry. The Guardians were humanoid in shape but larger than any mortal man, their bodies wrought from stone and steel that seemed to shimmer with inner fire. Their faces were stern and noble, carved with an attention to detail that made them seem almost alive. Each carried a different weapon—a massive axe, a war hammer, a two-handed sword, and a spear that crackled with dormant energy.
+Silviana leaned over his shoulder. "Whoever carved that scene in Alanyi's temple had been in this room."
 
-"By the gods," Silviana breathed. "They're magnificent."
+"And heard this, I'll wager." Thorek held out his good hand for Gond's sword. He laid the blade across two fingers, tapped it with the nail of his thumb, then again a little farther down. Korgan picked up the second note in a low rumble that set a loose buckle on Gond's sword belt buzzing.
 
-"Aye," Korgan agreed, his voice thick with emotion. "The greatest work of my people, blessed by Turin himself." He moved to the center of the chamber, where a circular platform was inscribed with runes and symbols that hurt to look at directly. "This is where the ritual must be performed."
+He'd heard Thorek do it the day they'd buried Willem and Sif. That time the dwarf had gone on tapping away at the blade, cursing under his breath when he couldn't get the note he wanted.
 
-Gond approached the platform slowly, feeling the weight of centuries pressing down upon him. The air itself seemed thick with potential, as if the very stones were holding their breath in anticipation.
+This time Silviana supplied it.
 
-"What do I need to do?"
+The blade went on singing long after she'd stopped.
 
-"Stand in the center," Korgan instructed, taking his position at one of the cardinal points around the circle. "Silviana, there—at the point of mercy. I'll take the point of justice." He began to chant in the old dwarven tongue, his voice echoing off the stone walls.
+"That's the part we've been missing," Thorek said. "My people can call on Turin till we're blue in the face. We need somebody on the other side of that circle to call on Alanyi. And a man in the middle who's on speaking terms with her."
 
-Silviana added her voice to his, singing in the liquid syllables of ancient Elvish. The two melodies intertwined, creating harmonies that seemed to resonate in Gond's bones.
+"And then?"
 
-"Now," Korgan called out. "Reach for your goddess. Let her power flow through you, but don't try to control it. Let it find its own path."
+"Then the four of them get up and go into the keep."
 
-Gond closed his eyes and opened himself to Alanyi's presence. The familiar warmth bloomed in his chest, but this time it felt different—stronger, more intense. He could feel the goddess's focus upon him, her approval flowing through their connection like sunlight through crystal.
+Gond looked out through the open flap of the tent. The washing had been taken in. There were men up on the battlements now, rolling something heavy along the parapet.
 
-*Trust,* her voice whispered in his mind. *Trust in the old bonds, the ancient friendships. What was divided can be made whole.*
+"How do I stop them?"
 
-The power flowed out of him and into the platform, following the carved channels like water finding its course. But as it spread, something unexpected happened. The runes began to change, shifting from the harsh angular script of dwarven tradition to the flowing curves of elven writing, then to something else entirely—symbols that seemed to combine both traditions into something new and beautiful.
+Neither dwarf answered.
 
-"It's working," Silviana gasped. "The old bonds are remembering themselves."
+"Say I get halfway through waking the buggers up and somebody opens the gate and comes out waving a white flag. What do I do?"
 
-The chamber filled with light—not the golden radiance of Alanyi alone, but something richer and more complex. Silver and gold intertwined, justice and mercy dancing together in perfect harmony. The very air began to sing with power, and Gond felt another presence stirring—vast, ancient, and filled with righteous fury.
-
-*Sister,* Turin's voice rumbled through the chamber, speaking directly to Alanyi through their shared connection. *It has been too long.*
-
-*Too long indeed,* Alanyi replied, her voice warm with joy. *But the need is great, and our champions have proven themselves worthy.*
-
-The Guardians began to move.
-
-It started slowly—a flicker of light in stone eyes, a barely perceptible shift in posture. But as the divine power flowed into them, the changes accelerated. Eyes that had been carved from granite began to glow with inner fire, first a dull red, then blazing gold that cast dancing shadows on the walls. The weapons in their hands crackled with electricity, arcs of lightning dancing along blade edges and hammer heads.
-
-The first Guardian—the one with the massive axe—turned its head toward Gond with a motion that was both mechanical and eerily lifelike. When it spoke, its voice was like grinding stone and distant thunder.
-
-"Paladin of Alanyi. We hear the call of justice."
-
-The second Guardian, bearing the war hammer, stepped forward from its alcove with footsteps that shook the entire chamber. "The corrupt have defiled our lord's name. They have made a mockery of justice itself."
-
-"They have harmed the innocent," added the third, its two-handed sword blazing with divine fire. "They have perverted mercy into weakness and strength into cruelty."
-
-The fourth Guardian, wielding the crackling spear, fixed its burning gaze on Gond. "We understand our purpose. The guilty must face judgment."
-
-Gond felt a chill run down his spine as he looked into those blazing eyes. These were not mere constructs—they were vessels of divine wrath, animated by the combined fury of two gods who had seen their teachings twisted and corrupted.
-
-"The keep," he said, his voice barely above a whisper. "The corrupt priests are in the inner keep."
-
-The first Guardian nodded once, a gesture that somehow conveyed both acknowledgment and grim satisfaction. "We know. We have waited long for this moment."
-
-Without another word, the four Guardians began to move toward the chamber's exit. Their footsteps shook the ground, and the very stones seemed to part before them. As they passed through the doorway, Gond caught a glimpse of their true power—the walls around the entrance cracked and crumbled, unable to withstand the divine energy that radiated from their forms.
-
-"We should follow," Silviana said, but her voice carried uncertainty. "To witness—"
-
-"No," Korgan interrupted, his face pale, voice trembling. "This is not for mortal eyes. What comes next is between the gods and those who have defiled their names."
-
-From outside came the sound of screaming—not the cries of battle, but the shrieks of men who had suddenly realized they faced something far beyond their understanding. The ground shook as the Guardians moved through the citadel, and flashes of lightning illuminated the windows of the inner keep.
-
-The corrupt priests' stronghold, which had withstood weeks of siege and resisted every assault, lasted less than ten minutes against the Guardians' advance. Walls that had been blessed by Turin's own power—their stones perhaps still holding faint, dormant silver energies—crumbled before constructs that carried his direct authority, the ancient wards shattering with sharp cracks like thunder. Wards that had turned aside sorcery and steel alike shattered like glass before the combined might of justice and mercy working in perfect harmony.
-
-The screaming stopped abruptly, replaced by a silence that was somehow more terrible than any sound. Then, from the direction of the keep, came a new noise—a deep, resonant hum that seemed to come from the earth itself.
-
-"It's finished," Silviana whispered.
-
-They emerged from the Hall of Guardians to find the citadel transformed. Where the inner keep had stood, only rubble remained. The massive tower that had dominated the complex was gone, reduced to a pile of broken stone and twisted metal. And standing in the ruins, their forms beginning to fade, were the four Guardians.
-
-As Gond watched, the divine constructs turned toward him one final time. Their eyes, which had blazed with the fire of righteous judgment, were growing dim. Cracks appeared in their stone flesh, spreading like spider webs across their mighty forms.
-
-"It is done," the first Guardian's voice faded. "Justice is served. The innocent, avenged."
-
-"The blight is cleansed," the second rasped, its hammer crumbling. "The guilty have answered."
-
-"Our task is complete," the third stated, its sword dissolving to silver dust. "We go to our rest."
-
-The fourth Guardian fixed its dimming, almost human eyes on Gond. "Keep the bond. Mercy and justice."
-
-With those words, the Guardians crumbled to dust. The divine fire that had animated them flickered once and went out, leaving only four piles of stone and metal where the mighty constructs had stood.
-
-Gond sank to his knees, overwhelmed by what he had witnessed. The power that had flowed through him during the ritual had left him drained, but more than that, he felt the weight of what had just occurred. The corrupt priests were dead, their stronghold destroyed, but the cost…
-
-"They were made for this," Silviana said softly, her hand on his shoulder. "They did their duty. Now they return to the gods."
-
-"It's over," Korgan breathed, awe in his voice. "The last den of that filth… gone. Slavery dies today, right here."
-
-From the siege lines came the sound of cheering as word of the keep's destruction spread through the army. Horns blew, drums thundered, and voices rose in songs of victory and thanksgiving. The combined forces of humans, dwarves, and elves had witnessed something unprecedented—the direct intervention of the gods themselves in the affairs of mortals.
-
-"Come on," Silviana said, helping Gond up. "The others need to see you. They need to know what happened here."
-
-Gond nodded, though his legs felt unsteady. As they made their way back through the ruins of the citadel, he found himself thinking about the journey that had brought them to this moment. It had begun with betrayal and slavery, continued through rebellion and war, and now… now it was ending with something he had never expected to see.
+"Get him out of the way," Korgan said.
 
 ***
 
-In the days that followed, the ruins of the Citadel of Asham-Val became a place of pilgrimage. Priests of both Turin and Alanyi came to see where the ancient alliance had been renewed, where justice and mercy had worked together to cleanse corruption from the world.
+At first light Thorek took his shield men through the breach. By the time Gond, Korgan and Silviana got across the rubble to the stables, two ranks of dwarves had locked their shields together across the courtyard. The men on the tower had the range down pat. Every few seconds a stone came whistling down, hit the paving and went bouncing off in some new and interesting direction.
 
-The dust of the Guardians was gathered with reverence and divided among the temples of both gods, a reminder that divine power was not meant to be hoarded but shared. The Hall of Guardians itself was consecrated as a shrine to the renewed friendship between Turin and Alanyi, a place where priests of both faiths could come to remember the bonds that united them.
+One went through what was left of the stable door just as Gond took his hand off it.
 
-Most importantly, the victory at Asham-Val marked the end of organized resistance to the new order. Word spread quickly across the continent that the last stronghold of the old corruption had fallen, and with it, the final hope of those who would restore the age of slavery and oppression.
+*Lovely.*
+
+They worked their way along a row of empty stalls. At the far end, through a gap in the planking, Gond could see two men with spears standing guard at the side door of the Hall. One had his head cocked to listen to something going on inside.
+
+A rattle, a couple of sharp clicks, then a round of cursing.
+
+"Dice," Gond whispered.
+
+Korgan nodded. He held up a hand for silence.
+
+They waited through what seemed to Gond to be an unnecessarily long run of good luck on somebody's part.
+
+"Six," Korgan said at last.
+
+"You can tell that from the way they throw the dice?"
+
+"Five of 'em have asked a fellow named Len to lend 'em money."
+
+One of the sentries took a step back to peer through the door. Gond slipped around the corner of the stalls and put the point of his sword under the other man's chin.
+
+"Drop it."
+
+The spear clattered on the cobbles. His companion spun around, bringing his own spear down. The head caught in a tangle of old harness hanging from a peg. Korgan put his hammer against the man's kneecap.
+
+"Any particular reason you want to keep hold of that?" he asked.
+
+The man let go.
+
+"Tell your friends to come out," Gond said. "One at a time. Leave the weapons inside."
+
+"Len! Get your arse out here. They've got us."
+
+The dice stopped rattling.
+
+"How many of you are there?" a voice called.
+
+"Fifteen hundred," Gond said, allowing himself a bit of leeway for losses on the coast and the men he'd left behind.
+
+Something scraped along the floor on the other side of the door.
+
+"I've got the keys," the man said. "You get us all out of here alive, they're yours."
+
+"You've got a deal. You'll get a hearing like everybody else. Anybody who's got a complaint against you gets to tell his side of it."
+
+There was a bit of discussion about that.
+
+"All right," Len said finally.
+
+He came out with a ring of keys in one hand and a fistful of coppers in the other.
+
+***
+
+The door at the foot of the stairs had a little square cut in it about waist high, with a flap that lifted from the outside. Gond had seen doors like that in the slave pens at Saltmere.
+
+He lifted the flap.
+
+A boy of eight or nine put out a wooden bowl. When nothing went into it, he bent down to look through the hole.
+
+The two interlocked manacles on his forehead were still raw.
+
+Gond turned to Len. "Which key?"
+
+"The long one. Give it a bit of a lift when you turn it."
+
+He'd been halfway down the stairs before it occurred to Gond to wonder why a man guarding a roomful of statues needed so many bloody keys.
+
+The door stuck at the bottom. The boy shooed the others back, and Gond put his shoulder to it.
+
+There were eleven of them in there. One girl had a strip of dirty linen tied over her eyes. Two of the smaller children were huddled together under a bench, well out of reach of anybody standing at the door. When Len stepped into the light they scrambled back so hard the bench tipped over.
+
+Gond caught him by the front of his shirt and slammed him against the wall.
+
+"You feed 'em?"
+
+"Sometimes."
+
+"Did you do that to her eyes?"
+
+"No! Ask her!"
+
+"Get him out of here," Silviana said.
+
+For a moment Gond had a good view of a pulse jumping in the man's neck. It would have taken very little effort to put his thumb through it.
+
+"Gond."
+
+He let go.
+
+"Take the others and show Korgan every damned door you go through in the course of a day. If there's anybody on the other side, I want 'em out."
+
+"You said you'd get us through."
+
+"I remember what I said."
+
+He waited till Len had gone to ask the girl about her eyes.
+
+"Light hurts," she told him. "I put it on myself."
+
+***
+
+Korgan sent up the signal for bearers from the stable yard. Silviana sat down on the floor with her back to the overturned bench and began telling the girl about a little blind mole who'd gone looking for the moon. By the time she got to the part about the well, two grubby faces were peering over her shoulders.
+
+The other guards had opened three more rooms. One held straw, the next a pile of little shirts and breeches, the last another thirteen children. They'd been bringing them in through the Hall for the priests of the keep to come down and pick from. Nobody seemed particularly anxious to tell Gond what became of the ones they picked.
+
+"Twenty-four," he told the first of Elena's men down the stairs. "They go straight out the side door, through the stables and out the breach to Sim. Take the guards with you. Two men on each till they're outside. I promised them safe passage."
+
+The boy with the bowl tugged on his sleeve.
+
+"How about the one who bites?"
+
+"Which one's that?"
+
+"Little fellow. Bit Len on the thumb. He gets his first."
+
+"First what?"
+
+"Supper. Len brings the pot down here and sets it on the floor. He takes one bowl around the corner. Then he comes back and gives us ours."
+
+Len, his hands tied in front of him, was just going up the stairs.
+
+"Where?" Gond called after him.
+
+The man stopped. "They took him up to the keep."
+
+"When?"
+
+"Yesterday."
+
+"Then how come you fed him this morning?" the boy asked.
+
+Gond took Len by the elbow and walked him back down the steps.
+
+Around the corner the passage ended in a blank wall. A couple of iron hooks, a bucket and a long-handled shovel leaned up against it. Len put his shoulder against the planking on the left. What Gond had taken for the side of a coal bin swung inward a few inches and stuck.
+
+"There's a catch inside," Len said. "Little bastard's got hold of it again."
+
+"What's his name?"
+
+Len shrugged.
+
+"He's called Tuck," the boy said. "Here, let me."
+
+He got down on his knees and put his mouth to the opening.
+
+"Tuck? He's got his hands tied up. Come and see."
+
+***
+
+Gond stood on the edge of the platform in the Hall of Guardians, waiting for Elena to tell him she had twenty-five children on the other side of the wall.
+
+Overhead, the point of a spear stuck a good two feet out past the ear of the fellow with the sword. He'd got the two of them pretty much right. He'd been a bit off on the size. He could have lain down full length across the head of the axe with room to spare.
+
+The great bronze doors stood open. Through them he could see Thorek working his way along the back of the shield wall. A dwarf just to his right went down. The men on either side closed up over him.
+
+"How much longer?" Korgan asked.
+
+"You heard as much as I did."
+
+Silviana had come back up from the cellars with the last litter. She'd walked the length of the passage herself, opening every door as she went. The worn stone steps at the far end led straight up into the keep. A silver sheen still hung across them.
+
+"Can they get any more children down there?" Gond asked.
+
+"Korgan's pulled the stairs down."
+
+Another crash out in the courtyard. A broken shield came spinning through the doors, a length of bloody leather dangling from one of the grips.
+
+"Twenty-four!" somebody called from the stables.
+
+"Which one's missing?"
+
+"Last litter's hung up in the breach."
+
+Gond stepped off the platform.
+
+"Where d'you think you're going?" Korgan demanded.
+
+"To give 'em a hand."
+
+"There's half a dozen men out there doing just that. You want to help, you can be here when they get that litter through."
+
+Thorek was looking straight at him now. The dwarf raised his hammer.
+
+*How many of your men, Thorek?*
+
+Gond held up one finger.
+
+Thorek lowered the hammer and turned back to his men.
+
+Then Elena herself was in the doorway, her cheek laid open clear down to her jaw.
+
+"Twenty-five. I've got all eight of your prisoners, too. Get Thorek out of there."
+
+Korgan blew three short blasts on his horn. The shield wall split down the middle and peeled back to either side of the courtyard. Four men carried the fallen dwarf between them. Thorek was the last to go.
+
+Gond could still walk out the side door. For all he knew, another month up here would see the priests of Turin eating their boots and bloody well begging to come out.
+
+A stone hit the spot where Thorek had been standing and burst into a hundred pieces.
+
+Gond stepped into the center of the circle.
+
+***
+
+Korgan took the point of justice, Silviana the point of mercy. The dwarf started low, so low that Gond could feel the sound coming up through the soles of his boots before he could hear it. Silviana waited for the second note, then came in just as she had in the tent.
+
+Gond drew his sword. He'd expected to have to strike it against something. The blade all but jumped out of his grasp as the three notes came together.
+
+*Alanyi?*
+
+Warmth stirred beneath his ribs. For an instant he was back in the little ruined temple, his palm flat against the altar. He could smell the damp earth and the leaves rotting on the floor.
+
+Then somebody spoke, so close to his ear he turned his head.
+
+*Sister. It has been too long.*
+
+*Too long indeed.*
+
+He'd never heard Alanyi laugh before.
+
+The Guardian with the axe took a step. The stone threshold split right down the middle.
+
+"Out!" Korgan bellowed.
+
+The hammer came next, then the two-handed sword. As the spear bearer ducked under the lintel, the point of his spear tore a furrow the length of the ceiling. Gond half ran, half slid down the tilting floor to the side door. Korgan caught him by the belt and hauled him through.
+
+Out in the courtyard a little door had opened in the side of the keep. A guard came pelting out, saw what was coming and flung his sword away. He slipped on the paving, got up, changed direction and ran straight across the path of the axe bearer.
+
+"Wait!" Gond yelled.
+
+The Guardian's foot came down. The guard disappeared.
+
+Then he was up again on the far side, scrambling over the broken stones toward the breach. He'd left one of his boots behind.
+
+All along the base of the keep, silver light sprang up. Gond braced himself for the flash that had knocked Thorek halfway across the courtyard.
+
+The axe bearer walked right through it.
+
+By the time Gond reached the breach, all four were inside.
+
+***
+
+Sim had set up his aid station in a shallow gully beyond the outer wall. Gond got down there just as the top of the tower gave a peculiar little twist, as if somebody were trying to unscrew it.
+
+"Down!" he shouted.
+
+He threw himself across the nearest two children. For a moment he could hear a high, thin screaming from somewhere up in the keep. Then the tower came down on itself and he couldn't hear a damn thing.
+
+Something small and sharp sank into the fleshy part of his arm.
+
+"Ow! Cut that out, you little bugger."
+
+He rolled off. Tuck lay glaring up at him, spitting out bits of wool.
+
+"Fair enough," Gond said.
+
+The dust rolled over them. It got in his eyes, up his nose, between his teeth. He pulled his cloak up over the two children and waited for the worst of it to pass.
+
+When he could see the breach again, there was a figure standing in it, leaning on a spear. Behind it, through the drifting dust, the last of the great stone figures were breaking up. An arm came off at the shoulder. A hammer struck the ground and fell to pieces.
+
+The spear bearer turned his head toward Gond. The light in his eyes was going out.
+
+"Keep the bond. Mercy and justice."
+
+The shaft of the spear slid through his fingers.
+
+Somewhere close by, a man was trying to draw a breath and making a hell of a mess of it. Gond crawled over to him. One bare foot, the other still in a good leather boot. A sliver of stone had gone in just below his collarbone.
+
+"Easy, mate. Let me have a look at that."
+
+The man caught hold of his sleeve. "I told 'em to come out. They were right behind me."
+
+"How many?"
+
+"I don't know. When I got to the door I just ran."
+
+Gond looked up at the gap in the wall where the tower had been. He'd shouted for the Guardian to wait. He couldn't for the life of him say if the bloody thing had even heard him.
+
+"Can you get that out?" the guard asked.
+
+"Aye. It's going to hurt like hell."
+
+"Go ahead."
+
+Gond called to Sim for a pair of forceps. Behind him, Elena was going down the line of blankets with a scrap of paper, calling out names. Every so often she had to stop and cough the dust out of her throat.
+
+"Tuck?"
+
+The little fellow stuck his head out from under Gond's cloak.
+
+"Here."

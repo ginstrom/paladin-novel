@@ -1,123 +1,211 @@
 # Chapter 10: Hunters and Hunted
 
-The next morning dawned hot and sultry. The cicadas were already producing their summer cacophony by the time Gond's party had cleared the valley.
+The twelve of them were well clear of the valley before sunup. By the time the sun came over the ridge, the cicadas were kicking up enough of a racket to drown out even Korven's opinion of the horse in front of him.
 
-The horses' hooves made soft sounds on the damp earth, as they whickered gently. Behind him, the volunteers moved with the quiet discipline he'd drilled into them—Pell, Korven, Lira, and nine others whose families depended on this mission's success.
+"Change places with me, if you like," Pell offered. He was leading the first of the four packhorses.
 
-The Thornfield farmstead lay a day's march south through increasingly dangerous territory. Every step took them closer to the smoke columns they'd seen on the horizon, closer to the systematic destruction that crept northward like a plague.
+"What's wrong with the one you've got?"
 
-They reached the hills above the farmstead, and began looking for a place to hide and wait for nightfall.
+"Nothing at this end."
 
-Gond's shoulders tensed without warning, as if invisible hands had gripped them. The hair on his arms stood on end. He raised his hand, bringing the column to a halt. Something had changed in the air around them—a subtle shift that made his skin prickle with warning. He dismounted, checking the trail.
+Korven stayed where he was.
 
-"What is it?" Pell whispered, sliding from his saddle to join him.
+It was hot, sticky going. They'd left the stream an hour after daybreak to cut across country, and the next water they could count on was the well at Thornfield. By late afternoon Gond was down to the last swallow in his waterskin. He'd just tipped it up to get at it when the cicadas stopped.
 
-"Riders," Gond breathed, barely a whisper. "East. Half a dozen, comin' fast."
+Before he'd even got the skin away from his mouth the hair on his arms stood on end.
 
-The volunteers exchanged worried glances. They were still an hour from the farmstead, exposed on open ground with nowhere to hide except a thin line of scrub oak fifty yards to their left.
+He held up his hand.
 
-"Slavers?" Korven asked, his hand moving instinctively to his sword hilt.
+"What is it?" Pell whispered.
 
-Gond closed his eyes, extending his senses in ways he still didn't fully understand. In his mind's eye he saw the riders as shadowy figures, emanating menace. His senses screamed danger.
+"Somebody coming."
 
-"Yes." He opened his eyes, his decision made. "Into the trees. Now. Lead the horses."
+"Where?"
 
-The volunteers moved with practiced efficiency, leading their mounts into the scrub oak and tying them deep in the shadows. Gond positioned his people in a rough line along the natural rise of the ridge, each hidden behind trunk or boulder. The terrain favored them here—the slavers would have to ride uphill through loose shale that would slow their horses and announce their approach. Weapons ready but orders clear—no one moved unless he gave the signal.
+Damned if he knew. Off to the left a thin line of scrub oak ran up to the crest of the hill. To the right, open ground all the way down to the road.
 
-The sound of hoofbeats grew louder, accompanied by the jingle of mail and the creak of leather. Gond peered through the branches, counting the approaching riders. Six men in the colors of the Coastal Slavers Guild, their equipment professional and well-maintained. These weren't the desperate bandits who sometimes raided isolated farms—these were soldiers.
+Lira was already halfway up the slope. She dropped out of sight, then her head popped up again and she beckoned to them.
 
-"Thornfield's picked clean, I tell ya," one of the riders shouted over the wind. "Nothin' but bones and ash there."
+There was a dip behind the rise just deep enough to hide a horse, provided somebody held its fool head down. Pell obliged. The others crawled in among the scrub oak, where the flies, having had the whole afternoon to work up an appetite, made straight for Gond's eyes.
 
-"And you know this how, exactly?" an older, gravelly voice called back.
+He'd been lying there long enough for his left arm to go to sleep when he heard the first jingle of harness.
 
-"Other farmstead told us! Place's been empty for months." The younger man's tone turned whiny. "C'mon, if we don't get back to camp by dark, we'll miss all the fun with those new farm-brats. That redhead..." He trailed off with a lewd chuckle.
+"Six," Lira breathed in his ear. "See those straps hanging loose? They've been leading other horses."
 
-"Fine, fine," the older voice grumbled. "But if you're wrong, it's our hides the Captain will be tanning, not just yours."
+Six men in the colors of the Coastal Slavers Guild, riding two abreast. Good mail, good horses, crossbows ready to hand. At the fork below the rise the first man reined in to let his horse crop the grass. The others pulled up behind him.
 
-The chatter became indistinct as the party turned around and headed back.
+"When are those bloody wagons due?" one of them asked.
 
-Gond's blood turned to ice. They were talking about systematically raiding farms, taking the farmers captive. It would only be a matter of time before they checked his valley.
+"Tomorrow. Day after. Depends on how long it takes 'em to get across the ford."
 
-The slavers continued past, their voices fading as they rode north toward destinations that made Gond's stomach clench with dread. He waited until the sound of hooves disappeared entirely before signaling his people to emerge from hiding.
+"And who's going to sit up all night watching that lot in the barn till they get here? I've done it twice running."
 
-"Did you hear that?" Lira whispered, her face pale.
+"You want to take it up with the captain, be my guest."
 
-"Every word." Gond's jaw was set in grim lines. "Which means we need to move fast. Get what we can from Thornfield and get back to warn the others."
+The speaker leaned over to tighten his girth. Gond got a good look at the strips of hide looped through a ring on his saddle. A horse on the end of each one and a rope around the neck of the man walking beside it. He'd seen a fair number of strings like that on the coast road.
 
-They retrieved their horses and continued south, but the mood had changed. What had been a dangerous supply run was now a race against time. Every minute they spent away from the valley was another minute their families remained unaware of the approaching threat.
+"How many more?"
 
-The Thornfield farmstead appeared through the evening mist like a ghost of better times. The main house stood intact but empty, its windows dark and door hanging open. Outbuildings clustered around it—barn, smokehouse, root cellar, grain storage. Exactly what they needed, if the slavers had left anything behind.
+"One farm. Place with the red roof up past the mill. Saw a woman out feeding the chickens when we came by this morning."
 
-"Spread out," Gond ordered quietly. "Check every building, but stay alert. If I give the signal, drop everything and run for the horses."
+"Let's get on with it then."
 
-The volunteers dispersed with purpose. Pell and Korven headed for the grain storage, while Lira led a team to the smokehouse. Gond made his way to the root cellar, hoping the slavers had overlooked the underground stores.
+They took the road to the mill. Gond waited for the sound of hoofbeats to die away.
 
-The heavy wooden door creaked as he lifted it, revealing stone steps descending into darkness. The air that rose from below was cool and dry—perfect for preservation. He descended carefully, his eyes adjusting to the gloom.
+"How far?" he asked.
 
-Barrels lined the walls, filled with salted pork, dried beans, preserved vegetables. Sacks of grain sat stacked in neat rows. The family had prepared well for winter, and the slavers had apparently been more interested in people than provisions.
+"Hour there, hour back," Lira said. "If the woman saw 'em, they'll spend the rest of the day looking for her."
 
-"Gond!" Pell's voice carried from the grain storage. "You need to see this."
+*And if she didn't?*
 
-He climbed from the cellar to find Pell standing beside the storage building, his expression a mixture of amazement and concern.
-
-"They left *everything*," Pell breathed, gesturing to the interior. "Wheat, barley, oats—Gods, Gond, there's enough here to feed us for months! But why? Slavers worth their salt strip a place bare."
-
-Gond grunted, kicking a stray sack. "You heard 'em. Lazy, sloppy. Raiders turned slavers, more than likely."
-
-"Load everything we can carry," he ordered. "Fill every sack, every barrel we brought. But just in case they come back, don't make it too obvious that we've been here. Keep the remaining supplies in neat stacks and leave no obvious signs."
-
-For the next two hours, the volunteers worked with desperate efficiency. They loaded grain sacks onto pack horses, filled water barrels with preserved meat, stuffed their saddlebags with dried vegetables and medicinal herbs from the farmhouse garden. Every pound they could carry was another day their community could survive.
-
-As they prepared to depart, Gond took one last look at the abandoned farmstead. A family had lived here, worked this land, built their dreams in these buildings. Now it stood empty, another casualty in a war most people didn't even know was being fought.
-
-"Ready?" Pell asked, checking the straps on his heavily loaded pack horse.
-
-Gond nodded, swinging into his saddle. "Let's go home."
-
-They traveled a safe distance from the farmstead and then dozed, waiting for dawn. The return journey felt longer despite their urgency. The horses moved slowly under their heavy loads, and every sound made the volunteers reach for weapons. But Gond's enhanced senses detected no immediate threats—the slavers had continued north, probably to regroup before their next assault.
-
-They reached the valley as the sun touched the western peaks, their arrival greeted with cheers that quickly turned to concerned murmurs as word spread of what they'd overheard. Gond called an immediate gathering, the entire community clustering around the central fire as he shared the grim news.
-
-"Slavers," he said without preamble. "Systematically raiding and capturing all the residents in the area. We've got to assume they'll be here in no more than a few weeks."
-
-The faces looking back at him showed fear, but also determination. These people had found hope in their hidden valley, and they wouldn't surrender it without a fight.
-
-"What do we do?" Sim asked quietly.
-
-Gond looked around the circle of upturned faces—men and women who had trusted him with their lives, children who deserved a chance to grow up free. The weight of their faith settled on his shoulders like a mantle.
-
-"Our time of quiet is over," he announced, his voice flat but carrying. "Now we prepare to fight."
-
-The words hit like stones dropped into still water, ripples of unease spreading through the crowd. But these were no longer the broken, desperate fugitives who had first stumbled into their sanctuary. Weeks of good food, safety, and purpose had transformed them into something resembling a community.
-
-Korven, the surly man who had once challenged Lira over food, stepped forward. His tone held none of its former hostility. "What do you need us to do?"
-
-Gond's mind was already mapping their defensive strategy, seeing the flow of battle before it began. "Pell, take a team and set snares along the main approaches. Nothing lethal—we want to slow them down, not announce our presence with screams."
-
-He turned to Sim. "Organize the non-combatants. Evacuation routes, supply caches, places to hide the children."
-
-The priest nodded, already moving toward the families with young ones.
-
-"The rest of you," Gond continued, his voice carrying to every corner of the gathering, "we're going to turn this valley into a fortress. Every advantage we can create, every trap we can set, every defensive position we can fortify—we use them all."
-
-The refugees dispersed with purpose, but Gond caught the overconfident glances some of the newcomers exchanged. They believed their remote valley made them untouchable. His instincts, sharper than ever, screamed otherwise.
+"Come on."
 
 ***
 
-Two weeks later, Gond crouched at the ridge's edge, scanning the horizon for the expected raiders. He turned to Pell and Sim. "They're coming soon."
+From the top of the lane they could see straight in through the wide double doors of the granary.
 
-Pell frowned. "How can you be so certain?"
+"They left *everything*," Pell said.
 
-Gond couldn't explain the certainty that gripped him, the way his skin seemed to prickle with awareness of distant threats. The sensation was like standing in an open field before a lightning strike—every nerve screaming of imminent danger.
+"Something the matter with that?"
 
-"Call it intuition."
+"When's the last time you saw a slaver leave anything behind he could get a copper for?"
 
-"Your intuition's been remarkably accurate lately," Sim noted, joining their conversation. "Almost as if you're receiving guidance from a higher source."
+A couple of hens were scratching around in the dirt in front of the house. The well bucket stood on the coping, full to the brim. Of the people who'd lived here there wasn't a sign.
 
-"Don't you start with that gods-talk now, Sim," Gond grumbled, though there was no real bite to it. He was, slowly, starting to admit to himself that *something* was different, even if he'd rather face a dozen slavers than put a name to it.
+"Keep an eye on the road," Gond told him. "If you see so much as a chicken coming this way from the mill, give us a whistle."
 
-A flicker of movement on the opposite ridge. "They're here!" His voice carried clearly through the morning air, but now it was a signal to his hidden watchers, not a call to battle. "About fifteen of them, approaching on foot! Positions!"
+There were twenty sacks of barley stacked just inside the loading door, five to a row. Four lots of five fresh cuts in the doorjamb. On the other side of the door, twelve sacks of wheat and twelve more cuts.
 
-The refugees scattered in controlled chaos—some sprinting toward hidden weapon caches, others grabbing children and herding them toward the concealed cave entrances. Mothers clutched infants while older children helped carry supplies. Men stumbled over tent ropes in their haste to reach defensive positions, while women stuffed precious belongings into hastily packed bundles.
+Korven ran a thumb over the pale wood.
 
-"Now," Gond whispered, and melted into the forest like a ghost.
+"Would've saved us a bit of work if they'd brought it all the way up the hill."
+
+"They'll be doing that tomorrow," Gond said.
+
+The latch on the root cellar had a length of twine wound around it, the two ends pressed into a lump of wax. Even in the fading light he could make out the Guild mark.
+
+Gond hooked a finger under the twine. Tomorrow or the day after, somebody was going to come here with a wagon, count those sacks, take one look at the broken seal and start asking who the hell was left in these parts to steal his provisions.
+
+It'd be a damn good question.
+
+He snapped the twine.
+
+Cool, dry air rose out of the cellar as he heaved the door up. Barrels of salt pork, beans in sacks on a shelf high enough to keep the rats out, crocks of pickled vegetables. Somebody'd put up enough food here to see a good-sized family through the winter.
+
+"How much pork can we take?" Korven asked.
+
+"As much as you can get in those sacks. Leave the barrels."
+
+Korven went down the steps two at a time.
+
+By the end of the first hour they'd loaded three of the horses and were just settling a sack of beans on the fourth when there was a sharp crack. One side of the carrying frame gave way. The sack caught on a splinter, split from top to bottom and spilled half its contents into the dirt.
+
+"That's it," Lira said. "Time to go."
+
+"Give me a few minutes," Korven said. "There's a bit of iron on that door I can bend around the break."
+
+"Can you bend it while you're walking?"
+
+He looked down the road toward the mill. "No."
+
+"Then let's go."
+
+They divided the beans they could salvage among the sound frames. Korven slung a sack over his shoulder, took two steps, then turned and looked back into the granary.
+
+Gond knew exactly how he felt. He'd have given a month's pay for another dozen horses.
+
+"Here," Pell said, taking the sack from the smith and laying it across the fourth horse's bare back. "You get on the other side and hang on to that end."
+
+They got as far as the stream before it was too dark to see where they were putting their feet. Gond took first watch. He spent most of it listening for horses, and the rest trying to remember if the woman with the chickens had been on the near or the far side of the mill.
+
+***
+
+"Have a look at this."
+
+Pell stood on the far bank of the stream, looking down at a hoofprint in the soft mud. The last horse up had slipped and dug in almost to the fetlock. You could count the nails in the shoe.
+
+Gond looked back downstream. They'd spent the better part of the morning wading through water, picking their way over slick rocks, getting themselves and the horses soaked, all for the pleasure of leaving that bloody great signpost for anybody who came looking.
+
+"Can we cover it up?"
+
+"Sure." Pell pointed uphill to where the bank gave way to a stretch of damp ground covered in ferns. "What do you want to do about the next fifty yards?"
+
+Lira squinted up at the sun. "If we get going now we can just about make it home by dark."
+
+"Any sign of pursuit?"
+
+"Nothing. Want me to go back and have another look?"
+
+"No. Let's get the food home."
+
+Korven, halfway up the bank, stooped to straighten a fern. It hung limply from its broken stalk. He let it go.
+
+They reached the valley just as the sun dipped behind the western peaks.
+
+Lira and Marta weighed the sacks while Pell saw to the horses. Four horses and twelve people, two days on the road, a carrying frame to mend and a good pair of boots ruined. Gond waited for the verdict.
+
+"Eleven days," Lira said.
+
+"Eleven?"
+
+"On top of what we had left. More if we can get some meat into the pot. I'll take a party out hunting tomorrow. We'll have to start foraging on the far side of the lake by the end of the week."
+
+Gond glanced toward the children's shelter. They were already lining up with their bowls. He could smell pork cooking.
+
+"I'm going to need some help on the trail," he said. "If they pick up our tracks at the stream—"
+
+"They'll pick 'em up," Korven said. "What do you need us to do?"
+
+***
+
+Two days later Lira came back from a morning's hunting with a brace of rabbits and word from the lookout on the south ridge. The wagons had reached Thornfield. Four of them, with an escort.
+
+Pell went to work on the main track. A loop of cord here, a springy sapling bent double there. Just enough to trip a man and keep him occupied for the few seconds it took the fellow behind him to fall over him.
+
+Korven made the pegs. When he ran out of iron he sharpened stakes for the gap in the rocks where the track entered the valley. At the end of the day he'd take his hammer up there and go over the ground with Gond.
+
+"If it was me," he said one evening, "I'd come up the other side of that gully."
+
+"So would I. That's where Lira'll be."
+
+"And if they keep going around the hill?"
+
+"Go have a look."
+
+He came back an hour later, bleeding from a dozen scratches, with a rip in the seat of his breeches.
+
+"Still think it's worth going that way?" Gond asked.
+
+"Depends on how badly I wanted in."
+
+At the shelter, old Henrik was having trouble getting the children out.
+
+They'd done fine the first time, all of them following Alia up the path to the caves in single file. Then Henrik had tried it with the little ones asleep and their mothers carrying them, and two women had got wedged in the narrow space between the back of the shelter and the rock face. By the time they'd sorted themselves out, half the children had gone back for the things they'd left behind.
+
+"I'll stand here," Henrik said, planting the butt of his spear in the dirt at the narrowest point. "Can't get more than one man at a time at me. You keep the little buggers moving, Alia. Anybody forgets his doll, I'll fetch it myself."
+
+"Promise?" a small voice piped up.
+
+Henrik looked down. "Aye, lass. Soldier's honor."
+
+He took the first watch there himself.
+
+***
+
+A fortnight to the day after they'd got back from Thornfield, Lira shook Gond awake well before dawn.
+
+"Two men down at the stream yesterday evening. One of 'em got off his horse and walked right up the bank. I followed him till he turned around and went back to fetch his friends."
+
+"How many friends?"
+
+"Enough. Get your boots on."
+
+By the time it was light enough to see, fifteen men had left their mounts below the ridge and started up the trail on foot. One stopped to tighten a strap on his shield. Another turned and said something to the man behind him. Even from where he lay, Gond could see the glint of gold on the captain's sword belt.
+
+These boys were a damn sight better equipped than the six who'd gone off after the woman with the chickens.
+
+Beside him Pell eased his knife out of its sheath. Korven crouched in the gap, his hammer across his knees.
+
+Gond waited for the little tug at the back of his neck that would tell him which way they'd come. There it was. Straight up the track. He could have picked out the very rock the first man would set his foot on.
+
+The fellow lifted his boot and stepped neatly over Pell's snare.

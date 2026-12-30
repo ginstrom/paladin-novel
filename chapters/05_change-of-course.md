@@ -1,18 +1,16 @@
 # Chapter 5 – A Change of Course
 
-Afternoon fog coiled around Blackwater's northern gate like ghostly fingers as Gond observed from a few hundred yards out. Reaching down, he grabbed a handful of mud and smeared it across his forehead, then nudged his horse forward. 
+The morning fog was lifting by the time Gond reached Blackwater. He dismounted just short of the northern gate, scooped up a handful of mud and smeared it across his forehead. He gave the horse a pat on the neck with what was left. Might as well look as though they'd been in it together.
 
-Gond's breath fogged in the chill air. He tugged his hood lower, concealing the brand that marked him as escaped property. The city's walls loomed ahead, black silhouettes against the pale sky. His pulse hammered against his throat.
+Three guards stood by the portcullis. The oldest put the shaft of his halberd across Gond's path.
 
-Three guards clustered by the portcullis, halberds gleaming in the lantern light. Their eyes sharpened as Gond approached. The oldest stepped forward, scarred face hard as granite.
-
-"Hold there." The guard's voice carried the authority of a man who'd killed for less. "Name and business?"
+"Name and business?"
 
 "Rosan Vale," Gond lied smoothly, adopting the weary slouch of a man beaten down by travel. "Horse trader from Cliffmere. Storm few nights back scattered my stock—only managed to recover this one. Not even a saddle." He patted the cart-horse's neck.
 
 The second guard circled slowly, eyes taking in every detail. "One horse doesn't make much of a trade. Papers?"
 
-Gond's stomach clenched. "Lost in the storm, along with everything else." He slid three silver coins into the guard's palm—more than the usual gate fee. "It's what the storm left me."
+Gond's stomach clenched. "Lost in the storm, along with everything else." He reached past him and slid Maera's coins into the palm of the man inside the gate. "It's what the storm left me."
 
 The coins vanished, but suspicion remained etched in weathered faces. The third guard stepped closer examining Gond's face. He caught the mud smeared across his forehead before he could turn away.
 
@@ -22,37 +20,35 @@ The coins vanished, but suspicion remained etched in weathered faces. The third 
 
 The guards exchanged glances. The oldest nodded slowly. "Aye. Happens to the best of us." But his eyes never left Gond's face. "Welcome to Blackwater, trader. Mind the curfew—sunset to sunrise, no one moves without papers."
 
-Gond's spine went rigid as he passed beneath the iron gate. Every step expected the shout of alarm that never came. Yet.
+He left the bay at the public hitching rail and bought salt and dried meat from a fellow who made him pay extra for the sack. He was still debating whether to go back and make the bastard throw in a bit of string when he saw what the groom across the square was doing.
 
-Inside Blackwater's walls, the city stirred to life. Hawkers called their wares. Cart wheels rumbled over cobblestones. The air filled with the scents of bread and horse dung. But Gond felt eyes everywhere—whispers trailing him like smoke, curious glances that lingered too long.
+A length of red cord hung from the signboard of the inn. The boy made a loop, passed the end through twice and pulled it tight. He left a short end sticking up like a dog's cock.
 
-At the market square, his worst fears materialized. A wanted poster fluttered against a wooden post. The sketch was crude but unmistakable—his face, his brand, clear as daylight. **WANTED ALIVE – 500 ROYALS**. More than double the standard bounty for escaped slaves.
+Gond could never get the damned thing to stand up. Kael could tie it with one hand. It meant the captain had finally got some money out of whoever had hired them. Be there at last bell or take your chances on what was left in the morning.
 
-A merchant glanced from the poster to Gond's face. The man's eyes widened, his pupils dilating as he took a sharp breath. His mouth opened to shout.
+He was grinning when he saw his own face on the post.
+
+*GOND. FIVE HUNDRED ROYALS. ALIVE.*
+
+Twice the going rate. For that kind of money you'd think they could have hired somebody who could draw.
+
+"They got the nose right," said the merchant beside him. He glanced from the sketch to Gond's broken nose. His mouth opened.
 
 Gond stepped close, hand resting on his blade. "Might want to rethink that." His voice carried the promise of violence. "Bad for business."
 
-The merchant's mouth snapped shut. He nodded frantically and hurried away. But Gond caught him whispering to another trader, pointing in his direction.
+The merchant's mouth snapped shut. He nodded.
 
-More heads turned. Whispers spread like ripples in a pond. A city guard pushed through the crowd, hand on his sword. Gond melted into an alley, heart pounding.
+Gond had gone all of ten paces when the shouting started.
 
-The narrow passage reeked of garbage and piss. He pressed against the wall, listening to boots on cobblestones. The guard's voice carried clearly: "…spitting image… five hundred royals… search every inn and stable…"
+"That one! The bay with the white stocking!"
 
-Gond cursed under his breath. The city was a trap, and it was closing fast. He needed to reach his horse and get out. But as he peered around the corner, his blood turned to ice.
+Two guards ran for the rail. The third came straight for him.
 
-Four guards surrounded his horse. One held the horse's reins while another examined the bags strapped crudely on its back. A third guard waved the wanted poster, comparing it to something in his hand.
+*Long bloody walk home.*
 
-"He's here somewhere," said a guard. "Spread out. Check every building."
+He slung the sack over his shoulder and ducked into the alley beside the baker's. Wrong alley. A brick wall closed off the far end. He squeezed in behind a load of firewood just as the guard came round the corner. The man's halberd snagged the sack and for an unpleasant moment Gond thought he was going to have to kill him over half a pound of salt.
 
-Gond backed deeper into the alley. His horse was lost. There was no way to recover it. His jaw clenched. The animal had carried him faithfully, and now he'd led them both into a trap.
-
-The alley opened onto a side street. Gond pulled his hood lower and joined the flow of morning traffic. But everywhere he looked, guards questioned merchants, checked faces against the poster. The net was tightening.
-
-A shout erupted behind him. "There! By the baker's stall!"
-
-Gond didn't look back. He pushed through the crowd, ignoring angry curses. Boots pounded after him.
-
-He ducked into another alley, then another. The maze of Blackwater's back streets offered temporary refuge, but he was trapped. The guards knew the city better than he did. They'd corner him eventually.
+The cloth gave. The guard swore, freed the point and hurried back toward the market.
 
 A wooden door stood ajar. Gond slipped inside, finding himself in a cooper's workshop. Barrels lined the walls. Wood shavings covered the floor. The craftsman looked up in surprise.
 
@@ -64,13 +60,19 @@ The cooper's eyes narrowed. Then he glanced at the window, where guards ran past
 
 Gond nodded.
 
-The man studied him for a long moment. Then he pointed to a large barrel in the corner. "That one's empty. But if they search here…" He wiped his hands on his leather apron. "Name's Aldric, by the way. Figure if I'm risking my neck, we ought to know each other."
+"In there. Name's Hobb, by the way. Figure if I'm risking my neck, we ought to know each other."
 
-"I know the risk." Gond moved to the corner. "I'm Gond. Thank you, Aldric."
+"Gond."
 
-The barrel reeked of old wine, but it concealed him completely. Through the wooden slats, he heard guards searching nearby buildings. Doors slammed. Now there was pounding on Aldric's door. Voices shouted questions. The cooper answered calmly, claiming he'd seen nothing.
+"I know. Half the bloody town's out there yelling it."
 
-Hours crawled by. Gond's legs cramped in the confined space. His back ached. But he forced himself to remain still, breathing shallowly. Outside, the search continued. Guards passed the workshop three times, but none entered.
+The barrel stank of sour wine. Every time Gond took a breath something creaked. There was a tap beside his ear, followed by two more as Hobb worked his way round the loose hoop with a mallet. Gond tried another breath. Nothing.
+
+"How long you been at that?" a voice demanded from the doorway.
+
+"Going on forty years."
+
+Gond spent the afternoon in the barrel.
 
 As afternoon shadows lengthened, the activity gradually died down. The cooper tapped the barrel softly. "They've moved to the eastern quarter. But they've got men watching the gates."
 
@@ -82,13 +84,43 @@ Gond climbed out, muscles protesting. "The walls?"
 
 The cooper pushed aside his bangs, revealing a faded brand. "Twenty years ago, that was me in the barrel."
 
-Darkness fell like a shroud over Blackwater. Gond waited until the temple bells chimed midnight, then slipped from the workshop. The streets lay empty except for patrol guards with torches. He avoided their routes, keeping to shadows.
+"Mind doing me a favor?" Hobb asked.
 
-The old temple district squatted against the city's western wall. Crumbling buildings leaned against each other like drunken beggars. Weeds pushed through broken cobblestones. The air smelled of decay and abandonment.
+Gond looked at the barrel. "Depends."
 
-Gond found the ruined temple the cooper had described. Above the half-fallen archway he could barely make out the intertwined circles of Alanyi. Ancient stones showed gaps where mortar had crumbled away. Handholds, if he was careful. And desperate.
+"Got three families down by the docks waiting on a boat. Maera needs to know who to send for. Ordinarily the lad who takes the empties out on the fish cart sees to it. Chalk a cross under the bung and she'll know to look inside. With this bloody curfew he can't get down to the docks and back before they shut the gates."
 
-He tested the first stone. It held his weight. The second shifted slightly but didn't fall. Inch by inch, he climbed. His fingers found cracks in the mortar. His boots scraped against stone. Every sound seemed loud as thunder in the night silence.
+"I can tell her."
+
+"Nella Ward."
+
+"Nella Ward," Gond repeated.
+
+"Tam Reed. Bess Crow."
+
+He got Crow wrong the first time. Hobb made him start over. By the time the old man had sewn up the sack and lashed it and the scabbard flat against Gond's back, he could have recited all three names in his sleep.
+
+At midnight he stood in the shadow of the cooperage watching the watch change. Across the market the old temple district backed right up against the wall. All he had to do was cross the street, go round the corner of the inn and cut through the derelict temple of Alanyi before the relief came down the steps.
+
+He was level with the open shutter when he heard the toast.
+
+"To the poor bastards who hired us. May they live long enough to pay us!"
+
+Somebody inside complained that he'd drunk to that twice already.
+
+"Well, they still owe me money, don't they?"
+
+Borin. Within arm's reach if he'd cared to put his hand through the shutter. And Kael would be at the table with the money spread out in front of him, licking his thumb each time he counted off ten.
+
+Gond put a hand on the latch. Across the square a man came out of the guardhouse buckling on his sword belt.
+
+*Nella Ward.*
+
+He took his hand off the latch.
+
+By the time he reached the ruined temple he'd worked up a fair head of steam. He went through the gap behind the altar and damn near broke his nose again on the city wall.
+
+"Tam Reed," he muttered, testing the first stone. It held. "Bess Crow."
 
 Halfway up, a stone shifted under his foot. Pebbles rattled down the wall. He froze, listening. Footsteps approached—a guard making his rounds. Torchlight flickered below.
 
@@ -98,8 +130,8 @@ The guard moved on, muttering.
 
 The footsteps faded. Gond remained motionless, muscles screaming, until silence returned. A bead of sweat dripped down his nose, falling on the stones twenty feet below. He forced himself to continue climbing. His arms trembled with strain. His fingers cramped. But the wall's top drew closer with each desperate handhold.
 
- A few feet from the top, Blackwater's bells began to toll. The deep bronze notes rolled across the city like thunder. Alarm bells. The search had been expanded to cover the entire city.
+He was a few feet from the top when the alarm bell rang.
 
-Below, torchlight flickered back toward the wall. The guard's voice carried clearly in the night air: "Search every shadow! He's here somewhere!"
+"Gond!" somebody bellowed below him. "It's Gond!"
 
 The torch began moving back along the wall's base, growing brighter with each step.
