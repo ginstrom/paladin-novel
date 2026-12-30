@@ -50,7 +50,7 @@ Jord leaned across Gond. "What about us?"
 
 "She's always listening."
 
-"Trust the goddess, but swim like your life depends on it," Pell added with dark humor.
+"Trust the goddess," Pell said. "But once you're off this ship you'd better trust your swimming more."
 
 ***
 
@@ -64,7 +64,7 @@ Pell nudged him with his toe.
 
 Rusk's heel scraped on the deck. He leaned far into the hold, waving a strip of salted pork just beyond Gond's reach. "Hungry, are we? Maybe if you bark like a proper dog—"
 
-Jord shifted. Gond caught a fistful of the guard's tunic and hauled him in. Rusk's head struck the edge of the hatch on the way down. The pork landed in Gond's lap.
+Jord shifted. With a lunge, Gond caught a fistful of the guard's tunic and hauled him in. Rusk's head struck the edge of the hatch on the way down. The pork landed in Gond's lap.
 
 Pell got a knee on the guard's neck and worked the dagger out of his belt. Then he had the keys. The first one he tried opened the link between him and Sim. He held out the ring to Gond.
 
@@ -130,13 +130,13 @@ He spat out a mouthful of seawater. Nobody said a word.
 
 ***
 
-By the time the sky started to lighten they'd walked the length of the beach twice. Sim was still looking out to sea.
+By the time the sky started to lighten, Gond and the others had dragged themselves out of the surf and into the dubious shelter of a stand of scrub. Sim was still looking out to sea.
 
 "Any others make it?" asked Gond.
 
 Sim shook his head.
 
-Pell sat down on a flat rock and pulled off his boot. He pried up a little flap of leather in the heel and worked out a short file.
+Pell found a flat rock down by the water's edge. He sat down and pulled off his boot. He pried up a little flap of leather in the heel and worked out a short file.
 
 "Had a perfectly good dagger till I got into the surf," he said. "Now I've got to do everything with this."
 

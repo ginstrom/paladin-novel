@@ -26,7 +26,7 @@ The hold stretched before him in the dim light. A collection of hunched shapes c
 
 The big man had the shoulders of a dock worker and fists to match. He was trying to work a finger under his cuff. Gond could have told him he was wasting his time.
 
-Across from them a woman with a farmer's hands had a man's head in her lap. The man wore what had been a fine silk shirt. Flies crawled over his open eyes. Next to her a fellow with ink stains on his fingers kept trying to cough something up and swallowing it again.
+Across from them, a woman with farmer's hands cradled a man's head in her lap. The man wore what had been a fine silk shirt. Flies crawled over his open eyes. Beside her, a clerk with ink stains on his fingers bent over a wet, ragged cough.
 
 *Not much time left for that one.*
 
@@ -46,17 +46,21 @@ Kael had caught him under the arms. For a moment Gond had been damned grateful. 
 
 Gond had been pretty particular about who he worked for. He'd turned down good money from the Slavers' Guild. Even had a little speech he gave the bastards when they came around asking.
 
-Last time he'd given it he'd been coming down the steps of the temple of Kemiss. They were auctioning off a load of people from up north. A priest was dipping his fingers in a chipped blue bowl and flicking holy water over the chains.
+He'd given it to a Guild man once on the steps of the temple of Kemiss. A few steps down they were auctioning off a load of people from up north. A priest was dipping his fingers in a chipped blue bowl and flicking holy water over the chains.
 
-One of the women had caught Gond by the sleeve.
+As Gond passed the auction block, one of the women had caught him by the sleeve.
 
 "You're going down to the docks, aren't you? Will you give my name to the men on the north pier?"
 
-She'd told him her name twice. He'd had a ship to catch. He'd gotten his sleeve loose and kept going.
+She'd told him her name twice while he was getting his sleeve loose. He'd been in a hurry. He had a ship to catch.
 
-The ship had been tied up at the north pier.
+He'd walked the length of the north pier to get to it. Never said a word to anybody.
 
-Down the row a wiry fellow with the look of a mercenary was chained to a slim, unassuming man in a filthy robe. The mercenary leaned forward, catching Gond's eye across the narrow space between them. "How long was I out?" Gond murmured.
+Someone tugged at his sleeve.
+
+Gond turned. Sitting at his right elbow was a wiry fellow with the look of a mercenary. He was chained to a slim, unassuming man in a filthy robe.
+
+"How long was I out?" Gond murmured.
 
 "A couple of days. Weren't sure you were going to make it there, mate." The wiry man lifted his cuffed wrist. "Name's Pell, by the way. And my companion here is Sim." Sim sketched a nod with a wry smile, his chains rattling softly.
 
@@ -80,7 +84,7 @@ Gond had eaten it. Never even thanked the man.
 
 In the far corner, a woman's voice whispered what sounded like a lullaby—broken, barely audible, but persistent. Someone else muttered prayers in a dialect Gond didn't recognize. The words were punctuated by the soft clink of what might have been prayer beads. The soldier behind him said nothing, but his breathing had the rhythm of a man counting—perhaps tracking time, perhaps just staying sane.
 
-The clerk couldn't get to the water. Jord nudged his cup along the planks with his foot until Sim could reach it. The priest steadied the cup in both hands while the clerk drank.
+The clerk couldn't get to the water. Jord nudged his cup along the planks with his foot to Sim, who steadied the cup in both hands while the clerk drank.
 
 Gond looked up. A ring of keys hung from the belt of the guard squatting over the low hatch.
 
