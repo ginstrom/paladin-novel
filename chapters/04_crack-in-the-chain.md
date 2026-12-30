@@ -1,4 +1,4 @@
-# Chapter 4 – Crack in the Chain
+# Chapter 4: Crack in the Chain
 
 "That wagon up ahead," said Pell. "We're catching up to it. Two hours behind at the lightning-struck oak. An hour now, if that."
 
@@ -48,7 +48,7 @@ Fortunately for him, Pell knew what to do with a knife.
 
 "Keys!" Sim called.
 
-Pell felt around under the dead man's belt and tossed them over. The boy sat down hard the minute Sim got the iron off his ankle. His sister picked up the open lock and started working it back and forth.
+Pell felt around under the dead man's belt and tossed them over. The boy sat down hard the minute Sim got the iron off his left ankle. His sister picked up the open lock and started working it back and forth.
 
 Gond tried the driver's sword. A decent enough weapon. He laid it aside and drew the other one from a battered leather sheath. The blade was black clear down to the edge.
 

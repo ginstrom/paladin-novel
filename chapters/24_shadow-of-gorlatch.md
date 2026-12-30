@@ -1,81 +1,321 @@
 # Chapter 24: The Shadow of Gorlatch
 
-The army, a river of steel and prayer, flowed south. Each dawn painted the sky with hues of Alanyi's hope, yet each morning also brought a subtle chill. Two days into their march from the encampment to Saltmere's distant promise, a disquieting pattern emerged. First, a dwarven scout, then a human forager, then another scout—this one elven—failed to answer morning muster.
+"Brann Stonebeard."
 
-Sir Marcus Brightwater, his newfound zeal for Alanyi's cause still warring with ingrained Noble Knight disdain, was overheard muttering to his men about "lack of discipline" and "cowards finding their true colors." Gond, riding near the column's head with Elena and Silviana, heard him. His jaw tightened, a muscle twitching, but he kept his peace, just flicked a look at Maera. The spymaster's network was already sifting through the ranks for whispers, for any hint of unease that might explain the disappearances.
+"Missed his watch," Gond said. "Who else?"
 
-"The dwarven front reports continued success at Blackrock Pass," a messenger announced, interrupting the somber mood of the morning briefing. "Thorek's forces have pushed deeper, and the Pilgrim's Rest shrine is now a beacon for refugees. He sends word that their masons are eager to assist Sim's acolytes." Another rider, cloaked in forest green, followed. "Captain Lyralei confirms the Thornwood routes remain choked for Gorlatch's lackeys. Several more corrupted way-shrines now sing with ancient elven clarity."
+"Elara. Went out with the foragers yesterday afternoon. They say she stayed behind to dig up a patch of onions. And an elf by the name of Fenn. Last seen on the quarry track about sundown."
 
-Gond nodded, the good news a small comfort against the worry chewing at him. "Alanyi blesses them. Let's make sure we're pulling our weight just as hard."
+Sir Marcus had left a space after each name. "What do I put down? Deserted?"
 
-The road wound through increasingly desolate country, the land itself seeming to hold its breath. It was here, in a narrow defile choked with thorny scrub, that first blood was shed. A volley of black-fletched arrows hissed from the ridge lines. Slaver loyalists, desperate and cornered, judging by their ragged appearance.
+"Put down what you just told me."
 
-The column reacted with a discipline born of shared purpose. Dwarven shield-bearers formed a bulwark, their heavy armor deflecting the worst of the volley. Elven archers returned fire with deadly precision, their arrows finding marks with almost supernatural accuracy. Amidst the chaos, Sir Kaelen, one of Brightwater's knights, found himself unhorsed, his leg pinned. A hulking slaver, brandishing a cruel-looking falchion, bore down on him. Before Kaelen could bring his own sword to bear, a figure in patched leather, a former quarry slave named Joric, slammed his rough-hewn shield into the slaver's side, then drove a short spear through the man's throat. Joric offered a calloused hand to the astonished knight. Kaelen, after a moment's hesitation, grasped it, hauled to his feet by the man he might once have considered less than his equal. The knight's muttered thanks was gruff, but his eyes held a new light.
+"Three in one night, this close to Saltmere. Wouldn't be the first time."
 
-The skirmish was brief, brutal, and ultimately, a small victory. But as Sim and his acolytes tended the few wounded, Gond noted the subtle shifts. Sir Kaelen sought out Joric, sharing a waterskin. A dwarven warrior clapped an elven archer on the shoulder, a gesture of rough camaraderie.
+"Brann left his pay with the cook," a man squatting by the fire said. "Elara left hers with Brann."
 
-The true darkness, however, awaited them further down the road. As dusk fell, they made camp in a grove of petrified trees, their skeletal forms clawing at the fading light. The very air seemed to thicken, pressing against their lungs with each breath. Birds fell silent mid-song, their forms dropping from branches like stones. Even the wind died, leaving an oppressive vacuum that made ears ring and hearts pound with unnatural rhythm.
+Gond knew the man. Last time he'd seen him stripped to the waist like that he'd been working the bellows for Korven. There was a puckered scar running up his arm from the cut that had damned near killed him their first week in the valley.
 
-It struck without warning. Not with the clash of steel, but with a creeping, insidious chill that seeped into the very marrow. Illusions flickered at the edge of vision: loved ones in peril, past failures replayed with agonizing clarity, grotesque figures whispering insidious doubts. Fear, cold and cloying, wrapped around hearts and minds. Several soldiers screamed, dropping their weapons to clutch their heads, their fingernails drawing blood as they clawed at their scalps. Others fell to their knees, retching violently as terror twisted their guts into knots. A young archer began weeping uncontrollably, his bow forgotten as phantom images beckoned him toward the shadows.
+"Jorik, how far does that track go?"
 
-"Gorlatch!" Silviana hissed, her face chalky but her eyes blazing as she started a counter-chant, her voice a thin silver thread against the crushing dark.
+"Which end?"
 
-Three shapes detached themselves from the deepest gloom of the dead trees, cloaked and blurry, but stinking of pure evil. "The Master of Chains remembers those who stand in his way, paladin," one grated, like rocks grinding. "You killed his servants, interrupted his plans. Now pay the price."
+"The end the elf was on."
 
-Gond felt Alanyi's fire roar up inside him, a shield of pure heat against the mind-twisting attack. "Feel Alanyi's wrath, servants of a bad master!" he bellowed, yanking his sword free. The blade, Alanyi's gift, blazed with a pure, golden light, cutting through the oppressive gloom. 
+"Right down to the lime pits. I used to haul stone out of there. Why do you think I came along on this bloody outing?"
 
-But even as Gond cleared the area around him of darkness, the gloom seemed to thicken, its tendrils wrapping around his copanions. He saw Elena stumble, her hand frozen on her sword hilt, her eyes wide with an unseen terror. Thorek stood rooted, his mighty warhammer hanging limp. Sim was on his knees, chanting desperately, but his voice wavered.
+He pulled his shirt over his head and reached for his boots.
 
-Without thought, Gond call up his light. He pushed the divine light outwards from his sword, a golden wave of courage and clarity that broke the hold of the fear-spell on his companions. Elena gasped, her sword clearing its sheath. Thorek let out a bellow and hefted his hammer.
+"You're on watch," Marcus reminded him.
 
-The Gorlatch clerics redoubled their assault. Tendrils of shadow lashed out, and a sickly green mist, carrying the stench of decay and despair, began to drift through the camp. Gond met the shadow-tendrils with sweeps of his radiant blade, each impact sending shudders through the unholy energy. He felt only a slight tingling, but noted his companions wincing in pain and fear.
+"I know. I can show you where it starts, can't I?"
 
-He ignored it, focusing the divine power. He held his sword aloft, and beam shot up from it, exploding in brilliance and lighting the sky. The scene was bathed in a golden glow, the shadw-tendrils melting under its brilliance. The three priests growled and faltered. Gond took his opportunity and drove the blade deep into the heart of the first, who crumpled to the ground. The remaining two faltered, their illusions flickering. Elena and Thorek, bolstered by Gond's light, charged. Silviana's counter-chant grew stronger, weaving a web of protective energy.
-
-The battle was short but desperate. Gond battered the second cleric repeated with his sword until this one also slumped limply. The third, seeing its companions destroyed, attempted to flee but was caught by a perfectly aimed arrow from an elven archer who had shaken off the fear.
-
-As the last vestiges of Gorlatch's magic dissipated, a collective groan went up from the afflicted soldiers. Many were writhing, their skin clammy, the black poison coursing through them. Gond, swaying on his feet from the expenditure of power, moved among them. He laid his hands on the nearest, a young woman from the valley, her face contorted in agony. Alanyi's light flowed, and the black ichor receded from her veins. He moved to the next, and the next, the divine energy pouring from him, also lending him strength so he could continue. By the time the last victim was cleansed, Gond collapsed, the light in his blade dimming. Sim and Silviana were at his side instantly, and guided him to a pallet.
+They got as far as the bend below the camp when a horse came tearing round it with half a bridle hanging off its head.
 
 ***
 
-Three days later, battered but unbroken, the army crested the final ridge. Below them lay Saltmere, its formidable walls a scar upon the coastline, the harbor choked with slaver galleys. The air, even at this distance, seemed tainted with the city's misery.
+There were a dozen of them in the cut, shooting down into a party of Marcus's knights from behind a pile of broken stone. A pretty good place for an ambush provided nobody came along the ledge above them and started rolling rocks down on their heads.
 
-As the army started digging in, Maera's top scout, Lyra—all whipcord and fury—found Gond. "High Paladin," she bit out, her face a thundercloud. "We found 'em. The missing ones."
+Jorik showed Gond how to get up there.
 
-She led Gond, Sim, and a grim-faced Sir Marcus to a ravine half a league from Saltmere's western wall. The stench hit them first—a coppery, foul miasma that spoke of unimaginable suffering. Flies rose in black clouds from the depths, their buzzing a hellish chorus that seemed to mock the silence of the dead. Maggots writhed in pale masses across surfaces that had once been human flesh. The very stones of the ravine were stained dark with dried blood, and strange symbols carved into the rock still seemed to pulse with malevolent energy. In the ravine's depths lay a pit. And in the pit, the bodies of the lost scouts and foragers. They had been tortured, their flesh bearing the unmistakable marks of Gorlatch's ritual cruelty—precise cuts that formed blasphemous patterns, burns that spoke of heated iron applied with deliberate artistry, and worse violations that made even hardened warriors turn away in revulsion.
+By the time they'd chased off the last of the bowmen Sir Kaelen had got his foot out of the stirrup. A fat lot of good that did him with half a ton of dead horse lying on his leg.
 
-Two figures still clung to life, their breaths shallow, their eyes vacant with horrors seen. One was the dwarven scout, Borin Stonebeard, a distant cousin to Thorek. The other, the young human forager, Elara.
+"Get hold of his shoulders," Jorik said.
 
-Gond knelt, his heart a cold stone in his chest. He reached for Borin, Alanyi's light flaring in his hands. The dwarf's wounds began to close, color returning to his ash-grey skin. His breathing deepened.
+Gond took hold. Jorik slipped the butt of a lance under the saddle, kicked a lump of stone in under the shaft and sat on the other end.
 
-Then Gond turned to Elara. As he prepared to channel the healing light again, his breathing slowed to match some deeper rhythm, his shoulders settling as if an invisible weight had descended upon them. His hands, which had been trembling with urgency, grew perfectly steady. The divine presence within him shifted, not withdrawing but changing, becoming something vast and sorrowful and infinitely wise. *Ease her suffering, my son. But her path ends here.*
+"Now!"
 
-Gond froze. The command was clear, unmistakable. He looked at Elara's ravaged form, at the flicker of awareness returning to Borin's eyes. The memory of a past defiance, a past insistence on his own judgment in matters of life and death, pricked at him. This time, the weight of Alanyi's wisdom, her sorrow, was too profound to question. With tears stinging his eyes, he laid his hands on Elara. A soft, warm light enveloped her, not mending, but soothing. The pain lines on her face eased. A faint, almost peaceful sigh escaped her lips. And then, she was still.
+Kaelen came out so fast Gond went over on his arse with the knight on top of him. Jorik let the lance up easy and went down on one knee to feel along Kaelen's shin.
 
-Sim, who had witnessed the subtle shift in Gond's demeanor, placed a comforting hand on his shoulder. Sir Marcus, his face pale, simply stared, the last vestiges of his noble arrogance stripped away by the raw horror and the quiet, terrible mercy he had just witnessed.
+"Can you stand on it?"
 
-The discovery of the pit, and Elara's passing, sent a wave of transformation through the army. Hands clenched into fists until knuckles cracked white. Jaws locked tight enough to make teeth ache. Eyes hardened to chips of flint, and voices dropped to deadly whispers when they spoke at all. The siege of Saltmere began in earnest. Grimjaw's engines, now bearing names like "Alanyi's Judgment" and "Hope's Hammer," were maneuvered into position, their crews working with grim determination. Elven archers took to the high ground, their arrows a constant harassment to the city's defenders. Dwarven engineers began constructing siege towers, their hammers ringing like funeral bells for Saltmere's reign of terror. The harbor was blockaded, Grimjaw's largest catapults re-angled to deny entry or escape to any vessel.
+"Aye."
 
-Meanwhile, with Silviana's help, a chosen band of warriors planned their assault through the tunnels. Grimjaw's diversion at the gates would turn into a frontal assault once the tunnel force fought to the walls and opened the gates.
+"Good. Where'd you see the elf?"
 
-On the third day of the siege, a white banner appeared above Saltmere's main gate. A delegation of five individuals, robed and unarmed, emerged.
+"Up there." Kaelen pointed to a grove of dead trees on the saddle between two hills. "We saw him go in. When we went up after him we ran into that lot."
 
-Gond met them in the no-man's-land between the siege lines and the city walls, flanked by Sim, Silviana, Elena, and Thorek. The lead delegate, a portly man with shifty eyes, introduced himself as Guildmaster Theron.
+"Last night?" Marcus asked.
 
-"High Paladin," Theron began, his voice unctuous. "The council of Saltmere recognizes the… disruption your forces have caused. We are prepared to offer a compromise. A significant tribute, an agreement to limit certain… less savory aspects of our trade, in return for your army's withdrawal."
+"This morning. Just before you sent us down to water the horses. Had a green cloak on. Could see the clasp on it clear as day."
 
-Gond's eyes were like frozen ponds. "We don't make deals with evil, Guildmaster. My terms are plain. Every slave in this city walks free. Every Gorlatch priest and bootlicker answers for what they've done. And you throw open your gates to Alanyi, so her light can wash this filth clean."
+Gond looked up at the grove. At that distance he'd have had a job telling a man from a stump.
 
-Theron went white. "That's… that's not possible."
+"Well," Jorik said, "I'll have to show you the way up from here. There's a bloody great hole just the other side of that rise."
 
-"Non-negotiable," Gond said, his voice flat. "Tell your council. You've got until sunup tomorrow. After that, Alanyi's judgment will fall on you."
+"I'll take your watch," Kaelen said.
 
-The delegation, visibly shaken, promised to deliver the terms. They turned and began the slow walk back towards Saltmere's gates. As they neared the walls, a volley of crossbow bolts suddenly erupted from the battlements. The first bolt took Theron in the chest, punching through his robes with a wet thunk and emerging from his back in a spray of crimson. He pitched forward, his hands clawing at the dirt as blood frothed from his lips. The second delegate spun like a dancer as a bolt caught him in the shoulder, tearing through muscle and bone with a sound like splitting wood. He screamed, a high, keening wail that echoed off the walls. The third crumpled as twin bolts found his legs, shattering bone and sending him writhing in the dust. The delegates cried out, falling one by one, pierced by shafts fired by their own guards. One, a younger man, despite a bolt in his shoulder, managed to stagger, stumble, and half-crawl back towards Gond's lines before collapsing, leaving a trail of blood in the sand.
+"You'll have to walk it."
 
-Pell was the first to reach him. The young delegate, choking on his own blood, gasped, "Gorlatch… controls everything… They… they laughed at your terms… said the Master of Chains would feast…" His eyes glazed over.
+"I gathered that."
 
-The betrayal was absolute, the message chillingly clear. There would be no surrender.
+***
 
-Gond looked towards the bloodstained walls of Saltmere, his expression hard as granite. The setting sun cast long, menacing shadows from the siege engines, now silent sentinels of the retribution to come. The harbor lay still, a dark mirror under the twilight sky, effectively sealed. The army waited, a coiled spring of righteous fury.
+The first bird landed at Gond's feet. He bent to pick it up and two more came tumbling out of the branches. One was still flapping feebly when a thin yellow mist came curling along the ground.
 
-The siege of Saltmere had truly begun.
+"Back!" he shouted.
+
+His voice sounded funny. He tried again and got a mouthful of salt water.
+
+He was looking up at the bottom of the ship. It went on and on overhead, the weed trailing off it tickling his face. There was a terrible pain in his left shoulder. He kicked for the surface and something pulled him up short.
+
+*I cut you loose, damn it.*
+
+Jord's hand was still in the cuff. The fingers opened slowly and closed round the chain.
+
+"Sif died while you were unconscious," Sim said quite distinctly through the water. "Before we got her off the floor."
+
+He could see her down there now. Her sister was trying to get the sodden dressing off her and he couldn't get down to help her because the stupid bastard wouldn't let go of the chain.
+
+He got his right hand round a link and pulled till he felt it bite into his palm.
+
+Somewhere a woman was singing. He knew the tune. He'd heard it every night for six weeks through the thin partition between his bed and Sim's.
+
+She missed the high note.
+
+*That's funny. It's usually Sim who…*
+
+She missed it again, broke off coughing and started in halfway through the verse.
+
+Gond opened his fist. Four little crescents of blood where his nails had dug in. He fumbled at his hip, found the hilt and drew.
+
+The sea went out from under him.
+
+He landed hard on his knees among the dead birds. A few yards off, just where the blue-white light gave out, Elena was down on all fours trying to crawl away from something. He got the point of the sword out to her.
+
+She sat back on her heels, took one look behind her and hauled a young archer into the light by the scruff of his neck.
+
+"Where's Silviana?" Gond asked.
+
+The boy pointed straight up.
+
+She'd wedged herself in the fork of a tree. There was a trickle of blood coming out of the corner of her mouth. Under her, almost close enough to touch, a man in a green cloak was fitting a bolt to a crossbow.
+
+Gond threw himself at him. His shoulder caught the fellow in the small of the back and drove him face first into the trunk. A piece of bark broke off and rang like a chip of crockery on the ground.
+
+Stone. The whole bloody tree was stone.
+
+The man under him had a knife out. Gond got a knee on his wrist and leaned on it till he dropped the knife. The clasp of the green cloak had torn loose, taking a strip of black robe with it. On the bare breast underneath was the same mark he'd seen in the guest quarters.
+
+A second priest came round the tree swinging a little brass pot on a chain. Yellow smoke poured out of the holes in the lid.
+
+"Down!"
+
+Gond ducked. Elena's spear went over his head and took the priest square in the belly. The pot rolled away down the slope, trailing smoke.
+
+Silviana made it all the way through the verse. Gond felt the ache start up under his ribs. He got both hands on the hilt and pushed, much as he'd done with a wound too deep for his fingers to reach.
+
+The light spread from trunk to trunk. Away over at the far edge of the grove a third man picked up his skirts and ran.
+
+The boy beside Elena got off two arrows. The first skipped off a branch. The second took the running man between the shoulder blades.
+
+"Got him," the boy said, sounding considerably surprised.
+
+Then he started coughing up blood.
+
+***
+
+By the time Sim got there Gond had the boy breathing again. He was having a hell of a job keeping his hands steady enough to get the stopper back in the waterskin.
+
+Two taps on the wrist.
+
+Gond moved over.
+
+"Start at the other end," Sim called to the two girls from Westport. "Anybody who can walk, get 'em down below the trees. Don't wait for me."
+
+Jorik came back up with a wet sack and a shovel to bury the smoking pot. They got Silviana down out of the tree. She could barely speak above a whisper. When Gond bent to hear what she was saying she directed his attention to the man in the green cloak.
+
+"Ask him where he got it."
+
+***
+
+It took three days to get the last of the sick up the ridge. Gond spent most of the third walking beside the wagon the young archer was in, trying to keep him from getting up every time they came to a hill.
+
+Near the top Neris came down to meet them.
+
+"We found the pit," she said.
+
+"All three?"
+
+She nodded.
+
+He'd been half hoping the priest had lied to them.
+
+The ravine ran down the western side of the ridge, narrowing to a crack a man could just about squeeze through sideways. A rope hung down it. Jorik had already gone down and was calling up for another length.
+
+Gond went down the first one hand over hand. Halfway down he could smell the pit.
+
+"Mind where you put your feet," Jorik said.
+
+The elf lay directly under him. Somebody had taken the trouble to shut his eyes.
+
+"Fenn?" Marcus called down.
+
+"Aye," Neris said. "His brother's in my company. I'll tell him."
+
+Brann was lying curled up on his side, both hands pressed to the back of his head. When Gond tried to move them the dwarf swore at him.
+
+"Would you like me to do something about that bloody great hole in your head?"
+
+"Aye."
+
+"Well, get your hands out of the way."
+
+He had to pick two little pieces of grit out of the wound. Underneath, a sliver of bone had been driven in against the soft stuff inside. He eased it back into place and felt the edges knit under his thumbs.
+
+Brann threw up on his boots.
+
+"Easy now. Jorik'll get you up."
+
+"See to the lass. She's been awful quiet."
+
+Sim was already with her. He looked up as Gond came over and went on holding the pad against her belly.
+
+"Elara?"
+
+She opened her eyes. "Where's that light coming from?"
+
+He'd drawn his sword to see by. He laid it on the ground behind him.
+
+"That better?"
+
+"Aye."
+
+He laid his hand on Sim's. For a moment he could feel the faint flutter of her heart against the heel of it. Then the walls of the pit began to close in over his head and he was scrabbling for a hold on the wet iron with his free hand.
+
+*Ease her pain, my son.*
+
+"Stay a bit, will you?"
+
+He looked down. Elara was watching him.
+
+"Aye," he said.
+
+"Only you keep looking up there."
+
+He'd been watching the square of daylight at the top of the crack get smaller and smaller. A man's head filled it and a coil of rope came down.
+
+"Can you turn me round so I can see out?"
+
+Sim got an arm under her shoulders. Between them they got her round and Gond sat with his back to the rock and her head in his lap. He could feel her trying to hold herself stiff against the jolting. He let a little warmth through until her back eased and she settled against him.
+
+"There," she said.
+
+From down here he could see a strip of blue sky and the end of a branch with three or four leaves on it. Every now and then the wind would get hold of the branch and he'd see the pale undersides of the leaves.
+
+Once he thought she'd gone and bent down to listen.
+
+"You're in the way."
+
+"Sorry."
+
+He sat back.
+
+***
+
+When Jorik lowered the litter a second time, Gond tucked the blanket in round Elara and tied the ends together underneath so it wouldn't catch on the rock.
+
+Sir Marcus was waiting at the top with his roll. He'd got as far as crossing out the word he'd put after Elara's name. The pen had caught in the paper and torn a little hole in it.
+
+"How do you spell Stonebeard?" he asked.
+
+Gond spelled it for him. Marcus wrote the name out again on a fresh sheet, put Brann down among the wounded and started a new line for Fenn.
+
+"Let me have that when you've finished," Gond said.
+
+Marcus shook his head. "I'll take it round myself."
+
+***
+
+Saltmere sent four men out under a white flag that afternoon. The one in front had to keep hitching up his robes to get over the furrows in the newly plowed field. Halfway across he gave up and tucked the skirts in his belt.
+
+"Guildmaster Theron," he said when he got his breath back. "I have authority to offer you tribute. Half now and the balance as soon as your army withdraws. In addition we're prepared to put a stop to the sale of children under twelve."
+
+"What happens when they're thirteen?" Pell asked.
+
+Theron looked at Gond.
+
+"Open the pens," Gond said. "Turn everybody loose. That includes the ones in the houses and down on the ships. Anybody accused of mistreating 'em gets a hearing. You've got till dawn."
+
+"And what happens to the men on the wall?"
+
+"Put down their weapons and come out that little gate. They'll be safe. We'll have a way marked out for 'em before dark."
+
+"Do they have to swear to your goddess?" the youngest of the four asked. "My father's had about as much as he can stomach of priests."
+
+"So've I," Pell said.
+
+"No," Gond said. "They can tell both gods to go to hell for all I care."
+
+The young man smiled. He took the flag from the guildmaster and the four of them started back across the field.
+
+Gond was watching the men above the gate. He saw one of them lean out between the teeth of the wall, look straight down and pull back in.
+
+"Get down!" he yelled.
+
+Theron started to turn. The first bolt caught him just below the shoulder blade. He went down on his face. Three more strings snapped almost together. The flag dipped and came up again, wavered a moment and fell across the other three.
+
+Pell was halfway out there before Gond got moving.
+
+Behind him he heard Elena give the range.
+
+"Hold your fire!"
+
+"I can clear that bloody parapet for you!"
+
+"There's men coming out!"
+
+The little gate had swung open. Two men in their shirtsleeves came running out with a door between them. Pell snatched up the flag and stood over the wounded waving it at the wall. A bolt tore through the cloth just above his head.
+
+Gond got to him about the same time as the men with the door. Between them they got the three who were still alive back to the ditch. When he went back for Theron one of the men in shirtsleeves came with him.
+
+"My boy," he said when they got back. "The one with the flag. Where'd they take him?"
+
+"Down there. Fellow in the brown robe."
+
+The man hesitated.
+
+"He's a damn good surgeon," Gond said.
+
+***
+
+At dusk Brann turned up at the ditch with a bandage round his head and both boots on.
+
+"Sim know you're up?"
+
+"He sent me out to walk a straight line. How far do you reckon I have to go?"
+
+"Better ask him before you get as far as the gate."
+
+Gond watched him walk back. Straight as a die, damn him.
+
+They sent the terms up to the gate again, written out this time in Elena's big square hand and tied to the end of a pike. A man reached out through the wicket and took them.
+
+"Dawn?" he asked.
+
+"Aye."
+
+All night people came out between the rows of sheets. A little before first light the man on the rise took a lantern and walked the length of the lane, looking in the ditch on either side. Gond watched him climb back up and take the red rag down.
+
+He'd just got his arse settled on a convenient rock when it went up again.

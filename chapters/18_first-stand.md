@@ -136,7 +136,7 @@ A man with a grappling hook stood just outside, one foot braced against the gate
 
 Gond went out over the body.
 
-The first bolt took him through the fleshy part of the shoulder and spun him halfway round. He caught a glimpse of Orif coming out behind him, mouth wide open, yelling something he couldn't hear. Then his shoulder started to itch.
+The first bolt took him through the fleshy part of his left shoulder and spun him halfway round. He caught a glimpse of Orif coming out behind him, mouth wide open, yelling something he couldn't hear. Then his shoulder started to itch.
 
 He put a hand up. There was a hole in his mail big enough to get a finger through. Under it he could feel the torn flesh drawing together.
 

@@ -1,4 +1,4 @@
-# Chapter 5 – A Change of Course
+# Chapter 5: A Change of Course
 
 The morning fog was lifting by the time Gond reached Blackwater. He dismounted just short of the northern gate, scooped up a handful of mud and smeared it across his forehead. He gave the horse a pat on the neck with what was left. Might as well look as though they'd been in it together.
 

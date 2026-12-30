@@ -196,7 +196,9 @@ At first light Elena's two riders and six foot guards took the wagon out. The ol
 
 Over the next few weeks they hit three supply trains, lost two good horses and acquired a herd of pigs nobody would admit to having stolen. The first time Gond came home with prisoners, Lira handed him a bucket and sent him down to the stream to fetch their water.
 
-By the time Maera called them together to plan the fourth raid, there were close to three hundred people in the valley. Elena could put half of them on the wall, provided she didn't mind having half the wall defended by people who'd had their first lesson with a crossbow that morning.
+Then the pass filled up with snow. By midwinter Gond could have told you to the day how long a side of pork would last the valley. He'd also learned to take the dogs along when he went to fetch water. They could find the hole in the ice a damned sight quicker than he could.
+
+By the time the road opened and Maera called them together to plan the fourth raid, there were close to three hundred people in the valley. Elena could put half of them on the wall, provided she didn't mind having half the wall defended by people who'd had their first lesson with a crossbow that morning.
 
 They were still arguing over who could be spared when Sim came to the door.
 

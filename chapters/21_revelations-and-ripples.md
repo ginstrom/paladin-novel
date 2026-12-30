@@ -1,307 +1,245 @@
 # Chapter 21: Revelation and Ripples
 
-The messenger arrived at dawn, his horse foam-flecked and trembling with exhaustion. Gond met him at the settlement's gates, already knowing the news would be significant—no one rode that hard for trivial matters.
+"How do you spell excommunication?"
 
-"From the capital," the man gasped, sliding from his saddle. "The High Temple has issued a proclamation."
+Gond looked over Sim's shoulder. "Same way as the fellow who wrote it there, I should think."
 
-Gond helped steady the messenger, noting the man's travel-stained robes marked him as a temple courier. "What kind of proclamation?"
+"That's how I spelled it the first time. It looks wrong."
 
-"About you." The messenger's eyes were wide with shock, his mouth working soundlessly for a moment before words emerged. "They've declared you either the greatest saint in a century or the most dangerous heretic since the Sundering Wars."
+There was a second letter under the one from the High Temple. Gond eased it out from under Sim's elbow. He recognized Sister Annet's hand from the labels on the jars of ointment she'd sent up from Westport.
 
-Gond's lips thinned. Another bloody complication. "And the temples are offering a consensus on which I am?" he asked, his voice dry.
+"They've thrown her out too?"
 
-"Both, it seems. The temples are splitting down the middle."
+"Give them time. They've upheld Brother Castor's sentence and extended it to any priest who gives shelter to me or any of my flock. Sister Annet's written to say that if the High Temple wants the people in her infirmary turned out into the street they'll have to come to Westport and do it themselves."
 
-***
+"Good for her."
 
-Within the hour, the council chamber was packed with representatives from every faction in the settlement. The messenger, fortified with hot food and strong ale, spread his dispatches across the table like a merchant displaying wares.
+"Aye." Sim got as far as dipping his pen. "Who do you suppose I could get to carry this?"
 
-"The Temple of Alanyi in Westport has declared you a true paladin," he reported, reading from one scroll. "They cite the healing miracles and the liberation of the oppressed as proof of divine favor."
+"Will's going down to Millhaven. He could put it on a boat."
 
-"And the opposition?" Elena asked.
+"And when they search the boat and find a letter from me addressed to Sister Annet?"
 
-"The High Temple in the capital calls you a pretender using stolen magic for political gain. They've issued writs of excommunication and branded your followers as heretics."
+"Ah."
 
-Sim's face had gone pale, the color draining from his cheeks as his hands trembled slightly in his lap. "Excommunication? But that means—"
-
-"It means nothing," Thorek interrupted gruffly. "The Iron Covenant learned long ago that corrupt priests don't speak for the gods."
-
-"Easy for you to say," Sim replied, his voice barely above a whisper. "You have your own religious authority. I'm a priest of Alanyi, sworn to obey the established order."
-
-"Are you?" Silviana asked quietly. "Or are you a servant of the goddess herself?"
-
-The question hung in the air like incense. It was the heart of the religious crisis spreading across the continent—did divine authority flow through established institutions, or directly from the gods to their chosen servants?
-
-"There's more," the messenger continued. "The Circle of Whispers has called for a formal conclave. They want to examine your claims personally."
-
-Gond felt his stomach tighten. The Circle of Whispers was the highest authority among the elves, a council of ancient beings who remembered the world before human kingdoms. Their judgment would carry weight far beyond their own people.
-
-"When?" Silviana asked.
-
-"As soon as may be, at the Grove of First Light. They've requested that Gond appear before them to answer for his actions."
-
-"And there's one more thing," the messenger added, consulting another scroll. "A delegation from Millhaven arrived yesterday, seeking audience. They claim to represent the merchant guilds."
-
-Gond's expression didn't change, but a new alertness entered his eyes. "Millhaven, you say? And they arrived *yesterday*?" The timing was suspect to say the least. "Something about them troubles you. What did you feel?"
-
-"Nothing I can put my finger on, my Lord… just a feeling. They're too smooth, their eyes too quick."
-
-"But you have concerns about them," Gond stated, his gaze steady on the messenger.
-
-"Well it ain't for me to say I figure, but they don't behave like any priests of Kemiss I've seen before."
-
-Silviana's eyes sharpened. "Priests of Kemiss? Here?"
-
-"They're waiting in the guest quarters," the messenger confirmed. "Said they'd wait as long as necessary to speak with you."
-
-Thorek's hand moved to his warhammer. "Could be a trap."
-
-Gond's gaze sharpened. Priests who didn't act like priests, arriving just as the world was tilting on its axis. Coincidence was a luxury he rarely encountered. "An opportunity, perhaps," Gond said, his voice measured. "Or a different kind of test. We'll see what these 'merchants' want. Then we address the Circle's request."
+Sim wiped the nib on his sleeve. "How long are those merchants staying?"
 
 ***
 
-The delegation from Millhaven waited in the settlement's guest quarters, a modest building that had once housed refugees but now served for diplomatic meetings. As Gond approached with Thorek, Elena, and Silviana flanking him, he observed the two men through the open doorway before entering. The messenger's unease had been contagious.
+The merchants had brought their own boat up as far as the mill. They'd be going straight back to Westport, according to Pell. Sim decided he'd best have a look at them first.
 
-They wore the robes of Kemiss priests—rich blue fabric with golden thread depicting scales and coins. Yet, their stillness was that of predators, not priests. Their eyes, when they flickered towards the sound of approach, held a flat, assessing quality. Gond noted the way their hands rested, not in pious contemplation, but as if ready to move with speed. Beneath the embroidered symbols of commerce, he caught the faint, unsettling shimmer of other markings, like heat haze over dark water.
+The guest quarters smelled of wet wool. Somebody had strung a line across the hearth and Gond had to duck under a very large pair of drawers to shake hands with the two priests of Kemiss.
 
-"Greetings," said the elder of the two as Gond and his retinue entered. The man rose with a fluid motion that belied his thin frame. His smile was a carefully constructed artifice. "I am Brother Aldwin, and this is Brother Cassius. We represent the merchant guilds of Millhaven."
+"Aldwin," said the older of the two. "And my colleague Cassius. I believe you've already had dealings with our friends here."
 
-"An honor you have traveled so far to speak with us," Gond said, his tone neutral as he took a seat. He gestured for his companions. "Millhaven's guilds have not typically concerned themselves with settlements such as ours. What 'opportunities' bring you here now?" His gaze was direct, missing nothing of their subtle reactions.
+Gond knew one of them. He'd bought a pair of boots off him in Millhaven three years ago. Damned good boots, too. He'd been wearing them the night Borin and Kael sold him.
 
-"Trade opportunities," Aldwin replied smoothly. "Your… liberation activities have disrupted certain supply chains. We're here to discuss alternative arrangements that might benefit all parties."
+"How's business?"
 
-The air in the room seemed to thicken, carrying an acrid scent like burning weeds. Gond felt the divine power stirring uneasily in his chest, like a warning bell. There was something fundamentally wrong about these men, something that made his paladin senses recoil.
+"Well, I'm up here trying to collect six sacks of barley off a man who used to pay cash."
 
-"What kind of arrangements?" Elena asked.
+"We did say after harvest."
 
-"Practical ones," Cassius spoke for the first time, his voice carrying an odd resonance. "The slave trade serves important economic functions. Perhaps we could find ways to… reform it rather than destroy it entirely."
+"And we're prepared to strike that off the books today," Aldwin said. "The guilds have authorized us to buy the labor of the men you took at the pass. They'll be fed at our expense and we'll undertake to deliver them home at the end of their term."
 
-"Reform slavery?" Thorek's hand moved to his warhammer. "That's like reforming murder."
+"How long a term?"
 
-"Now, now," Aldwin said, raising his hands in a placating gesture. "We understand your moral concerns. But consider the economic realities. Sudden liberation creates chaos, unemployment, social upheaval. Surely a gradual transition would be more humane?"
+"That would depend on the man. His health, what trade he's got."
 
-As he spoke, Gond felt something else—a creeping sensation of fear trying to worm its way into his mind. Not natural fear, but something imposed from outside, like invisible fingers pressing against his thoughts.
+"Six months for a common laborer," the boot merchant said. "Three for a smith. We'd allow you two silver pieces a head over and above the grain. Half that for a man who can't walk to Millhaven under his own power."
 
-"You're not priests of Kemiss," Silviana said suddenly, her elven senses apparently detecting the same wrongness.
+Two silver a head. Gond had taken less than that to put down a rising at a copper mine. By the time they'd got there most of the miners had gone back to work and he'd made a tidy sum for three days in the saddle.
 
-The two men's facades cracked slightly. Aldwin's smile became predatory, while something flickered in Cassius's eyes that wasn't entirely human.
+"Who gets the money if I turn a fellow loose tomorrow and he walks down there and hires on with you?"
 
-"Perceptive," Aldwin said. "But then, we expected no less from the so-called paladin's advisors."
+"Well, he does, of course."
 
-The fear effect intensified, washing over the room like a tide. Gond saw Elena's hand freeze halfway to her sword, her face draining of color as her pupils dilated with unnatural terror. Thorek stood motionless, his weathered features pale and his breathing shallow. Even Silviana seemed caught in the spell's grip, her usual composure cracking as her hands trembled against her staff.
+"Right. You can put a notice up by the gate. I'll lend you a bit of charcoal."
 
-But Gond felt the divine power surge in response, burning away the imposed fear like sunlight through fog. More than that—he sensed the true nature of the men before him. Not merchants, not even priests of Kemiss, but something far darker.
+Cassius looked at Aldwin. The boot merchant started to say something about the cost of feeding a hundred and twenty men, faltered and looked down at his feet.
 
-"Gorlatch," he said, the name coming to him with divine certainty, along with a clear call to action.
+Gond smelled burning weeds.
 
-Both men hissed, their human masks slipping further. "The Forbidden God has many servants," Cassius snarled. "More than you know. We have worked for centuries to build what you seek to destroy."
+The drawers hanging in front of the fire had stopped dripping. There was a drop of water hanging off the seat of them. He could see the fire in it, upside down.
 
-"The slave trade," Gond realized. "It was never just about profit. It was about corruption, about weakening Alanyi's influence."
+*Get out.*
 
-"Finally, he understands," Aldwin laughed, a sound like a mail fist dragged across glass. "Every chain forged, every auction blessed, every temple that turned from mercy to commerce—all part of the great work. The waning of the light, the triumph of profitable darkness."
+He couldn't even turn his head. Something was coming up behind him. In a moment he'd feel its breath on the back of his neck.
 
-"And your companions are helpless to aid you," laughed Cassius. "They are frozen by the sending of our Master." Cassius' eyes had turned completely black. "And even a paladin can't stand against two high priests of Gorlatch!"
+Aldwin slipped a knife out of his sleeve and went over to Elena. In the doorway behind him Silviana stood with an arrow half drawn.
 
-The fear spell pulsed stronger, but Gond drew his sword. The silver blade blazed with blue-white light, and suddenly his companions could move again. Elena's blade cleared its sheath, Thorek raised his warhammer, and Silviana began weaving protective magic.
+Gond got his thumb under the guard of his sword and shoved. An inch of blue-white light showed above the scabbard. Water hissed in the fire.
 
-"Impossible," Cassius breathed, staring at the glowing blade. "No mortal weapon should be able to cut through our power."
+The rest of the blade came free easily enough. He took a cut at Aldwin across the table, missed by a good foot and had the satisfaction of seeing the bastard fall over a bench getting out of the way.
 
-"Good thing it's not mortal," Gond replied, advancing on them.
+"Elena!"
 
-The false priests shed their human forms entirely, revealing themselves as creatures of shadow and malice. They struck with claws of darkness and voices that spoke words in no earthly language.
+She stood with one hand halfway to her throat. The light came to the toes of her boots.
 
-But Gond's sword cut through their attacks like they were made of mist. Each stroke of the divine blade sent waves of courage through his allies, dispelling the lingering effects of the fear magic. Elena's blade found its mark, Thorek's hammer crushed shadow-stuff, and Silviana's magic bound the creatures in place.
+Gond stepped over the bench.
 
-In moments, it was over. The clerics of Gorlatch dissolved into wisps of darkness, their dying screams echoing with promises of vengeance.
+Elena caught Aldwin's knife arm as he came up off the floor and brought it down hard across her knee. Something snapped. Cassius had got the line down and was trying to get a turn of it round Gond's neck when Gond swung the blade up over his head. The light caught Silviana in the doorway. Her bowstring snapped against her sleeve and an arrow went through Cassius's forearm. The second took him just under the chin.
 
-"Well," Pell said from the doorway, where he'd arrived just in time to see the end of the fight. "That was educational."
+By the time Gond got the wet washing off his head Elena had Aldwin on his belly with his good arm up between his shoulder blades.
 
-Gond sheathed his sword, feeling the divine light fade but not disappear entirely. "Now we know what we're really fighting. Not just slavery, but the corruption behind it. Gorlatch's influence, working through false priests and corrupted institutions."
+"Go on," she said. "Try it again."
 
-"The pieces fit," Silviana said thoughtfully. "The timing of the slave trade's expansion, the corruption of the religious orders, the way commerce became more sacred than compassion. It's all connected."
+He spat at her. She pulled his arm up another inch.
 
-"Then we know what we have to do," Thorek said grimly. "Root out the corruption wherever we find it. No more half-measures."
-
-As they left the guest quarters, Gond felt the weight of revelation settling on his shoulders. The enemy was larger and more insidious than they'd imagined. But they'd also proven something important—his divine power could cut through even ancient evil.
-
-Later examination by Gond found that the rest of the delegation were ordinary merchants who knew nothing of their leaders' true form. Gond permitted them to leave in peace, telling them to spread the word that the days of Gorlatch's influence were ending.
+Silviana cut through the gold scales embroidered on his breast. Underneath, burned into the skin, was the mark of Gorlatch.
 
 ***
 
-The next afternoon, the council met again to discuss the request from the elves.
+"They came to us with letters from the temple of Kemiss," the boot merchant said for the third time. "How in hell were we supposed to know?"
 
-"Requested?" Pell snorted as they returned to the council chamber. "The Circle of Whispers sounds more like a summons."
+Gond had had a look at the letters himself. If there was anything wrong with them it would take a better man than him to spot it.
 
-"It is both," Silviana said carefully. "The Circle doesn't command, but their invitations are rarely refused."
+"Which one of 'em worked out what you'd pay us?"
 
-Thorek stroked his braided beard. "What's their interest in this? The elves have stayed out of human affairs for centuries."
+"Neither."
 
-"Because these aren't just human affairs anymore," Silviana replied. "Gond's actions affect the balance of power across all races. If he's truly Alanyi's chosen, it changes everything."
+"Well, who did?"
 
-"And if he's not?" Maera asked.
-
-"Then we're all following a very charismatic madman into a war we can't win."
-
-The blunt assessment sent a chill through the chamber. For all their victories, all their growth, everything they'd built rested on the assumption that Gond was what they believed him to be—a paladin blessed by divine power.
-
-"I'll go," Gond said quietly.
-
-"Absolutely not," Elena protested. "It could be a trap. The Circle might be neutral, but they have their own agenda."
-
-"What choice do I have? If I refuse, it confirms their suspicions. If I go and fail their tests…" He shrugged. "At least we'll know where we stand."
-
-"You won't go alone," Thorek declared. "The Iron Covenant has as much right to witness this as anyone."
-
-"As do the humans," Maera added. "This affects all of us."
-
-Silviana nodded slowly. "The Circle will allow a small delegation. But the final judgment will be theirs alone."
+"I did." The merchant looked round at his fellows for support. "You can't expect me to pay full price for a man I've got to cart all the way down there."
 
 ***
 
-The Grove of First Light lay three days' ride to the north, hidden deep in the ancient forest that had stood since before the first human kingdoms. As Gond's small party approached the sacred site, the very air seemed to thicken with age and power.
+Two days later, with Aldwin under guard and the merchants on their way home, Silviana woke Gond before dawn. The Circle of Whispers had sent for him. They'd also asked to see one of the men who'd guided the army into the pass.
 
-Ancient oaks towered overhead, their trunks so massive that a dozen men couldn't encircle them with joined hands. Shafts of golden sunlight filtered through the canopy, creating pools of light that seemed to pulse with their own rhythm. The silence was profound, broken only by the whisper of wind through leaves and the distant sound of running water.
+"How long will we be gone?"
 
-"I've never seen anything like this," Pell whispered.
+"A week. I've sent word to Will."
 
-"Few humans have," Silviana replied. "This grove was old when your ancestors were still learning to work iron."
+Pell saw them off at the gate. He had a meeting with Alaric that afternoon. Sim had decided to hang on to his letter.
 
-At the heart of the grove stood a circle of standing stones, each one carved with symbols that seemed to shift and flow in the changing light. Between the stones sat seven figures, so still they might have been carved from the same ancient rock.
+Will caught up with them on the second day out. He'd left the wagons at Millhaven, ridden most of the night and gone a good five miles out of his way looking for the turning into the woods.
 
-The Circle of Whispers.
+"She said there'd be somebody waiting for me by a big tree."
 
-Gond had expected elves, but these beings transcended such simple categories. They were tall and graceful, yes, but there was something otherworldly about them—as if they existed partially in this realm and partially in some other, more fundamental reality.
+Gond looked about him. "Well, you've found the tree."
 
-The eldest, a figure whose hair was white as starlight and whose eyes held the depth of centuries, rose from her stone seat.
+"Where's the elf?"
 
-"Gond of the Valley," she said, her voice carrying the music of wind through leaves. "I am Aelindra, Speaker for the Circle. You have claimed divine authority. To claim such authority falsely carries grave consequences. How do you answer?"
+"Up here," said a voice overhead.
 
-"I claim nothing," Gond replied, his voice steady as he stepped forward. He met Aelindra's ancient gaze without flinching. "I am what Alanyi, or fate, or sheer bloody-mindedness has made me. If your Circle deems that 'divine authority,' that is your word for it. I call it a heavy load and a path I walk because I must."
+They reached the Grove of First Light on the evening of the third day. Of the seven stone seats set about the clearing six were occupied. Silviana took the seventh. Gond had been rather counting on having her beside him to tell him when to shut up.
 
-A subtle murmur, like the rustling of ancient leaves, passed through the Circle. Aelindra's lips curved slightly.
+Aelindra, who sat opposite her, asked Will to tell the Circle of Whispers what he'd seen at Millhaven Pass.
 
-"Intriguing words dost thou speak," Aelindra observed, her ancient eyes studying him with newfound interest. "Most who stand before us, touched by power, are eager to proclaim their divine mandate. Yet thou dost sound as one sentenced to a duty from which there is no escape."
+By the time he'd finished Gond had learned a good deal about what had gone on at the other end of the column. In particular he'd learned how close he'd come to putting one of Grimjaw's bolts through Will.
 
-"That's a fair assessment," Gond said with a wry twist of his lips. "I didn't seek this. I was a mercenary, content with my coin and my anonymity. This path chose me, through fire and chains. Responsibility, as it turns out, is a stubborn master."
+"And afterward?" Aelindra asked. "How were the prisoners treated?"
 
-Another member of the Circle, a male elf with silver hair and eyes like deep forest pools, leaned forward. "Yet you wield power that could only come from divine blessing. We have felt it from here—the healing light—the righteous fury, the touch of something beyond mortal ken."
+"Well enough. I ate before most of 'em. Mind you, I'd been up since first light unloading barley. He ate after." Will pointed at Gond. "Don't know what he had. There wasn't a hell of a lot left."
 
-"I do what needs doing. I accept Alanyi's power with gratitude, for our need is great. If this makes me a paladin, then so be it. If not…" Gond shrugged. "I'll use it to free slaves and protect the innocent either way."
+"And the two men taken at the ford?"
 
-"Even if it damns your soul?" asked a third member, her voice sharp as winter wind.
+"That'd be him you'd want to ask. I went back for a wheel."
 
-"My soul was probably damned long before I became a paladin. I was a mercenary, remember? Killed for coin, served whoever paid best. If Alanyi can find some use for a man like that, who am I to argue?"
+Gond gave them much the same account he'd given Elena on the way home. This time he included the two names he'd left off her roll.
 
-The Circle exchanged glances, something transcending speech seemed to be communicated between them. Finally, Aelindra spoke again.
+"Had any of the others been accused of hunting runaways?" Aelindra asked.
 
-"We would test thy power, Paladin. Not to judge its wellspring, but to comprehend its true nature."
+"A few."
 
-"What kind of test?"
+"Where are they?"
 
-"Healing. There is one among us who bears an ancient wound, inflicted in the wars against the Shadow. If your power is truly divine, it will respond to genuine need."
+"Under guard till we can get somebody up from Millhaven to speak for or against 'em."
 
-A fourth member of the Circle rose, and Gond saw why they'd chosen this test. The elf's left arm was withered, the flesh blackened as if by some terrible fire. But this wasn't ordinary damage—there was something fundamentally wrong with the limb, as if it existed partially outside normal reality.
+"Why couldn't they have carried your warning?"
 
-"Shadow-touched," Silviana whispered. "Such wounds resist all healing, magical or divine."
+"Well, I knew Borin and Kael. I knew damn well they'd…"
 
-"Canst thou render aid unto this wounded one?" Aelindra inquired, her voice carrying the weight of ancient hope.
+He'd been about to say he knew damn well they'd do as he asked.
 
-Gond approached the wounded elf, studying the damaged arm. He could feel something emanating from it—a cold, hungry darkness that seemed to devour light itself. This wasn't a wound that could be healed with bandages or herbs. It was a spiritual injury, a tear in the very fabric of existence.
+Will had been picking burrs out of his cloak. He put the last one down very carefully beside the others.
 
-Gond sensed the fundamental evil in the wound, and an answering call from inside himself.  
+"I knew 'em," Gond said finally.
 
-"I don't know," he said honestly. "But I must try."
+The elf on Aelindra's right leaned forward. One arm lay across his knees, black and shriveled from the fingertips to where it disappeared up his sleeve. He had to pick it up by the cuff to move it.
 
-He placed his hands on the elf's shoulder, just above the shadow-touched flesh. Divine power stirred within him, but it felt different than usual—more cautious, as if it too recognized the danger.
+"Suppose I'd been the woman on the cart. Who would I have gone to about you?"
 
-The power flowed down his arms and into the wounded elf. For a moment, nothing happened. Then the blackened flesh began to writhe, the shadow-stuff recoiling from the divine light like a living thing.
+"Elena's hearing the cases."
 
-The elf gasped, his eyes widening in pain and hope. The darkness fought back, sending tendrils of cold up Gond's arms. He gritted his teeth and poured more power into the healing, feeling the divine light clash with primordial shadow.
-
-For a heartbeat, the outcome hung in balance. Then the shadow shattered like glass, dissolving into wisps of nothingness. The elf's arm blazed with golden light, flesh and bone reforming as if they'd never been damaged. As the light reached its zenith, a searing brilliance that forced many to shield their eyes, Silviana gasped, her gaze fixed on Gond's brow. For an instant, superimposed over the faded slave brand, she saw two intertwined circles of pure, ethereal light—Alanyi's sigil—burning with an impossible intensity before vanishing as swiftly as it appeared. The healed elf, blinking against the afterglow, stared in awe at Gond's now-clear brow. The other members of the Circle stared at Gond with expressions approaching wonder.
-
-When the light faded, the arm was whole.
-
-The Circle sat in stunned silence. Even Aelindra's ancient composure had cracked, her eyes widening as her mouth fell slightly open, her hands gripping the arms of her stone seat. The other members leaned forward as one, their eternal stillness broken by this unprecedented moment.
-
-"Through three millennia of recorded time," she whispered, her voice trembling with awe, "no power hath been able to mend the shadow's touch. Neither elven sorcery, nor dwarven runes of binding, nor even the mightiest priests of the ancient gods could achieve what thou hast wrought."
-
-Gond stood silently, swaying slightly from the effort.
-
-The healed elf flexed his restored arm, tears streaming down his face. "I had forgotten what it felt like to be whole. Thank you."
-
-Aelindra rose from her stone seat, and the other members of the Circle followed suit. As one, they bowed—not deeply, but with unmistakable respect.
-
-"The Circle of Whispers recognizes Gond of the Valley as a true paladin of Alanyi," she declared formally. "Let all who hear these words know that he acts with divine authority."
-
-"What does that mean, practically speaking?" Thorek asked.
-
-"It means the elven nations will support his cause. It means our ancient treaties with the dwarves are renewed in common purpose. And it means the established human orders can no longer claim exclusive authority over divine matters."
-
-The implications left Gond stunned. This wasn't just religious recognition—it was a political earthquake that would reshape the balance of power across the continent.
-
-"Yet more do we offer thee," Aelindra intoned, her voice taking on a ceremonial cadence. "A gift unto thee, Paladin. Knowledge that may illuminate thy path and strengthen thy righteous cause."
-
-She gestured, and the air above the stone circle shimmered. Images formed in the light—maps, faces, symbols that seemed to burn themselves into Gond's memory.
-
-"The locations of the slave cities' hidden assets. The names of their secret allies. The routes they use to move their most valuable cargo." Her voice carried the weight of centuries. "Use this knowledge wisely."
-
-As the images faded, Gond felt the full weight of what had just occurred. The Circle of Whispers had just declared war on the established order, throwing their ancient authority behind a former slave and mercenary.
-
-"Why?" he asked. "Why risk everything for someone like me?"
-
-Aelindra's smile was sad and beautiful, touched with the melancholy of ages. "For one such as thou art is precisely what this world doth require in its hour of greatest need. The ancient ways crumble to dust, Paladin. The question that remains is whether something nobler shall rise from their ashes."
+"Does she know mine's one of them?"
 
 ***
 
-The journey back to the settlement passed in a silence thick with unspoken thoughts. Each member of the delegation grappled with the implications of what they had witnessed.
+It rained during the night. In the morning they sat under the trees with a sheet of oiled silk stretched over their heads and worked out what it would take to get a man safely home from the valley.
 
-As they crested the final hill, the valley spread below them, a tapestry of new construction and cultivated land. Gond felt the familiar tug in his chest – not the ache of memory for a lost home, but the fierce protectiveness for this one, forged in shared struggle. The settlement hummed with a quiet energy, a stark contrast to the turmoil the Circle's decision was about to unleash upon the wider world.
+Gond had thought the hard part would be getting him past the remnants of the army he'd surrendered to. Will pointed out that in Millhaven they'd strung up two men for wearing the ports' colors. He'd seen one of them cut down himself.
 
-"So," Pell said, breaking the silence as they neared the gates, his voice laced with its usual cynicism, though his eyes held a new respect. "Do we start polishing a throne, or is 'Lord Paladin' sufficient for now?"
+"Can you get us as far as the old mill?" he asked the elf with the bad arm. "I can see to the rest from there."
 
-Gond shot him a look that could curdle milk. "Call me 'Your Holiness' and Thorek gets to use you for target practice."
+"We can do better than that."
 
-The dwarf grinned, hefting his hammer. "Been a while since I tested my aim on a moving target."
+He spread a map on the ground and had Will hold down the corners. A faint double line ran through the trees, crossed the river well above the ford and came out on the far side of Millhaven.
 
-"He's still the same stubborn ox who pulled you from that ship," Elena commented, a rare smile touching her lips. "Divine recognition hasn't changed that, thankfully."
+"The Sunken Road," Silviana said. "I used to ride it with my father. In those days you could put out a hand on either side and touch the banks."
 
-"Good," Silviana said, her gaze sweeping over the welcoming faces gathering at the news of their return. "The world has enough self-important deities and their anointed. It needs leaders who remember the sting of the lash and the weight of chains."
+"You'd have a job doing it now," the elf said. "They've widened it enough to take two wagons abreast. We followed a shipment of silver up it last month. The wagons went back full of people."
 
-Gond dismounted, the weariness of the past days settling into his bones, yet a new resolve hardening his gaze. He saw Maera pushing through the crowd, her expression urgent.
+He let Gond have the map. "I've got men sitting in a cattle yard who don't even know what's been said against 'em," Gond said. "I'll have the roll put up where they can see it. Anybody who thinks they've had a raw deal can ask the council for another hearing."
 
-"Word has been arriving all morning," she said, her voice low. "From across the territories. It's… chaotic."
+"On either side of the fence?" the elf asked.
 
-"Gather the council," Gond said, his voice carrying over the murmurs of the crowd. "All of them. We have much to discuss, and little time."
+"Aye."
+
+The Circle would supply guides and an escort for the first party. After that they'd need help.
+
+"There's one other matter," Aelindra said as they were getting ready to leave. "Silviana tells us you have some doubt as to whose voice you heard when you ordered the destruction of that army."
+
+"Aye. Sounded a good deal like mine."
+
+"And who gave the first order to spare them?"
+
+"You'd have to ask the woman on the lower battery. I was yelling at her to shoot."
+
+Will nodded. "Twice."
+
+"She told me to have a look at 'em," Gond said. "Then I called a halt."
+
+"Then I think we can safely leave you the use of it. The Circle recognizes you as Alanyi's paladin, Gond. Will you let us know what becomes of the woman's complaint?"
+
+"I'll have to ask her first if she wants to make one."
+
+"Yes," said the elf with the ruined arm. "You will."
 
 ***
 
-The council chamber buzzed with a nervous energy. Maps, newly annotated with the knowledge acquired from the Circle, lay spread across the main table. Maera's scouts, dusty and grim-faced, stood ready to give their reports.
+"Do we start polishing a throne," Pell asked, falling in beside him at the valley gate, "or is 'Lord Paladin' sufficient for now?"
 
-"From the Northern Passes," one began, "three temples of Alanyi have declared for Gond. Their priests are now hunted by Royalist patrols. Lord Valerius of Stonebridge has mobilized his household guard, claiming to 'restore order'."
+"You can start by telling me how you got on with Alaric."
 
-Pell, leaning against a wall, let out a dry chuckle. "My 'noble' contact in the capital sends his panicked regards. Says the King's council is in an uproar. Half want to send an army to crush us, the other half want to send assassins to deal with Gond quietly. Apparently, 'heretic' and 'saint' are causing quite the theological headache."
+"Three estates. Maera's had word back from one of 'em already. Sent a rider after Sir Marcus Brightwater yesterday."
 
-Elena, her hand resting on the hilt of her sword, pointed to a coastal region on one of the Circle's maps. "And the Slaver cities? This intelligence suggests they're pulling further into their cities. They know their secrets are compromised."
+Elena had got through thirty-seven names in the week they'd been away. She'd cleared eleven men, two of whom were still too ill to move. The other nine were sitting inside the fence watching a man mend a harness.
 
-Thorek slammed a mailed fist on the table. "Then let's crush them now! The Iron Covenant has waited centuries for a true reckoning."
+Gond had the gate opened.
 
-"This isn't just about military might anymore, Thorek," Silviana interjected, her voice calm amid the rising tension. "We're fighting for the soul of civilization itself. The Circle's recognition gives us legitimacy, but it also paints a larger target on our backs."
+"Anybody here read?"
 
-Gond listened, his gaze moving from speaker to speaker, absorbing the fragmented reports, the fear, the anger, the determination. He stepped towards the table, his presence drawing all eyes. He spread his hands over the maps, a gesture that was both grounding and commanding.
+Three hands went up.
 
-"The Circle has given us a weapon sharper than any blade: truth," he said, his voice calm but resonant, cutting through the chamber's disquiet. "And with it, a responsibility that stretches far beyond this valley." His eyes met Silviana's. "Draft a proclamation. We offer sanctuary to all who renounce the corruption that has poisoned our lands, but swift justice to those who uphold it. Let it be carried by every wind, to every corner of this continent."
+"Good. We're putting up a list on both sides of this fence. Your name, what's been said against you and what the captain decided. I want one of you to read it out every evening. If we've got it wrong, you tell Marta at the cook shed. She'll get you in front of three people from the council who had nothing to do with the first hearing. Same goes for anybody on the other side of the fence."
 
-He turned to Thorek. "Your warriors, and ours, will secure the Sunken Road. The Circle's maps show it's their main artery for gold and new slaves. We cut it, and we bleed them."
+"And if they say I can go?" the man with the harness asked.
 
-His gaze found Elena and Maera. "Coordinate our raids. Use this new intelligence. We will continue to strike where they believe they are safest, where their corruption festers deepest. We will show them that their shadows cannot hide from Alanyi's light, nor from the wrath of those they have wronged."
+"We'll see you home. First party leaves tomorrow with an escort."
 
-A new energy filled the room, replacing the nervous uncertainty with focused resolve.
+"Can I go with 'em?"
 
-Outside, the sounds of the settlement continued – the ring of the smith's hammer, now working on dwarven-designed spearheads alongside human apprentices; the shouts of children, now including young elves, playing near the newly dug irrigation channels; the murmur of voices as Sim, no longer just a healer but a spiritual guide to many, spoke to a mixed group of humans, dwarves, and even a few curious elves under the shade of the great oak. Refugees, once broken, now drilled with a fierce determination under Elena's hardened soldiers, their wooden practice swords moving with a desperate hope. Pell was found later teaching a group of younger scouts how to read the complex elven maps, his cynical commentary punctuated by surprisingly patient instruction.
+"What's your name?"
 
-As dusk settled, Silviana found Gond atop the small rise overlooking the valley, the lights of the settlement twinkling like fallen stars.
+He gave it. Elena ran her finger down the roll.
 
-"The ripples have become waves, Gond," she said softly, joining him. "They will try to drown us."
+"I cleared you four days ago."
 
-Gond watched a child, a former slave, hand a waterskin to a dwarven smith whose forge still glowed in the twilight. "Let them," he replied, his voice quiet but unyielding. "We've learned to swim in deeper waters than they can imagine. And we're not just fighting for ourselves anymore."
+"Aye," he said. "I know."
+
+"Well, next time somebody clears you, ask to see the captain," Gond started to say.
+
+"I did."
+
+Gond held the gate for him while he gathered up his tools. Then he got the names of the four people on the cart from Elena and went looking for the woman.

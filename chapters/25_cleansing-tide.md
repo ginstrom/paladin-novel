@@ -346,6 +346,28 @@ She held the brass out to Dax.
 
 He found Maera in the record room, up to her knees in loose sheets of parchment. She took a pen and a clean sheet and went down alone.
 
+Elena caught up with him on the steps.
+
+"That cart you paid for," she said. "How much was it?"
+
+"Eight coppers. Why?"
+
+"That's what she said. He reckoned it was six."
+
+"How'd you get word to her so fast?"
+
+"Didn't have to. She sent a statement down with the wagons. He agrees to the rest of it. And the three I saw today all say he let 'em through."
+
+She put a copper in his hand.
+
+"What's this?"
+
+"First of eight. He offered to pay you back a copper a day. I told him he could appeal."
+
+"And?"
+
+"He wants a receipt."
+
 On his way out he passed Kael coming up with two buckets of water. The man with the bad back walked beside him, one hand pressed to his hip, explaining at some length what was wrong with the way Kael carried a bucket.
 
 By the end of the week Kael could get up the steps without spilling any. The fellow who'd taken a bolt through the thigh on the ramp was running a fever, though, and Gond had been on his feet for two days trying to keep him from tearing his dressings off.

@@ -1,227 +1,207 @@
 # Chapter 22: A House Divided
 
-The first defectors arrived at dawn—a column of twenty knights in travel-stained armor, their banners torn and their faces grim. At their head rode Sir Marcus Brightwater, a man Gond recognized from Elena's intelligence reports as one of the Noble Knights' most respected commanders.
+The first thing Sir Marcus Brightwater did on getting out of the saddle was fall down.
 
-"Sir Roderick won't be pleased," Elena observed from the settlement's walls.
+"Get his boot off," Gond said.
 
-"Sir Roderick can go hang himself," Sir Marcus called out. "We've come to join the true fight."
+"Leave the bloody boot alone. I've got something in it."
 
-Gond met them in the settlement's center, flanked by Thorek and Silviana. The contrast between this group and Sir Roderick's delegation was stark—these knights looked like they'd been through hell, their expensive armor dented and bloodied.
+With a little assistance from two of his men he managed to get a finger inside the top of the boot and work out a wad of bloody linen. He passed it up to Gond.
 
-"What happened?" Gond asked.
+"Now you can take it off."
 
-Sir Marcus dismounted heavily, his movements those of a man pushed beyond exhaustion. Fresh scars crisscrossed his knuckles, and a partially healed cut ran from his left temple to his jaw—the kind of wound that came from fighting someone you'd once called brother. "Civil war. The Noble Knights have split. Half still believe we can reform the system from within. The other half…" He gestured to his battered companions. "We've seen enough."
+Of the twenty knights he'd brought with him, Gond counted six who'd need seeing to before they could get back on a horse. One had already been sewn up, very neatly, with what looked like the red silk out of the fringe of somebody's banner.
 
-"Seen enough of what?"
+"We had a little difference of opinion with Sir Roderick," Marcus said.
 
-"The truth—three days ago, we raided a plantation outside Westmarch. Found children in the fields, some no older than eight. When we demanded their release, the overseer showed us a contract signed by Sir Roderick himself."
+"So I see."
 
-The words hit like physical blows. Heat bloomed beneath Gond's ribs, spreading outward through his chest like molten metal seeking release. His fingertips tingled with electric warmth, and for a moment, the air around him seemed to shimmer with barely visible light.
+"Three days ago we rode into a place outside Westmarch called Long Acre. Ring a bell?"
 
-"Roderick's been playing both sides," Sir Marcus continued. "Talking about honor and reform while his family profits from child slavery. When we confronted him…" He touched a bandage on his forehead. "Let's just say the discussion became heated."
+It did. Of the three estates Alaric had named it was the only one Maera had been able to get anybody into. A woman who worked in the dairy had told her where to look for the children.
 
-"So you left?"
+"The overseer took us out to the fields himself," Marcus said. "Quite proud of the little fellows. You can get two of 'em down between the rows where a grown man would trample the plants. When I told him I was taking them out of there he went and fetched me that."
 
-"We were expelled—branded as traitors to the order and enemies of the crown." Sir Marcus's laugh was harsh. "Funny thing is, they were right. We are traitors—to a system that deserves to burn."
+Inside the scrap of shirt was a contract for the hire of forty-three children, the youngest eight years old. Gond knew the little wheatsheaf in the wax at the bottom. This time he took the trouble to read clear through to the signature.
 
-Thorek stepped forward, studying the knights with professional interest. "How many more like you?"
+Sir Roderick Ashford.
 
-"Maybe thirty, scattered across three kingdoms. The rest are either true believers in the old ways or too afraid to act." Sir Marcus met Gond's eyes. "We know we can't undo what we've been part of. But we can try to make amends."
+"He come after you himself?"
 
-"And what do you want from us?"
+"Met us on the road. I offered to go back with him and put it before the king. Soon as I'd seen the children home."
 
-"A chance to fight for something worth dying for."
+"What did he say to that?"
 
-***
+"Asked me how I proposed to find out where a bunch of eight-year-olds lived. As a matter of fact I knew where six of 'em lived. They'd been taken off my land."
 
-The integration of the Noble Knight defectors proved more challenging than Gond had anticipated. Unlike the refugees and former slaves who'd joined them, these men came with ingrained assumptions about justice and divine purpose that needed careful reshaping.
+Sim had the boot off. He cut away the leg of Marcus's breeches and sniffed at the wound.
 
-"I don't understand," Sir Garrett Blackwood declared during his first council session. "We're here to end slavery, to bring justice to the oppressed. Turin's hammer should fall on these slavers like divine wrath." As he spoke the last words, some in the council fancied they saw a flicker of silver light in his eyes, or heard the distant crackle of a storm, so fervent was his conviction. "Why all this talk of mercy and healing?"
+"Where are they tonight?" Gond asked.
 
-Sim, seated quietly in the circle, spoke with gentle firmness. "Because justice without mercy becomes vengeance. And vengeance breeds only more suffering."
+"Those six are home. The rest are sleeping in my hall. My wife's got two men going round the villages with a list. She says if I send her any more I'd better send her a couple of cows to go with 'em."
 
-"The priest speaks wisdom," Thorek rumbled, though his own warrior's instincts clearly favored the hammer approach. "But there's a place for both. Turin's strength to break the chains, Alanyi's touch to heal what was broken."
-
-Sir Garrett's brow furrowed. "Alanyi? But her temples are ruins. Her priests scattered or dead. Turin's order dominates because his strength is what the world needs."
-
-"Does it?" Gond asked quietly. "Look around you, Sir Garrett. What do you see?"
-
-The knight's gaze swept the diverse gathering—former slaves working alongside dwarven smiths, elven advisors sharing ancient wisdom with human strategists, children who'd known only bondage now learning to read and fight.
-
-"I see… cooperation," Sir Garrett admitted reluctantly.
-
-"You see healing," Gond corrected. "You see what happens when mercy tempers justice, when strength serves compassion rather than domination."
-
-Similar conversations played out across the settlement as the new arrivals struggled to understand their place in something larger than simple retribution. Some adapted quickly, recognizing that their desire for justice could serve a greater purpose. Others wrestled with concepts that challenged everything they'd been taught about divine will and righteous warfare.
+"She'll need three," Sim said. "Hold on to him, will you?"
 
 ***
 
-The evening council meeting was larger than usual, packed with representatives from every faction in their growing alliance. The diversity was remarkable—dwarven war-priests sat beside elven mages, reformed nobles debated strategy with former slaves, and the handful of Alanyi's surviving priests huddled together like candle flames in a storm.
+A week earlier, the day he'd got back from the Grove, Gond had found the woman from the cart propped up in bed trimming the ragged skin off her heels with a pair of little shears. She'd listened to what he had to say about the hearings and asked him to send Marta over.
 
-"The reports from the north are troubling," Maera announced, spreading dispatches across the table. "Three more temples have declared for our cause, but they're not the grand Turin sanctuaries we might expect. They're forgotten shrines to Alanyi, hidden in ruins and backwater villages. Her priests are emerging from hiding, but they're few and frightened."
+"Want me to stay?"
 
-"Frightened of what?" Sir Marcus asked.
+"Did I ask for you?"
 
-"Of being noticed," Sim replied quietly. "For two centuries, Alanyi's worship has been… discouraged. Not banned outright, but marginalized, forgotten, allowed to wither. Her temples fell into ruin while Turin's grew grand and wealthy."
+He'd left. That morning Marta had given him the council's decision. Both names were on the roll now. If either man came into their hands again he'd stand a hearing, and the woman wanted the cost of the cart journey home taken out of their pay. Gond was to advance it to her.
 
-Silviana's gaze dropped to her hands, her fingers tracing the grain of the wooden table as if reading ancient stories in its surface. When she looked up again, moisture gathered at the corners of her eyes—the first crack in her elven composure that any of them had witnessed. "The elves remember when her light shone as bright as any god's. When healing and joy were valued as highly as strength and justice."
+He'd just about got together the price of a cart when Elena came looking for him.
 
-"What changed?" one of the newer knights asked.
+"Come and meet Sir Garrett Blackwood."
 
-"Gorlatch," Thorek spat. "The corruption we've been fighting isn't new. It's been growing for centuries, turning strength into cruelty, justice into oppression. Easier to control people through fear than inspire them through hope."
+"I've met him."
 
-Gond felt the familiar stirring of divine power, but this time it was different—deeper, more profound. As he looked around at the faces watching him, he sensed something building, a moment of significance approaching like a gathering storm.
+"Well, come and meet him again."
 
-"We're not just fighting slavers," he said, his voice carrying clearly through the chamber. "We're fighting for the soul of civilization itself. For the balance that's been lost."
+Sir Garrett was in the stockyard with a dozen of the more serviceable knights. Facing him, with her thumbs hooked in her belt, was the woman who'd refused to fire at the pass.
 
-As he spoke, his conviction grew, and with it, something else. The divine power that usually flowed through his hands during healing began to suffuse his entire being. His voice took on new resonance, carrying harmonics that seemed to touch something deep in every listener's heart.
+"Tell her," Garrett said.
 
-"For too long, strength has stood alone, untempered by compassion. Justice has become vengeance, order has become oppression. The light of mercy has dimmed to barely a flicker."
+"Tell her what?"
 
-The change was subtle at first—a deepening of his voice, a luminous quality to his words that made everyone lean forward. But then something extraordinary happened. Gond's eyes widened slightly, as if he were hearing his own words for the first time, and when he spoke again, it was clear that another voice spoke through him.
+"Where those men will be a week after we turn them loose. I'll tell you where one of them will be. He'll be back on a horse with a lance under his arm. I unseated him twice at the spring tourney."
 
-"My children," the voice said, and it was Gond's throat that formed the words, but the presence behind them was unmistakably divine, ancient, and infinitely compassionate. "How long have you wandered in darkness, believing that strength alone could light your way?"
+"Good," the woman said. "You can do it again."
 
-Silviana gasped, her elven senses immediately recognizing the divine presence. Her hands flew to her heart as if trying to contain something that threatened to burst free. Sim fell to his knees, tears streaming down his weathered face, his weathered hands pressed flat against the floor in reverent prostration. The dwarven representatives shifted forward as one, their beards bristling with sudden energy, while several reached instinctively for the holy symbols at their throats. Even the hardened knights felt something stir in their hearts—Sir Marcus's scarred hands trembled as he gripped the table's edge, his knuckles white with the effort of remaining upright. Former slaves throughout the chamber began to weep openly, their faces transformed by wonder and disbelief that such grace could touch their broken lives.
+"That boy there couldn't."
 
-"I have not abandoned you," Alanyi continued through Gond's transformed voice. "Though my temples lie in ruins, though my priests hide in shadows, though the world has forgotten the sound of joyful laughter and the touch of gentle healing—I remain. In every act of mercy, in every moment of compassion, in every choice to heal rather than harm, I am there."
+The youngest of the knights had a line of red silk running from the corner of his mouth nearly to his ear.
 
-The divine presence grew stronger, and Gond appeared surrounded by a faint glow, as if he were lit from within by starlight. The faded slaver's brand on his forehead was replaced by two silver intertwined cirlces, blazing with an inner light.
+"I lost two men off my crew getting that lot to put their weapons down," she said. "If you think I fancy walking home in front of 'em with a spear in my back you're welcome to come along and keep an eye on 'em for me."
 
-"The balance must be restored. Turin's strength is needed—his hammer to break the chains of oppression, his sword to defend the innocent. But strength without mercy becomes tyranny. Justice without compassion becomes cruelty—the world has learned this truth through centuries of suffering."
+"Who's in command?" Garrett asked Gond.
 
-Sir Marcus found himself weeping openly, his warrior's pride crumbling before the overwhelming sense of divine love and sorrow.
+"She is," Elena said.
 
-"Rise, my faithful ones," Alanyi's voice commanded gently. "Reclaim what was lost. Rebuild what was broken. Let my light shine again in temples raised not to my glory, but to the healing of this wounded world. Let mercy temper justice, let compassion guide strength, let joy return to hearts that have known only fear."
+Garrett waited for Gond to contradict her. It took him a good while to get tired of waiting.
 
-The presence began to fade, but the voice continued, growing softer but no less profound. "The path ahead is hard, my children. You will face those who profit from darkness—who have grown fat on suffering, who mistake cruelty for strength. But you do not walk alone. In every freed slave, in every healed wound, in every moment of hope kindled in despair—there I am with you."
+"I want a mounted man on either flank," he said at last. "And the one who rides in tourneys goes up front with me."
 
-As the divine presence withdrew, Gond swayed slightly, his own consciousness returning fully. The chamber was silent except for the sound of quiet weeping and awed breathing.
-
-"Did that really happen?" Sir Garrett whispered.
-
-"Alanyi spoke," Sim said, his voice thick with emotion. "After all these years of silence, she spoke."
-
-Gond looked around at the transformed faces surrounding him, feeling the weight of what had just occurred. The divine power still hummed in his veins, but it was his own voice when he spoke again.
-
-"Now you understand," he said quietly. "This isn't about conquest or even justice alone. It's about restoration. About bringing back the balance that was lost."
+"Fine. You take the left. I can't ride worth a damn."
 
 ***
 
-In the profound silence that followed, Gond felt a clarity of purpose he'd never experienced before. The goddess had spoken through him, and her words had revealed the true scope of their mission.
+Sim was still working on his reply to Sister Annet when her second letter arrived. This one came in the bottom of a box of lint brought up by two young women from Westport. They stood in the doorway while he read it.
 
-"Sim," he said, turning to the gentle priest who still knelt in reverent awe. "Rise, my friend. Alanyi has work for you."
+"How many more?" he asked.
 
-Sim stood slowly, his eyes bright with tears and wonder. "What would you have me do?"
+"Four, Brother. If you'll have us."
 
-"Lead her revival," Gond said simply. "Not through force or compulsion—but through example. As we liberate lands, as we free people from bondage, create spaces where her worship can flourish again. Rebuild the ruined temples, train new priests, but always remember—we offer hope—we don't demand faith."
+"Do your families know where you are?"
 
-"I… I'm not worthy of such responsibility," Sim protested.
+"Mine does," the taller one said. "Hers thinks she's gone off with a sailor."
 
-"None of us are," Gond replied with a slight smile. "But worthiness isn't the point. Willingness is. Will you serve?"
+"Oh, dear."
 
-Sim straightened, and for the first time since Gond had known him, the gentle priest looked like a leader. "I will."
+"Well, I did," the other said. "How do you think we got here?"
 
-Silviana rose gracefully from her seat, her ancient eyes bright with purpose. "If I may," she said, her musical voice carrying clearly through the chamber. "The elves remember much that has been forgotten. The old rites, the sacred songs, the ways of healing that go beyond the merely physical. I offer this knowledge to aid in Alanyi's restoration."
+Sim turned the letter over. "She wants me to teach them. Apparently there's nobody left in Westport willing to admit to knowing the rites for the dying."
 
-"You would help human priests?" Sir Marcus asked, surprised.
+"Do you?" Gond asked.
 
-"I would help heal the world," Silviana replied simply. "Divine truth transcends the boundaries of race. If Alanyi's light is to shine again, it will need all the wisdom we can gather."
+"I know the ones Brother Castor taught me. There's a good deal missing toward the end. We used to turn the page and start in again at the top."
 
-Gond felt pieces falling into place, a grand design revealing itself. "Then we have our path. Three armies will march, but not just for military victory. We fight to reclaim lands where Alanyi's temples can rise again. We fight to heal the spiritual wounds that Gorlatch's corruption has inflicted. We fight to restore the balance between justice and mercy."
+"I can help you with that," Silviana said.
 
-"What of the slave cities?" Elena asked. "The practical concerns of war?"
+Sim gave up his stool to the girl who'd come with the sailor and sat on the bed. "If anybody from the High Temple comes asking after you, you send them to me. You'll go out in pairs and I'll know where you're going and when to expect you back. If you haven't got back by then I'll come looking for you. Understood?"
 
-"Still vital," Gond assured her. "But now we understand why. Every slave market we close, every auction house we burn, every chain we break—it's not just liberation, it's purification. We're cleansing the land of centuries of spiritual poison."
+They nodded.
 
-Thorek hefted his warhammer, but his expression was thoughtful rather than merely warlike. "The Iron Covenant has preserved Turin's true teachings for two centuries. We know that strength serves best when it protects rather than conquers. Our hammers will break the chains, but your healing will mend what was broken."
+"Good. Go and tell Lira there'll be six of you. Tell her I said you could have my room."
 
-"And the Noble Knights who remain loyal to the old ways?" Sir Marcus asked.
+"Where the hell are you going to sleep?" Gond asked when they'd gone.
 
-"They'll have to choose," Gond replied. "Stand with the corruption they've served, or embrace the restoration that's coming. Some will see the truth, as you did. Others…" He shrugged. "Turin's justice will find them eventually."
+"I was hoping you'd have an idea."
 
-***
+He turned back to the table and added a couple of lines to his letter. He'd got the wax soft and dripped a little on the fold before his hand went up to the empty cord round his neck.
 
-The next few days passed in a whirlwind of preparation, but now every action carried deeper meaning. In the settlement's makeshift temple, Sim worked alongside Silviana to consecrate weapons with ancient rites—swords gleamed with faint silver light after being anointed with blessed oils, and even the siege engines received ritual purification with sacred water drawn from the settlement's deepest well. Maps were studied not just for tactical advantage, but for the locations of ruined temples that could be reclaimed. Messages flew between allied forces, carrying word of the divine mandate that now guided their cause.
+Gond watched him put his thumb in the wax.
 
-The transformation in the settlement was remarkable. The Noble Knight defectors, who had arrived seeking simple justice, now spoke of restoration and healing with the fervor of converts. Former slaves who had fought for freedom now understood they were part of something greater—the return of hope itself to a world that had forgotten its meaning.
+"Does that make you a priest again?"
 
-"It's like watching a new religion being born," Pell observed as he watched Sim leading a mixed group of humans, dwarves, and elves in evening prayers. "Though I suppose that's exactly what it is."
+"As far as Westport's concerned I gather I never ceased to be one. I should like to know what Alanyi thinks of the arrangement."
 
-"Not new—reborn," Gond corrected. "Alanyi's worship is ancient, older than the kingdoms that tried to suppress it. We're not creating something from nothing—we're nurturing something that never truly died."
+"Why don't you ask her?"
 
-"And you?" Pell asked. "How does it feel to be a prophet?"
+"I have, Gond. Every night since I was fourteen. Do you know how long a time that is to spend talking to yourself in the dark?"
 
-Gond was quiet for a long moment, watching the diverse gathering that had become his responsibility. "Terrifying," he admitted. 
+"I was there."
 
-"Now you're responsible for the spiritual welfare of an entire continent?"
+Gond nearly bit his tongue. He'd felt the words all the way up from the pit of his stomach. He tried to tell Sim what was happening.
 
-"Something like that." Gond's smile was rueful. "Though I suppose I'm not doing it alone."
+"I was there the night you sat with my old priest and turned the page for him. He knew the rest of it then, Sim. He wanted to hear you sing it again."
 
-Indeed, the burden was shared. Sim had thrown himself into his new role, his shoulders squared with newfound purpose as he worked late into each night by candlelight, carefully transcribing ancient texts with Silviana. His gentle hands moved with painstaking deliberation across parchment, each letter formed with the careful concentration of someone for whom writing was still a struggle. More often than not, Silviana would speak the ancient words aloud while Sim listened with closed eyes, committing them to memory rather than parchment—his faith had always been one of the heart rather than the written word. The elven lore-keeper proved invaluable, her ancient memory holding songs and ceremonies that had been lost to human knowledge for centuries.
+The last word came out in a cracked treble. Gond swallowed experimentally.
 
-The military preparations continued as well, but with new purpose. Elena coordinated with the elven forces, planning strikes that would not only disrupt the slave trade but also secure locations where Alanyi's temples could be rebuilt. Thorek worked with his Iron Covenant allies to ensure their assault on the inland strongholds would leave room for healing and restoration rather than just destruction.
+"Was that…"
 
-Even Maera's intelligence network had taken on new significance. Her contacts weren't just gathering military information—they were identifying hidden communities of Alanyi's faithful, scattered priests who had maintained their devotion in secret, and potential allies who might be swayed by the promise of spiritual renewal.
+"Shh."
 
-***
+Sim sat very still, his thumb still resting on the fold of the letter. After a while he started to sing. He had a pleasant enough voice once he got past the first few bars. At the end of the verse he stopped.
 
-The final council meeting before the campaign was held in the settlement's largest hall, now packed beyond capacity with representatives from every faction in their alliance. But the atmosphere was different from previous gatherings—where once there had been grim determination, now there was something approaching joy.
+Silviana sang the next line for him. He tried it, got it wrong and had her sing it again.
 
-"The northern force is ready," reported Captain Lyralei, speaking for the elven contingent. "Five hundred warriors, supported by mages and scouts. We'll strike at the supply routes through the Thornwood, but we'll also secure the ruins of the Starlight Shrine. Our lore-keepers believe it can be restored."
-
-"The Iron Covenant stands prepared," Thorek declared. "Two thousand hammers for the central cities, ready to break whatever walls stand in our way. And when those walls fall, we'll help raise new ones—temples instead of slave pens—healing halls instead of auction houses."
-
-"And the coastal assault?" Elena asked.
-
-Gond stood, feeling the weight of divine purpose settling on his shoulders like a mantle. "Fifteen hundred fighters, including our newest allies. We'll hit three cities in rapid succession—Saltmere, Blackwater, and Port Sorrow. But we're not just cutting off the head—we're purifying the land itself."
-
-He moved to the great map that dominated one wall, pointing to the marked positions. "Each of these cities has ruins of Alanyi's temples, buried under slave markets and counting houses. When we take them, we'll tear down the monuments to greed and raise up sanctuaries of healing."
-
-"The risks are enormous," Maera warned. "If any of the attacks fail, the entire war will be lost."
-
-"The risks of doing nothing are greater," Gond replied. "Every day we wait, more souls are corrupted by Gorlatch's influence. Every day we delay, the spiritual poison spreads deeper."
-
-He looked around the hall at the faces watching him—faces that represented every race, every class, every background imaginable. But now they were united by something more than shared struggle. They were bound together by shared purpose, by the divine mandate to heal a wounded world.
-
-"This is our moment," he continued, his voice carrying the authority that had grown within him since Alanyi's manifestation. "Three armies, three objectives, one sacred mission—the restoration of balance to a world that has forgotten the meaning of mercy."
-
-"And after?" Sir Marcus asked. "What happens when the fighting's done?"
-
-Gond's gaze swept across the assembled faces, seeing not just warriors and refugees, but the foundation of something unprecedented—a society built on the principle that strength should serve compassion, that justice should be tempered by mercy.
-
-"After, we build," he said simply. "Not just a nation, but a new way of living. Where Alanyi's temples stand beside Turin's halls, where healing is valued as highly as strength, where the strong protect the weak not because they must, but because they choose to."
-
-"A pretty dream," someone called out. "But can it work on a large scale?"
-
-"Look around you," Gond replied. "Over a year ago, this settlement didn't exist. A year ago, most of us were strangers, enemies, or slaves. Now we're family, bound together by something stronger than blood or law—by the choice to serve something greater than ourselves."
-
-The hall erupted in cheers, but they were different from the war cries of previous gatherings. These were sounds of joy, of hope, of people who had found not just a cause worth fighting for, but a vision worth living for.
-
-As the sound washed over him, Gond felt the divine presence stir within him again—not the overwhelming manifestation of Alanyi's voice, but a gentle warmth that spoke of approval and blessing.
-
-They were ready.
+Gond went out to see about a bed.
 
 ***
 
-That night, as the settlement prepared for the sacred war to come, Gond walked among his people one last time. Tomorrow, many of them would march to battle. Some wouldn't return. But tonight, there was only quiet determination and the bonds forged through shared purpose.
+The last time they'd put the bowls out under the oak there'd been room for a man to lie down in the shade and have a nap while he waited his turn. This time the line ran clear down to the lake. The boy who'd been following the plow had brought a basket of pebbles up off the beach and was doing a brisk trade in the smooth white ones until his mother caught him at it.
 
-He paused at the workshop where Grimjaw was making final adjustments to his siege engines. The massive dwarf looked up from his work, gold teeth flashing in the lamplight.
+It was one thing to go after a slave wagon a day's ride from home. They were asking the valley to feed an army all the way down the coast and keep a road open behind it for anybody who wanted to come back. Marta had to read the proposal three times. The third time she had to stop and get a drink in the middle.
 
-"Ready for tomorrow, lad?"
+Gond put his stone in and walked up past the oak. He was a good way into the woods before he quit hearing people argue about it.
 
-"As ready as anyone can be for something like this."
+By morning they had their answer. It took another six weeks to get the army.
 
-"Aye, well, that's the thing about divine missions. Nobody's ever really ready for them. They just happen when they need to happen."
+Lyralei took five hundred into the Thornwood to close the northern end of the Sunken Road. Thorek wanted the other end. With two thousand at Blackrock Pass he could keep the king's men inland and still have enough to go after the slave trains. That left Gond fifteen hundred to take down the south road, counting a fair number of men who'd have been hard put to tell him which end of a pike to stick in a horse.
 
-Gond nodded, watching the dwarf's skilled hands work. "Any regrets? About leaving your old life behind?"
+On the anniversary of the day he'd swum ashore he spent the better part of the morning showing them.
 
-Grimjaw's laugh was like distant thunder. "My old life was building weapons for kings who used them to keep slaves in chains. This?" He gestured to the engine that would soon be breaking down the walls of slave cities. "This is what I was meant to build. Tools for liberation, not oppression."
+That afternoon he went down to watch Sim bless the engines.
 
-As Gond continued his rounds, he found similar sentiments everywhere. Former slaves who'd found purpose in restoration. Former nobles who'd discovered honor in service to something greater than themselves. Priests who'd rediscovered their faith by serving the divine will rather than human politics.
+"Where does it land if it goes over?" Sim was asking.
 
-The house of the old order was indeed divided, split between those who clung to corruption and those who embraced renewal. But from that division, something new was being born—not just a nation, but a new understanding of what civilization could be.
+Grimjaw squinted along the throwing arm. "Here it'll go in the lake. Want me to show you?"
 
-Tomorrow would bring the ultimate test. Three armies would march against an enemy that outnumbered them and outgunned them. The odds were long, the risks enormous.
+"At Saltmere."
 
-But as Gond looked out over the settlement—at the workshops and training grounds, the council halls and healing centers, the small shrine where Sim led evening prayers for a mixed congregation of humans, dwarves, and elves—he felt no doubt.
+"Ah. Well, there's a row of houses just inside the gate. Tanner's yard behind 'em. Depends on how far over you mean."
+
+Sim set down the bowl of water.
+
+"When I built these for kings," Grimjaw said, "they used to pay me extra for every house I could knock down. I once spent a fortnight trying to hit a particular house. Fellow owed the king money."
+
+"Did you hit it?" Gond asked.
+
+"Couldn't tell you. By the time we got in there the fellow who'd pointed it out to us couldn't find his own."
+
+He picked up the bowl and held it out to Sim. "Well?"
+
+"I'll bless your men if they'd like me to. I won't bless a machine that's going to throw stones at somebody's house. And I'd like to know how the people in those houses are going to get out."
+
+"Through the gate, I imagine."
+
+"While you're shooting at it?"
+
+Grimjaw scratched his beard. "Come here a minute."
+
+They bent over the plan of Saltmere laid out on a couple of trestles. By the time the first of the crews came up for his blessing there were two rows of pegs leading out from the little gate beside the main one and off to the east. Elena sent a man to the laundry to find out how many white sheets they could lay hands on.
+
+"Put somebody up on that rise," Grimjaw told his crew chief. "Red rag on a pole. Anybody between the sheets, up it goes. Can't see the rag, you don't shoot."
+
+The dwarf moved the last peg a good two inches farther east.
+
+"Thought you said you could put a stone through there with your eyes shut," Gond said.
+
+"I can. You get a crack in the leather of that sling and it'll let go early. See where you've got your tent?"
+
+"Aye."
+
+"Move it."

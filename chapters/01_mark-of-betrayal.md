@@ -2,7 +2,7 @@
 
 Gond woke up with the second-worst hangover of his life and a splitting headache to boot. His tongue stuck to the roof of his mouth like old leather. Blood, stale ale, and something bitter that made his throat constrict. His forehead throbbed with each heartbeat. The pain was sharp enough to make his eyes water before he'd even opened them.
 
-When he finally cracked one eyelid, pale moonlight leaked through gaps in warped planking above. The surface beneath him rose and fell in a gentle rhythm that sent his stomach lurching sideways. 
+When he finally cracked one eyelid, pale moonlight leaked through gaps in warped planking above. The surface beneath him rose and fell in a gentle rhythm that sent his stomach lurching sideways.
 
 *Ship.* The realization jolted him from his stupor.
 
@@ -16,7 +16,7 @@ The big man sat up with him, muttering something about Gond's parentage.
 
 An itch flared across his forehead. His fingers rose instinctively. They found raised, tender flesh—still raw, still seeping. Heat radiated from the wound. The skin felt thick and ridged under his touch. Gond's breath caught.
 
-A bucket of murky water sat within reach, its surface barely catching the moonlight. Gond stared at it for a long moment, his throat working silently. When he finally leaned forward, his movements were deliberate, almost mechanical. Gradually a face came into focus on the dim surface of the water. Lantern jaw, unshaven. Hawkish nose, badly broken once. Ice-blue eyes under jutting brows. And above them, a brand. 
+A bucket of murky water sat within reach, its surface barely catching the moonlight. Gond stared at it for a long moment, his throat working silently. When he finally leaned forward, his movements were deliberate, almost mechanical. Gradually a face came into focus on the dim surface of the water. Lantern jaw, unshaven. Hawkish nose, badly broken once. Ice-blue eyes under jutting brows. And above them, a brand.
 
 Two interlocked manacles, each no larger than a copper coin. The bastard who'd put them there had even gotten the little hinges right. The slaver's brand.
 
@@ -66,7 +66,7 @@ Gond's fingers wandered again to the brand.
 
 "Yeah, you've got one just like the rest of us," murmured Pell sympathetically.
 
-For the first time, Gond looked around and saw the same brand on every forehead in the hold. 
+For the first time, Gond looked around and saw the same brand on every forehead in the hold.
 
 Gond's free hand clenched against his thigh. The chain between him and Jord rattled.
 

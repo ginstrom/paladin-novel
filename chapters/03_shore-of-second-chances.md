@@ -1,4 +1,4 @@
-# Chapter 3 – Shore of Second Chances
+# Chapter 3: Shore of Second Chances
 
 Pell took it. For a moment neither of them went anywhere.
 
