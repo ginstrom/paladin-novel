@@ -6,9 +6,23 @@ At the lightning-struck oak they came across the tracks of a wagon going their w
 
 "Couple of hours," said Pell.
 
-They kept to the scrub above the road. Twice they had to come down to get round an outcrop of limestone and both times Gond found himself looking for that little hump. He'd have been glad to see the wagon turn off. One good look at Gond's forehead and the driver could tell anybody who asked which way the three of them had gone.
+Two hours ought to have been plenty. Still, if the driver took it into his head to pull up round the next bend and have a bite to eat, the three of them were liable to walk right up to him.
+
+Gond led them off the road and up into the scrub.
+
+If somebody had asked Gond how many men he'd passed on his way down to the north pier, he'd have had to guess. Ask him if he'd passed three runaway slaves and he could have told you where, what time of day and what the bastards were wearing.
+
+One look at the pair of manacles branded into Gond's forehead would tell the driver what he was. And there were Pell and Sim with a matching set apiece.
+
+Even if the fellow had no mind to go chasing after them himself, he'd remember where he'd seen them and which way they'd gone. All a bounty hunter had to do was ask.
+
+Twice they had to come down to the road to get round an outcrop of limestone. Both times Gond looked for the little hump of dirt in the wheel rut, hoping the wagon had turned off.
 
 At the head of the flats Pell put a hand on Gond's arm. Down below, a pair of bays were just hauling the wagon out of a creek.
+
+Gond looked out across the flats. Precious little cover down there.
+
+"How do we get round them without being seen?"
 
 "There's a goat path takes us round the bend," Pell said. "We can be across the road and well up into the hills before they get there."
 
