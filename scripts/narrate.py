@@ -21,6 +21,11 @@ def digest(value):
     return hashlib.sha256(json.dumps(value, sort_keys=True).encode()).hexdigest()
 
 
+def spoken(text):
+    text = re.sub(r"\bAlanyi\b", "ah LAN yee", text)
+    return re.sub(r"\b([Bb])oathook(s?)\b", r"\1oat hook\2", text)
+
+
 def passages(source):
     for block in re.split(r"\n\s*\n", source.strip()):
         text = " ".join(block.split())
@@ -89,7 +94,7 @@ def build(reader, path, status=False, first_pass=False):
         print(path.stem, "existing recording retained")
         return
     source = path.read_text(encoding="utf-8-sig")
-    chunks = [(text, digest([reader.key, text]), pause) for text, pause in passages(source)]
+    chunks = [(text, digest([reader.key, spoken(text)]), pause) for text, pause in passages(source)]
     if not chunks or not chunks[0][0].startswith("Chapter "):
         raise ValueError(f"Missing heading in {path}")
     stamp = digest([1, chunks])
@@ -109,7 +114,7 @@ def build(reader, path, status=False, first_pass=False):
     with sf.SoundFile(OUT / ".working.wav", "w", rate, 1) as track:
         for i, (text, key, pause) in enumerate(chunks, 1):
             if text:
-                clip = reader.clip(text, key)
+                clip = reader.clip(spoken(text), key)
                 cues.append({"seconds": round(track.tell() / rate, 3), "text": text})
                 track.write(sf.read(clip)[0])
             if pause:

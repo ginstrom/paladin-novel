@@ -50,6 +50,21 @@ class Narration(unittest.TestCase):
             self.assertEqual(cues[-1], {"seconds": 3.18, "text": "He stood."})
             self.assertGreater(sf.info(mp3).duration, 3.6)
 
+    def test_pronunciation(self):
+        self.assertEqual(n.spoken("Boathooks. Alanyi's boathook."), "Boat hooks. ah LAN yee's boat hook.")
+        with TemporaryDirectory() as directory, patch.object(n, "OUT", Path(directory)), \
+                patch.object(n, "CACHE", Path(directory)):
+            path = n.OUT / "01_test.md"
+            path.write_text("# Chapter 1\n\nAlanyi.\n\nA boathook.\n\nHe sat.")
+            reader = Reader()
+            with patch.object(n, "spoken", lambda text: text):
+                n.build(reader, path)
+            reader.calls.clear()
+            n.build(reader, path)
+            self.assertEqual(reader.calls, ["ah LAN yee.", "A boat hook."])
+            cues = json.loads(path.with_suffix(".json").read_text())["cues"]
+            self.assertEqual([c["text"] for c in cues[1:]], ["Alanyi.", "A boathook.", "He sat."])
+
     def test_book(self):
         for path in (n.ROOT / "chapters").glob("[0-9]*.md"):
             source = path.read_text(encoding="utf-8-sig")
