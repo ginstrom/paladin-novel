@@ -570,7 +570,7 @@ Fortunately for him, Pell knew what to do with a knife.
 
 Pell felt around under the dead man's belt and tossed them over. Sim unlocked the heavy padlock that held both chains to the tailboard and handed it to the girl while he tried the keys on her brother's irons. The boy sat down hard the minute Sim got the iron off his left ankle. Beside him his sister turned the open padlock over and over in her hands.
 
-Gond tried the driver's sword. A decent enough weapon. He laid it aside and drew the other one from a battered leather sheath. The blade was black clear down to the edge.
+Gond tried the driver's sword. A decent enough weapon. He laid it aside and drew the other one from a battered leather sheath. The blade was near black, more iron than steel.
 
 Gond's fingers closed around the leather-wrapped hilt. The balance felt wrong, the weight distributed poorly, yet something about it called to him. He lifted it, testing the edge against his thumb. Sharp enough, despite its rough appearance.
 
