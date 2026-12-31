@@ -1,34 +1,86 @@
 # Chapter 4: Crack in the Chain
 
-"That wagon up ahead," said Pell. "We're catching up to it. Two hours behind at the lightning-struck oak. An hour now, if that."
+At the lightning-struck oak they came across the tracks of a wagon going their way. One of the rear wheels had a nick in the iron rim. Every time it came round it left a little hump of dirt in the rut.
 
-"Let them get clear of the flats. We can wait."
+"How far ahead?" Gond asked.
 
-Pell stooped and picked a scrap of violet ribbon off a thorn bush.
+"Couple of hours," said Pell.
 
-Gond rubbed the coarse weave between finger and thumb and tucked the ribbon away. Between the wheel ruts he found two sets of small footprints. One dragged a little on the left.
+They kept to the scrub above the road. Twice they had to come down to get round an outcrop of limestone and both times Gond found himself looking for that little hump. He'd have been glad to see the wagon turn off. One good look at Gond's forehead and the driver could tell anybody who asked which way the three of them had gone.
 
-"You can see where they stopped for water," Pell said. "Look how deep the wheels sank in there."
+At the head of the flats Pell put a hand on Gond's arm. Down below, a pair of bays were just hauling the wagon out of a creek.
+
+"There's a goat path takes us round the bend," Pell said. "We can be across the road and well up into the hills before they get there."
+
+"Good. Let's give them a bit of a start."
+
+They waited till the wagon was out of sight before going down to fill the gourds. On the far bank a scrap of violet ribbon fluttered on a thorn bush. Gond worked it loose. A few long dark hairs came away with it.
+
+Between the wheel ruts he found two sets of bare footprints in the mud. One set was small enough that Gond could cover a whole foot with his hand. The other fellow dragged his left foot a little.
+
+Gond followed the tracks up the road.
+
+"Path's back here," Pell called softly.
 
 Every fourth or fifth step the left foot dragged a little further. Then there was a long smear in the dirt between the wheel ruts and a man's boot print square in the middle of it.
 
-"How do we get ahead of them?" Gond asked.
+The little bare feet had gone back. There were two small handprints in the dirt on either side of the smear.
 
-"Thought we were waiting."
+Gond found he was rubbing the bit of ribbon between his finger and thumb.
 
-"So did I."
+"Where's that path come out?" Gond asked.
 
-Pell pointed up the bank. "Goat path. Cuts across the bend. Hope you're feeling spry."
+"Gap in the limestone. Why?"
 
-They beat the wagon to the gap in the limestone by a good ten minutes. Pell found himself a spot on the bank just above the road. Gond squatted beside Sim and traced a quick map in the sand.
+"We'll take them there."
+
+Pell looked at him. "We were going round them."
+
+"I know."
+
+"Did you get a look at those fellows on the seat? Both wearing swords. The bastard walking behind had a crossbow. You propose to take on three armed slavers with a bent boathook and the knife Maera cuts her bandages with?"
+
+"How close can you get to the road at the gap?"
+
+Pell gave it some thought. "I could spit on the driver."
+
+"Good. I'll have him off the seat. Can you take the fellow beside him?"
+
+"If you get him off the seat too."
+
+Sim was still squatting by the tracks. "How long do you suppose it'll be before he can't get up again?"
+
+Neither of them answered.
+
+"I want those children out of irons as badly as you do," Sim said. "But I gave my word to Alanyi I'd raise no hand against any man."
+
+"Can you get the children loose?"
+
+"And if one of those men tries to stop me?"
+
+"That's what Pell's there for."
+
+"Yes," said Sim. "I was rather counting on it."
+
+He looked down at his hands. "That's what troubles me."
+
+From somewhere round the bend came the crack of a whip.
+
+"I'll take the horses," Sim said, getting to his feet. "You'll have your hands full if they bolt. Then I'll see to the children."
+
+Gond tucked the ribbon away. Pell was already halfway up the bank.
+
+"Come on," he said. "Hope you're feeling spry."
+
+They beat the wagon to the gap in the limestone by a few minutes. Pell found himself a spot on the bank just above the road. Gond squatted beside Sim and traced a quick map in the sand.
 
 "If it goes sour, Sim, get the children up this gully. We'll meet you at the grotto."
 
-"And what do I do with the horses?"
+"And if the horses bolt before I get to them?"
 
 "Try to stop them running me over."
 
-Gond planted the iron end of the boathook in the sand and leaned on it. He didn't have to work very hard at looking worn out. Presently a stout coastal dray came round the bend, drawn by two bay horses. Two men rode the bench. A third walked alongside, a whip at his belt and a crossbow slung across his back.
+Gond planted the iron end of the boathook in the sand and leaned on it. He didn't have to work very hard at looking worn out. Presently a stout coastal dray came round the bend, drawn by two bay horses. The man with the crossbow had slung it across his back. His whip was tucked into his belt.
 
 Two children stumbled along behind it, chained to the tailboard. The smaller one had her shoulder wedged under the other's armpit.
 
@@ -38,17 +90,17 @@ Gond raised a weary hand, slumping a bit. "Oi, friends! Wheel's busted on my car
 
 "Gone lame. Come have a look at this, will you?"
 
-He held out his closed fist. The driver leaned down. When his mate leaned over to see what he was being offered, Gond swung the hook up, caught the first man behind the neck with the hook and hauled. The driver grabbed his mate for support and the two of them came off the seat together.
+He held out his closed fist. The driver leaned down. When his mate leaned over to see what he was being offered, Gond swung the hook up, caught the first man behind the neck and hauled. The driver grabbed his mate for support and the two of them came off the seat together.
 
 Sim had the bays by the bridles before they'd gone three paces. Pell landed on the second driver with both feet. The first rolled over, spitting teeth, and Gond hit him with the butt of the hook.
 
-He damn near lost his head in the process. The third man had come round the wheel with his sword out. Gond got the shaft up in time to catch the blow and was left holding two pieces of a perfectly serviceable boathook.
+He damn near lost his head in the process. The third man had come round the wheel with his sword out. Gond caught the blow on the shaft. That left him with two perfectly serviceable clubs, one of them with a hook on the end.
 
 Fortunately for him, Pell knew what to do with a knife.
 
 "Keys!" Sim called.
 
-Pell felt around under the dead man's belt and tossed them over. The boy sat down hard the minute Sim got the iron off his left ankle. His sister picked up the open lock and started working it back and forth.
+Pell felt around under the dead man's belt and tossed them over. Sim unlocked the heavy padlock that held both chains to the tailboard and handed it to the girl while he tried the keys on her brother's irons. The boy sat down hard the minute Sim got the iron off his left ankle. Beside him his sister turned the open padlock over and over in her hands.
 
 Gond tried the driver's sword. A decent enough weapon. He laid it aside and drew the other one from a battered leather sheath. The blade was black clear down to the edge.
 
@@ -64,7 +116,7 @@ Gond was buckling on the sheath when something plucked at his sleeve. A bolt bur
 
 Blood trickled down his right upper arm. So they'd had a scout out on the flats. The fellow had a foot in the stirrup of his crossbow and was hauling up on the string. He got a second bolt into the groove before Gond could clear the wagon. Gond started toward him, knowing damned well he wasn't going to make it.
 
-The lock caught the scout just above the ear. His shot went wide. He turned and ran and Gond was after him.
+The girl stepped out from behind the tailboard and hurled the padlock at him. It caught the scout just above the ear. His shot went wide. He turned and ran and Gond was after him.
 
 They'd barely got past the horses when the fellow dropped the crossbow, drew his sword and turned on him. A handy trick. Gond had used it a time or two himself. He beat the blade aside, stepped in close and brought the pommel down on the man's wrist. The sword fell in the sand.
 
