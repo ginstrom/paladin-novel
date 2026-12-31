@@ -9,7 +9,7 @@ label=local.paladin.prooflisten
 case "${1:-}" in
     start)
         mkdir -p narration
-        exec launchctl submit -l "$label" -o "$PWD/narration/progress.log" -e "$PWD/narration/errors.log" -- "$PWD/narrate" --watch
+        exec launchctl submit -l "$label" -o "$PWD/narration/progress.log" -e "$PWD/narration/errors.log" -- "$PWD/narrate" --watch --first-pass
         ;;
     stop) exec launchctl remove "$label" ;;
 esac

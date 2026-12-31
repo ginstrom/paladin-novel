@@ -41,6 +41,9 @@ class Narration(unittest.TestCase):
             n.build(reader, path)
             self.assertEqual(original, mp3.stat().st_mtime_ns)
             path.write_text(path.read_text().replace("sat", "stood"))
+            n.build(reader, path, first_pass=True)
+            self.assertEqual(reader.calls, [])
+            self.assertEqual(original, mp3.stat().st_mtime_ns)
             n.build(reader, path)
             self.assertEqual(reader.calls, ["He stood."])
             cues = json.loads(path.with_suffix(".json").read_text())["cues"]

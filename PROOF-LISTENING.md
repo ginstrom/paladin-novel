@@ -11,14 +11,17 @@ and a few words from the passage.
 | --- | --- |
 | `./narrate --status` | Show which chapters are current and how many passages still need recording. |
 | `./narrate stop` | Stop the background reader and free the model memory. Finished clips stay on disk. |
-| `./narrate start` | Resume in the background and watch for edits until logout. |
+| `./narrate start` | Record missing chapters only. Existing MP3s stay unchanged. |
 | `./narrate 1 2` | With the background reader stopped, update just Chapters 1 and 2. |
-| `./narrate` | Update the whole book once in the foreground. |
-| `./narrate --watch 1` | Watch just Chapter 1 in a terminal until Control-C. |
+| `./narrate` | Explicitly refresh the whole book once in the foreground. |
+| `./narrate --watch 1` | Opt into automatic updates for Chapter 1 until Control-C. |
 
-The reader checks for saves every five seconds between chapters. It finishes
-the current chapter before revisiting earlier chapters. If you edit the chapter
-being read, it checks the source again before replacing the MP3. Reopen the
+The background reader uses the text saved when each chapter starts.
+Edits during or after recording wait for an explicit refresh. Use
+`./narrate --status` to see changes without recording them. To refresh,
+stop the reader, run `./narrate 1 2` with the desired chapter numbers,
+then run `./narrate start` to continue the first pass.
+Reopen the
 track in your player to hear the new version. Keep the Mac awake for a long
 run. Check narration/progress.log for completed tracks and narration/errors.log
 for diagnostics. Failed chapters get another try in 15 minutes or after an edit.

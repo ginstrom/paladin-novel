@@ -83,13 +83,16 @@ class Reader:
         return path
 
 
-def build(reader, path, status=False):
+def build(reader, path, status=False, first_pass=False):
+    mp3 = OUT / (path.stem + ".mp3")
+    if first_pass and mp3.exists() and not status:
+        print(path.stem, "existing recording retained")
+        return
     source = path.read_text(encoding="utf-8-sig")
     chunks = [(text, digest([reader.key, text]), pause) for text, pause in passages(source)]
     if not chunks or not chunks[0][0].startswith("Chapter "):
         raise ValueError(f"Missing heading in {path}")
     stamp = digest([1, chunks])
-    mp3 = OUT / (path.stem + ".mp3")
     record = mp3.with_suffix(".json")
     if mp3.exists() and mp3.stat().st_size and record.exists() and json.loads(record.read_text())["stamp"] == stamp:
         if status:
@@ -121,7 +124,7 @@ def build(reader, path, status=False):
     print("ffmpeg exit", proc.returncode)
     proc.check_returncode()
     (OUT / ".working.wav").unlink()
-    if path.read_text(encoding="utf-8-sig") != source:
+    if not first_pass and path.read_text(encoding="utf-8-sig") != source:
         print("Edited during recording. Rechecking", path)
         return False
     work = OUT / ".working.json"
@@ -134,6 +137,7 @@ def build(reader, path, status=False):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("chapters", nargs="*", type=int, help="chapter numbers (default all)")
+    parser.add_argument("--first-pass", action="store_true", help="Keep existing tracks and finish each new track from its starting text")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--watch", action="store_true")
     mode.add_argument("--status", action="store_true")
@@ -178,7 +182,7 @@ def main():
             time.sleep(5)
             continue
         try:
-            if build(reader, path, args.status) is not False:
+            if build(reader, path, args.status, args.first_pass) is not False:
                 seen[path] = before
                 retry.pop(path, None)
         except Exception:
