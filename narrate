@@ -1,0 +1,16 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+export YOMI_ROOT="${YOMI_ROOT:-$HOME/personal/yomi}"
+export HF_HUB_OFFLINE=1 HF_HUB_DISABLE_TELEMETRY=1
+export PATH="/opt/homebrew/bin:$PATH"
+export TQDM_DISABLE=1
+label=local.paladin.prooflisten
+case "${1:-}" in
+    start)
+        mkdir -p narration
+        exec launchctl submit -l "$label" -o "$PWD/narration/progress.log" -e "$PWD/narration/errors.log" -- "$PWD/narrate" --watch --first-pass
+        ;;
+    stop) exec launchctl remove "$label" ;;
+esac
+exec "$YOMI_ROOT/tools/audio/.venv/bin/python" -u scripts/narrate.py "$@"
