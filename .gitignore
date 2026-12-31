@@ -3,3 +3,6 @@
 
 # Optional: If you have large asset files you might want to ignore
 # assets/
+
+# Local proof-listening audio and working files
+/narration/
