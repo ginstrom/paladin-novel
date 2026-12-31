@@ -526,7 +526,17 @@ Gond tucked the ribbon away. Pell was already halfway up the bank.
 
 "Come on," he said. "Hope you're feeling spry."
 
-They beat the wagon to the gap in the limestone by a few minutes. Pell found himself a spot on the bank just above the road. Gond squatted beside Sim and traced a quick map in the sand.
+They beat the wagon to the gap in the limestone by a few minutes. Gond squatted in the sand and scratched out the bend in the road with a stick. He drew a box for the wagon and two short strokes for the horses.
+
+"I'll stop them here. Pell, you can jump down on your fellow from the bank. Sim, soon as I pull the driver off, get hold of the bridles."
+
+"And you," Sim said to Pell, "cut the horses loose."
+
+"I thought you knew how to handle a team."
+
+"I do. How fast do you suppose those children can run?"
+
+Pell looked at the little box in the sand. "Right. Soon as I've seen to my fellow."
 
 "If it goes sour, Sim, get the children up this gully. We'll meet you at the grotto."
 
@@ -546,7 +556,11 @@ Gond raised a weary hand, slumping a bit. "Oi, friends! Wheel's busted on my car
 
 He held out his closed fist. The driver leaned down. When his mate leaned over to see what he was being offered, Gond swung the hook up, caught the first man behind the neck and hauled. The driver grabbed his mate for support and the two of them came off the seat together.
 
-Sim had the bays by the bridles before they'd gone three paces. Pell landed on the second driver with both feet. The first rolled over, spitting teeth, and Gond hit him with the butt of the hook.
+Pell landed on the driver's mate with both feet. The bays lunged forward. Sim had them by the bridles before they'd gone three paces.
+
+"Hold them there!" Pell ducked behind the bays and went to work on the traces with Maera's knife.
+
+The driver rolled over, spitting teeth. By the time Gond got round the wheel to him, Pell had cut the team loose and Sim was leading them clear of the wagon. Gond hit the driver with the butt of the hook.
 
 He damn near lost his head in the process. The third man had come round the wheel with his sword out. Gond caught the blow on the shaft. That left him with two perfectly serviceable clubs, one of them with a hook on the end.
 
@@ -594,7 +608,7 @@ He waited till the fellow disappeared over the rise. "Mind telling me what the h
 
 Gond rubbed the blood off his arm. He wondered how far the bastard would get before he found somebody with a horse.
 
-They unhitched the bays. Pell packed the spare sword, a crossbow and a case of bolts, keeping Maera's knife handy at his belt. The boy insisted on having a look through the repair kit before they'd hoist him up. He came away with a little hatchet, grinning as though he'd found a purse full of gold. They left the wagon and the crates where they stood.
+They stripped what was left of the harness off the bays. Pell packed the spare sword, a crossbow and a case of bolts, keeping Maera's knife handy at his belt. The boy insisted on having a look through the repair kit before they'd hoist him up. He came away with a little hatchet, grinning as though he'd found a purse full of gold. They left the wagon and the crates where they stood.
 
 By the time they'd crossed the flats Gond had learned that Dax was sixteen, his sister Alia twelve, and that the two of them could disagree at considerable length about the proper care of a hatchet. Dax had hurt his left ankle when the slavers took the family on the road. He'd been on his way to submit his masterwork to the carpenters' guild.
 
